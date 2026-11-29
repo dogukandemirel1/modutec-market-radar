@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:01:05Z",
+  "last_updated": "2026-11-29T00:01:12Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -305,30 +305,6 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
-          "title": "Netherlands opens 2GW offshore wind tender",
-          "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened…",
-          "date": "2026-11-27",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/netherlands-opens-2gw-offshore-wind-tender/",
-          "relevant": false
-        },
-        {
-          "title": "Sallaum Lines seals $60m US shipping deal",
-          "summary": "Car carrier operator Sallaum Lines has secured a two-year extension to a shipping contract with an undisclosed American manufacturer in a deal worth $60m. The company said it would deploy vessels from its LNG dual-fuel…",
-          "date": "2026-11-27",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/sallaum-lines-seals-60m-us-shipping-deal/",
-          "relevant": false
-        },
-        {
-          "title": "Wood scores FEED work on Spain-France offshore hydrogen link",
-          "summary": "UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France. The BarMar consortium, comprising Spanish…",
-          "date": "2026-11-27",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/wood-scores-feed-work-on-spain-france-offshore-hydrogen-link/",
-          "relevant": false
-        },
-        {
           "title": "Fincantieri signs contract to construct the 3rd LSS for the Italian Navy",
           "summary": "The Temporary Grouping of Companies (RTI), led by Fincantieri with the participation of Leonardo, has signed an amendment to the contract with OCCAR (Organisation Conjointe de Coopération en matière d’Armement) for the…",
           "date": "2026-11-27",
@@ -374,6 +350,30 @@
           "date": "2026-11-27",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/petronas-staatsolie-1-6bn-fid-suriname-gas-field/",
+          "relevant": false
+        },
+        {
+          "title": "Netherlands opens 2GW offshore wind tender",
+          "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened…",
+          "date": "2026-11-27",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/netherlands-opens-2gw-offshore-wind-tender/",
+          "relevant": false
+        },
+        {
+          "title": "Sallaum Lines seals $60m US shipping deal",
+          "summary": "Car carrier operator Sallaum Lines has secured a two-year extension to a shipping contract with an undisclosed American manufacturer in a deal worth $60m. The company said it would deploy vessels from its LNG dual-fuel…",
+          "date": "2026-11-27",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/sallaum-lines-seals-60m-us-shipping-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Wood scores FEED work on Spain-France offshore hydrogen link",
+          "summary": "UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France. The BarMar consortium, comprising Spanish…",
+          "date": "2026-11-27",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/wood-scores-feed-work-on-spain-france-offshore-hydrogen-link/",
           "relevant": false
         },
         {
@@ -5287,142 +5287,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/arabian-drilling-scores-four-rig-offshore-deal/",
           "relevant": true
-        },
-        {
-          "title": "Next chapter of Shell’s Canadian LNG project brings Fluor-JGC JV multibillion-dollar award",
-          "summary": "This contract is structured primarily on a lump-sum turnkey basis, with certain portions to be executed on a cost-plus basis.",
-          "date": "2026-09-29",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/09/29/next-chapter-of-shells-canadian-lng-project-brings-fluor-jgc-jv-multibillion-dollar-award",
-          "relevant": false
-        },
-        {
-          "title": "Subsea production systems for Mozambique’s deepwater LNG project ordered from OneSubsea",
-          "summary": "OneSubsea, a joint venture backed by SLB, Aker Solutions and Subsea7, has secured a contract with ExxonMobil for a liquefied natural gas (LNG)...",
-          "date": "2026-09-29",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/09/29/subsea-production-systems-for-mozambiques-deepwater-lng-project-ordered-from-onesubsea",
-          "relevant": false
-        },
-        {
-          "title": "Tekmar nets €6 million contract extension in offshore wind",
-          "summary": "Tekmar Group has secured a €6 million contract extension for an offshore wind project in Europe, the company said in a trading update on...",
-          "date": "2026-09-29",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/09/29/tekmar-nets-euro6-million-contract-extension-in-offshore-wind",
-          "relevant": false
-        },
-        {
-          "title": "Kongsberg wins up to $404m US contract for Naval Strike Missile",
-          "summary": "Kongsberg has signed a framework agreement with the US Marine Corps covering production and sustainment for the Naval Strike Missile (NSM) launcher unit used in the service’s Navy/Marine Expeditionary Ship Interdiction…",
-          "date": "2026-09-29",
-          "source_name": "Naval Technology",
-          "source_url": "https://www.naval-technology.com/news/kongsberg-naval-strike-missile-us/",
-          "relevant": false
-        },
-        {
-          "title": "MPD integration into rig operating system reduces contractor reliance on OEMs",
-          "summary": "By integrating automated managed pressure drilling (MPD) controls into its SmartROS rig operating system, Nabors is allowing drilling contractors to take greater ownership of MPD performance, rather than relying solely…",
-          "date": "2026-09-29",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/mpd-integration-into-rig-operating-system-reduces-drilling-contractor-reliance-on-oems-80154",
-          "relevant": false
-        },
-        {
-          "title": "Arabian Drilling wins four-jackup contract from KJO",
-          "summary": "Arabian Drilling signed a four-year contract with Khafji Joint Operations (KJO) on 28 September 2026 to provide four jackup rigs. Arabian Drilling says the contract is valued at approximately SAR 2 billion and is the…",
-          "date": "2026-09-29",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/arabian-drilling-wins-four-jackup-offshore-contract-from-kjo-80162",
-          "relevant": false
-        },
-        {
-          "title": "Shell advances LNG Canada phase two project with FID",
-          "summary": "Shell Canada Energy, an affiliate of Shell, has taken a FID on Phase 2 of the LNG Canada project in Kitimat, British Columbia.",
-          "date": "2026-09-29",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/shell-lng-canada-phase-2-project-fid/",
-          "relevant": false
-        },
-        {
-          "title": "Saronic Wins Navy Production Contract for 180-Foot Autonomous Surface Vessel",
-          "summary": "Saronic Technologies has won a U.S. Navy production contract for its 180-foot Marauder autonomous surface vessel after completing an at-sea evaluation that put the ship through more than 140 scenarios over eight...",
-          "date": "2026-09-29",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/saronic-wins-navy-production-contract-for-180-foot-autonomous-surface-vessel/",
-          "relevant": false
-        },
-        {
-          "title": "ExxonMobil Turns to OneSubsea’s for Rovuma LNG Subsea Production Systems",
-          "summary": "OneSubsea, a joint venture formed by SLB, Aker Solutions and Subsea7, has been secured a contract by ExxonMobil to supply subsea production systems for the first…",
-          "date": "2026-09-29",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543331-exxonmobil-turns-to-onesubsea-s-for-rovuma-lng-subsea-production-systems",
-          "relevant": false
-        },
-        {
-          "title": "SBM Offshore Taps Chinese Contractor for FPSO Topside Modules",
-          "summary": "China-based BOMESC Offshore Engineering's wholly owned subsidiary Tianjin BOMESC has signed a contract with SBM Offshore for the design, procurement and construction…",
-          "date": "2026-09-29",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543321-sbm-offshore-taps-chinese-contractor-for-fpso-topside-modules",
-          "relevant": false
-        },
-        {
-          "title": "Arabian Drilling Inks $533M Deal for Four Jack-Up Drilling Rigs",
-          "summary": "Saudi Arabia’s drilling contractor Arabian Drilling has signed a four-year contract worth about $533 million (SAR 2 billion) with Khafji Joint Operations (KJO) to…",
-          "date": "2026-09-29",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543319-arabian-drilling-inks-533m-deal-for-four-jack-up-drilling-rigs",
-          "relevant": true
-        },
-        {
-          "title": "Shell Takes FID to Double LNG Canada Capacity",
-          "summary": "Shell Canada Energy has taken a final investment decision (FID) on LNG Canada Phase 2, an expansion that will double the Kitimat facility's production capacity to 28 million tonnes per annum…",
-          "date": "2026-09-29",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543318-shell-takes-fid-to-double-lng-canada-capacity",
-          "relevant": false
-        },
-        {
-          "title": "Great Eastern adds newbuild suezmax to fleet renewal drive",
-          "summary": "India’s Great Eastern Shipping has contracted to acquire a 157,000 dwt newbuilding suezmax, adding a yard-built ship to a fleet renewal drive that has so far been dominated by secondhand transactions. The Mumbai-listed…",
-          "date": "2026-09-29",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/great-eastern-adds-newbuild-suezmax-to-fleet-renewal-drive/",
-          "relevant": false
-        },
-        {
-          "title": "Hoa Phat goes local for latest bulker newbuild",
-          "summary": "Vietnamese steelmaker Hoa Phat has turned to a domestic yard for its latest fleet expansion, contracting Nam Trieu Shipbuilding to build an ultramax bulk carrier. Hoa Phat Shipping signed the contract for the 65,000 dwt…",
-          "date": "2026-09-29",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/hoa-phat-goes-local-for-latest-bulker-newbuild/",
-          "relevant": false
-        },
-        {
-          "title": "KKB unit bags Shell deal for Malaysian offshore developments",
-          "summary": "Malaysian fabricator OceanMight has secured an engineering, procurement, and construction contract from Shell for fixed offshore structures linked to several field developments off Malaysia. Parent company KKB…",
-          "date": "2026-09-29",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/kkb-unit-bags-shell-deal-for-malaysian-offshore-developments/",
-          "relevant": false
-        },
-        {
-          "title": "Google, Microsoft and DSV join green shipping buyers alliance",
-          "summary": "Google, Microsoft and logistics giant DSV have joined the Zero Emission Maritime Buyers Alliance (ZEMBA). ZEMBA pools demand from cargo owners before tendering for shipping services powered by low- and zero-emission…",
-          "date": "2026-09-29",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/google-microsoft-and-dsv-join-green-shipping-buyers-alliance/",
-          "relevant": false
-        },
-        {
-          "title": "China lines up centralised offshore wind grid project off Fujian",
-          "summary": "Chinese renewable energy developer Zhongmin Energy has signed a RMB 4.165bn ($585m) EPC contract for a major offshore wind transmission project off Fujian province. The Shanghai-listed company said its subsidiary…",
-          "date": "2026-09-29",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/china-lines-up-centralised-offshore-wind-grid-project-off-fujian/",
-          "relevant": false
         }
       ]
     },
@@ -5457,19 +5321,19 @@
           "relevant": false
         },
         {
-          "title": "Prysmian gets green light for $1bn Greek cable programme",
-          "summary": "Italian cabling giant Prysmian has received the go-ahead from Greece’s Independent Power Transmission Operator (IPTO) to proceed with seven electricity interconnection projects worth up to €910m ($998.3m). The notice to…",
-          "date": "2026-11-27",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/prysmian-gets-green-light-for-1bn-greek-cable-programme/",
-          "relevant": false
-        },
-        {
           "title": "Eni, Petronas Receive Indonesian Approval for Geliga Gas Project",
           "summary": "The project targets 5.9 trillion cubic feet of gas in place and 250 million barrels of associated condensate.",
           "date": "2026-11-27",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/eni_petronas_receive_indonesian_approval_for_geliga_gas_project-27-nov-2026-185185-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Prysmian gets green light for $1bn Greek cable programme",
+          "summary": "Italian cabling giant Prysmian has received the go-ahead from Greece’s Independent Power Transmission Operator (IPTO) to proceed with seven electricity interconnection projects worth up to €910m ($998.3m). The notice to…",
+          "date": "2026-11-27",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/prysmian-gets-green-light-for-1bn-greek-cable-programme/",
           "relevant": false
         },
         {
@@ -8191,78 +8055,6 @@
           "source_name": "Offshore Energy",
           "source_url": "https://offshore-energy.biz/2026/09/30/the-25x-gamble-nuclear-powered-lng-carriers-could-upend-maritime-shipping",
           "relevant": false
-        },
-        {
-          "title": "Shell bets big on Canada with go-ahead for LNG project expansion, doubling capacity to 28 mtpa",
-          "summary": "With this expansion move, production capacity at Shell's facility is set to jump to 28 million tons per annum (mtpa) by the early 2030s.",
-          "date": "2026-09-29",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/09/29/shell-bets-big-on-canada-with-go-ahead-for-lng-project-expansion-doubling-capacity-to-28-mtpa",
-          "relevant": false
-        },
-        {
-          "title": "Texas Oil Regulator Urges Operators to Report Theft",
-          "summary": "Texas Railroad Commissioner Wayne Christian has urged oilfield operators to report theft, a statement posted on the Texas Railroad Commission's (RRC) website recently highlighted.",
-          "date": "2026-09-29",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/texas_oil_regulator_urges_operators_to_report_theft-29-sep-2026-184725-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Comstock and SOCAR formalise $1.6bn Haynesville Shale partnership",
-          "summary": "Comstock Resources and the State Oil Company of the Azerbaijan Republic (SOCAR) have signed a framework agreement advancing the latter’s investment of $1.65bn in the US-based firm’s Haynesville Shale assets.",
-          "date": "2026-09-29",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/comstock-socar-1-6bn-haynesville-shale/",
-          "relevant": false
-        },
-        {
-          "title": "FTAI unit to acquire USDG crude oil logistics assets for $255m",
-          "summary": "FTAI Energy Partners (Jefferson Energy), a subsidiary of Nasdaq-listed FTAI Infrastructure, has agreed through one of its subsidiaries to acquire a portfolio of crude oil logistics assets from a subsidiary of USD Group…",
-          "date": "2026-09-29",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/ftai-acquire-usdg-crude-oil-logistics-255m/",
-          "relevant": false
-        },
-        {
-          "title": "TDI-Brooks Selected for Geotechnical Survey Offshore Timor-Leste",
-          "summary": "TDI-Brooks, in partnership with Taka Hydrocore Indonesia (THI), has been selected by the Ministry of Petroleum and Mineral Resources (MPRM) to execute a light geotechnical…",
-          "date": "2026-09-29",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543335-tdi-brooks-selected-for-geotechnical-survey-offshore-timor-leste",
-          "relevant": false
-        },
-        {
-          "title": "Trump Denies Offering Iran Sanctions Relief, Tehran Says it is Ready for Talks",
-          "summary": "US President Donald Trump said he has offered Iran nothing to end the war, rejecting media reports that cited US officials saying he was willing to ease sanctions and release frozen funds for \"concrete\" steps regarding…",
-          "date": "2026-09-29",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/trump-denies-offering-iran-sanctions-relief-tehran-says-it-is-ready-for-talks/",
-          "relevant": false
-        },
-        {
-          "title": "Hammerfest LNG Probe Highlights Working Environment Challenges",
-          "summary": "Norwegian offshore safety regulator Havtil has identified four non-conformities at Equinor's Hammerfest LNG facility following an investigation into chemical exposure incidents…",
-          "date": "2026-09-29",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543328-hammerfest-lng-probe-highlights-working-environment-challenges",
-          "relevant": false
-        },
-        {
-          "title": "Tufton scores 81% uplift on MR charter",
-          "summary": "London-listed Tufton Assets has capitalised on the strong tanker market, fixing one of its MR product tankers at $39,000 per day, an 81% increase on the vessel’s existing employment. The Mia Grace has been fixed for 12…",
-          "date": "2026-09-29",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/tufton-scores-81-uplift-on-mr-charter/",
-          "relevant": false
-        },
-        {
-          "title": "Jefferson to buy Port Arthur terminal in $255m logistics deal",
-          "summary": "FTAI Infrastructure subsidiary Jefferson has agreed to acquire the Port Arthur Terminal in Texas and a 50% interest in a diluent recovery unit in Hardisty, Alberta, from USD Group in a $255m deal. The assets form an…",
-          "date": "2026-09-29",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/jefferson-to-buy-port-arthur-terminal-in-255m-logistics-deal/",
-          "relevant": false
         }
       ]
     },
@@ -9463,30 +9255,6 @@
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/543363-v-r-energi-completes-acquisition-of-pandion-energy-s-assets",
           "relevant": false
-        },
-        {
-          "title": "New JV set up in Nigeria for work with TotalEnergies and other oil & gas majors",
-          "summary": "Thailand-headquartered subsea and offshore drilling services company Mermaid Maritime Public Company Limited has established a joint venture (JV)...",
-          "date": "2026-09-29",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/09/29/new-jv-set-up-in-nigeria-for-work-with-totalenergies-and-other-oil-and-gas-majors",
-          "relevant": false
-        },
-        {
-          "title": "SOCAR Expands International Partnerships",
-          "summary": "The State Oil Company of the Azerbaijani Republic signed several collaboration agreements with international companies including ExxonMobil at the Azerbaijan International Investment Forum.",
-          "date": "2026-09-29",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/socar_expands_international_partnerships-29-sep-2026-184724-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Mermaid teams with Marine Platforms for Nigeria subsea push",
-          "summary": "Thailand’s Mermaid Maritime has teamed up with Nigerian offshore services player Marine Platforms to establish a local subsea joint venture targeting work with TotalEnergies and other oil and gas majors. The…",
-          "date": "2026-09-29",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/mermaid-teams-with-marine-platforms-for-nigeria-subsea-push/",
-          "relevant": false
         }
       ]
     },
@@ -9497,15 +9265,6 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
-          "title": "Precious Shipping lines up five-ship buying spree",
-          "summary": "Thailand’s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia’s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry…",
-          "date": "2026-11-27",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
           "title": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations",
           "summary": "An attack on Saudi Arabia's oil refinery in the southern province of Jazan temporarily halted some of the facility's operations and killed one worker, the latest assault by Yemen's Iran-backed Houthis on the kingdom's…",
           "date": "2026-11-27",
@@ -9513,6 +9272,15 @@
           "source_url": "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/?rss=true",
           "relevant": true,
           "region": "KSA"
+        },
+        {
+          "title": "Precious Shipping lines up five-ship buying spree",
+          "summary": "Thailand’s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia’s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry…",
+          "date": "2026-11-27",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
+          "relevant": false,
+          "region": "SEA"
         },
         {
           "title": "Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV",
@@ -11815,42 +11583,6 @@
           "source_url": "https://splash247.com/gulf-crude-exports-rebound-sharply/",
           "relevant": true,
           "region": "KSA"
-        },
-        {
-          "title": "Fincantieri, PAL Indonesia set KRI Sriwijaya modernisation framework",
-          "summary": "Fincantieri and state-owned shipbuilder PAL Indonesia have formalised a partnership to modernise the Indonesian Navy’s new flagship. The post Fincantieri, PAL Indonesia set KRI Sriwijaya modernisation framework appeared…",
-          "date": "2026-09-29",
-          "source_name": "Naval Technology",
-          "source_url": "https://www.naval-technology.com/news/fincantieri-pal-indonesia-kri-sriwijaya/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Oil Slides on Saudi Supply Relief",
-          "summary": "Crude prices declined as improving Saudi supply flows eased fears of further shortages.",
-          "date": "2026-09-29",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/oil_slides_on_saudi_supply_relief-29-sep-2026-184732-article/?rss=true",
-          "relevant": false,
-          "region": "KSA"
-        },
-        {
-          "title": "Sponsored: ADIPEC 2026 set to Welcome record Asian Participation",
-          "summary": "Senior leaders from China, India, Japan, Malaysia and across Asia among more than 1,800 confirmed speakers 353 Asian companies and six country pavilions confirmed across ADIPEC’s 2…",
-          "date": "2026-09-29",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543336-sponsored-adipec-2026-set-to-welcome-record-asian-participation",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Maritime tech’s scale problem comes under the spotlight at Splash Singapore",
-          "summary": "Maritime technology may be attracting more money, more founders and more attention than ever, but last week’s SplashTech Digital Leaders Forum in Singapore repeatedly returned to an uncomfortable question: can the…",
-          "date": "2026-09-29",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/maritime-techs-scale-problem-comes-under-the-spotlight-at-splash-singapore/",
-          "relevant": false,
-          "region": "SEA"
         }
       ]
     }
