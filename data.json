@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T12:01:09Z",
+  "last_updated": "2026-11-29T13:01:01Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -9309,15 +9309,6 @@
           "region": "KSA"
         },
         {
-          "title": "Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV",
-          "summary": "North Sea Boats has delivered the first Indonesian Navy KSR X33, a 58-knot missile-capable USV commissioned as Patkamla Geledek, for coastal defence. The post Indonesian Navy Takes Delivery of 58-Knot Missile-Capable…",
-          "date": "2026-11-26",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/11/indonesian-navy-ksr-x33-missile-usv/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
           "title": "Houthis Strike Saudi Ports on Red Sea",
           "summary": "Yemen's Houthis carried out strikes on Saudi Arabia's Red Sea ports of Jeddah and Jazan, as the Iran-backed militants and the kingdom continue to exchange fire with no signs of respite.",
           "date": "2026-11-26",
@@ -9325,6 +9316,15 @@
           "source_url": "https://www.rigzone.com/news/wire/houthis_strike_saudi_ports_on_red_sea-26-nov-2026-185172-article/?rss=true",
           "relevant": true,
           "region": "KSA"
+        },
+        {
+          "title": "Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV",
+          "summary": "North Sea Boats has delivered the first Indonesian Navy KSR X33, a 58-knot missile-capable USV commissioned as Patkamla Geledek, for coastal defence. The post Indonesian Navy Takes Delivery of 58-Knot Missile-Capable…",
+          "date": "2026-11-26",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/11/indonesian-navy-ksr-x33-missile-usv/",
+          "relevant": false,
+          "region": "SEA"
         },
         {
           "title": "Abu Dhabi restricts tanker movements amid mounting Gulf security concerns",
