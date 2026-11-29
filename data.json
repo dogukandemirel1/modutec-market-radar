@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T04:00:59Z",
+  "last_updated": "2026-11-29T05:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5313,6 +5313,14 @@
           "relevant": false
         },
         {
+          "title": "Eni, Petronas Receive Indonesian Approval for Geliga Gas Project",
+          "summary": "The project targets 5.9 trillion cubic feet of gas in place and 250 million barrels of associated condensate.",
+          "date": "2026-11-27",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/eni_petronas_receive_indonesian_approval_for_geliga_gas_project-27-nov-2026-185185-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
           "summary": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a…",
           "date": "2026-11-27",
@@ -5326,14 +5334,6 @@
           "date": "2026-11-27",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/building-a-culture-of-safety-leadership-accountability-and-workforce-commitment/",
-          "relevant": false
-        },
-        {
-          "title": "Eni, Petronas Receive Indonesian Approval for Geliga Gas Project",
-          "summary": "The project targets 5.9 trillion cubic feet of gas in place and 250 million barrels of associated condensate.",
-          "date": "2026-11-27",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/eni_petronas_receive_indonesian_approval_for_geliga_gas_project-27-nov-2026-185185-article/?rss=true",
           "relevant": false
         },
         {
@@ -5425,22 +5425,6 @@
           "relevant": false
         },
         {
-          "title": "U.S. Targets China, EU With New Tariffs Citing Overcapacity",
-          "summary": "The US announced plans to impose a fresh round of tariffs on goods from China, the European Union and a dozen other economies under President Donald Trump’s push to restore sweeping global import taxes that the Supreme…",
-          "date": "2026-11-25",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/u-s-targets-china-eu-with-new-tariffs-citing-overcapacity/",
-          "relevant": false
-        },
-        {
-          "title": "IMO Sounds Alarm Over Shortage of Training Berths for Future Seafarers",
-          "summary": "The International Maritime Organization (IMO) is calling on shipping companies to make more training berths available to cadets, highlighting a longstanding disconnect between the industry’s need for qualified seafarers…",
-          "date": "2026-11-25",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/imo-sounds-alarm-over-shortage-of-training-berths-for-future-seafarers/",
-          "relevant": false
-        },
-        {
           "title": "Photo Gallery: 2026 IADC Geothermal Conference, 17-18 November, Copenhagen, Denmark",
           "summary": "Geothermal energy regulatory regimes are inconsistent and immature compared to those of the oil and gas industry, which creates obstacles and extends the lead time for geothermal projects. IADC’s expertise in providing…",
           "date": "2026-11-25",
@@ -5454,6 +5438,22 @@
           "date": "2026-11-25",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544571-equinor-japex-agree-goliat-verdande-stake-exchange",
+          "relevant": false
+        },
+        {
+          "title": "U.S. Targets China, EU With New Tariffs Citing Overcapacity",
+          "summary": "The US announced plans to impose a fresh round of tariffs on goods from China, the European Union and a dozen other economies under President Donald Trump’s push to restore sweeping global import taxes that the Supreme…",
+          "date": "2026-11-25",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/u-s-targets-china-eu-with-new-tariffs-citing-overcapacity/",
+          "relevant": false
+        },
+        {
+          "title": "IMO Sounds Alarm Over Shortage of Training Berths for Future Seafarers",
+          "summary": "The International Maritime Organization (IMO) is calling on shipping companies to make more training berths available to cadets, highlighting a longstanding disconnect between the industry’s need for qualified seafarers…",
+          "date": "2026-11-25",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/imo-sounds-alarm-over-shortage-of-training-berths-for-future-seafarers/",
           "relevant": false
         },
         {
