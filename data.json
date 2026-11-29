@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T11:01:07Z",
+  "last_updated": "2026-11-29T12:01:09Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -465,14 +465,6 @@
           "relevant": false
         },
         {
-          "title": "ADNOC Places Restrictions on Tankers After Attacks",
-          "summary": "Tankers loaded with crude and oil products are facing restrictions on entering waters near some of the United Arab Emirates' major oil and gas export hubs.",
-          "date": "2026-11-25",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/adnoc_places_restrictions_on_tankers_after_attacks-25-nov-2026-185170-article/?rss=true",
-          "relevant": true
-        },
-        {
           "title": "Saipem secures $650m Saudi offshore EPCI work from Aramco",
           "summary": "Saipem has secured two offshore contracts worth around $650m from Aramco for EPCI work at five fields in Saudi Arabia.",
           "date": "2026-11-25",
@@ -527,6 +519,14 @@
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544572-johan-castberg-oil-field-s-output-curtailed-by-offloading-system-fault",
           "relevant": false
+        },
+        {
+          "title": "ADNOC Places Restrictions on Tankers After Attacks",
+          "summary": "Tankers loaded with crude and oil products are facing restrictions on entering waters near some of the United Arab Emirates' major oil and gas export hubs.",
+          "date": "2026-11-25",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/adnoc_places_restrictions_on_tankers_after_attacks-25-nov-2026-185170-article/?rss=true",
+          "relevant": true
         },
         {
           "title": "Damen and Windcat sign for secondMulti-Purpose Accommodation Support Vessel (MP-ASV)",
@@ -9278,6 +9278,15 @@
           "date": "2026-11-29",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Petronas Makes First Delivery of Bio-LNG from Malaysia to Japan",
+          "summary": "Petronas said it had delivered its maiden cargo of bio-liquefied natural gas from Malaysia to Japan under an agreement with Tokyo Gas.",
+          "date": "2026-11-29",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/petronas_makes_first_delivery_of_biolng_from_malaysia_to_japan-29-nov-2026-185186-article/?rss=true",
           "relevant": false,
           "region": "SEA"
         },
