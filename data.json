@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T18:01:02Z",
+  "last_updated": "2026-11-29T19:01:03Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -321,14 +321,6 @@
           "relevant": false
         },
         {
-          "title": "Wood scores FEED work on Spain-France offshore hydrogen link",
-          "summary": "UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France. The BarMar consortium, comprising Spanish…",
-          "date": "2026-11-27",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/wood-scores-feed-work-on-spain-france-offshore-hydrogen-link/",
-          "relevant": false
-        },
-        {
           "title": "Fincantieri signs contract to construct the 3rd LSS for the Italian Navy",
           "summary": "The Temporary Grouping of Companies (RTI), led by Fincantieri with the participation of Leonardo, has signed an amendment to the contract with OCCAR (Organisation Conjointe de Coopération en matière d’Armement) for the…",
           "date": "2026-11-27",
@@ -374,6 +366,14 @@
           "date": "2026-11-27",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/petronas-staatsolie-1-6bn-fid-suriname-gas-field/",
+          "relevant": false
+        },
+        {
+          "title": "Wood scores FEED work on Spain-France offshore hydrogen link",
+          "summary": "UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France. The BarMar consortium, comprising Spanish…",
+          "date": "2026-11-27",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/wood-scores-feed-work-on-spain-france-offshore-hydrogen-link/",
           "relevant": false
         },
         {
