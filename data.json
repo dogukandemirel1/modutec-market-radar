@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T02:01:02Z",
+  "last_updated": "2026-11-29T03:01:08Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5297,6 +5297,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
+          "summary": "DUBAI, Nov 28 (Reuters) – The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran’s supreme leader said Tehran would keep...",
+          "date": "2026-11-29",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
+          "relevant": true
+        },
+        {
           "title": "Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security",
           "summary": "European defence firm Stark has unveiled the Vanta 24 USV to help NATO navies protect Baltic undersea infrastructure, escort ships, and track shadow fleets. The post Stark Unveils Vanta 24 USV to Bolster Baltic Undersea…",
           "date": "2026-11-28",
@@ -9264,6 +9272,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
+          "summary": "By Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) –A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as...",
+          "date": "2026-11-29",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Precious Shipping lines up five-ship buying spree",
           "summary": "Thailand’s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia’s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry…",
