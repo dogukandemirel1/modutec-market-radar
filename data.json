@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T21:01:09Z",
+  "last_updated": "2026-11-30T22:01:04Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -473,14 +473,6 @@
           "relevant": false
         },
         {
-          "title": "Petronas Greenlights Suriname's 1st Offshore Gas Project",
-          "summary": "Petronas and Staatsolie made a positive Final Investment Decision to develop the Sloanea field offshore Suriname for liquefied natural gas production.",
-          "date": "2026-11-27",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/petronas_greenlights_surinames_1st_offshore_gas_project-27-nov-2026-185181-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "CB&I wins five-year extension from Serica Energy in UK North Sea",
           "summary": "Chicago Bridge & Iron Company (CB&I) has secured a five-year contract extension from Serica Energy for well delivery and well operatorship services in the UK North Sea.",
           "date": "2026-11-27",
@@ -502,6 +494,14 @@
           "date": "2026-11-27",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/northrop-grumman-e-130j-us-navy/",
+          "relevant": false
+        },
+        {
+          "title": "Petronas Greenlights Suriname's 1st Offshore Gas Project",
+          "summary": "Petronas and Staatsolie made a positive Final Investment Decision to develop the Sloanea field offshore Suriname for liquefied natural gas production.",
+          "date": "2026-11-27",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/petronas_greenlights_surinames_1st_offshore_gas_project-27-nov-2026-185181-article/?rss=true",
           "relevant": false
         },
         {
