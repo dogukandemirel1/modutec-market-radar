@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T17:01:17Z",
+  "last_updated": "2026-11-30T18:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -8,6 +8,14 @@
       "short_title": "Day-Rates",
       "description": "Benchmark day-rate trends for jackups, floaters and offshore support vessels across key regions.",
       "items": [
+        {
+          "title": "Equinor adds one more well to Deepsea Atlantic contract",
+          "summary": "Equinor has taken up a priced option for one more well on Odfjell Drilling’s semisubmersible Deepsea Atlantic, which extends the rig’s firm contract to mid-Q1 2028. The well will be drilled in direct continuation of the…",
+          "date": "2026-11-30",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/equinor-adds-one-more-well-to-deepsea-atlantic-contract-81341",
+          "relevant": false
+        },
         {
           "title": "Dolphin Drilling completes sale of semisubmersible Blackford Dolphin",
           "summary": "Dolphin Drilling finalized the transfer of the semisubmersible Blackford Dolphin to Voyage Shipping, a guaranteed nominee of SPM Energy Shipping, on 20 November 2026. The company received $10 million at closing, with a…",
@@ -326,6 +334,30 @@
           "date": "2026-11-30",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/oceanstar-elite-and-weihua-strike-fpso-hull-deal/",
+          "relevant": false
+        },
+        {
+          "title": "KrakaWi FID sets up four production wells in Suriname’s Block 52",
+          "summary": "PETRONAS and Staatsolie took a final investment decision on 26 November 2026 to develop the Sloanea gas field in Block 52 offshore Suriname with four offshore production wells tied to a floating LNG facility. The…",
+          "date": "2026-11-30",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/krakawi-fid-sets-up-four-production-wells-in-surinames-block-52-81335",
+          "relevant": false
+        },
+        {
+          "title": "Vår Energi brings Balder Phase VI onstream",
+          "summary": "Vår Energi started production from Balder Phase VI in the North Sea, with a single trilateral production well tied back to the Jotun FPSO. The project went from final investment decision to first oil in less than 18…",
+          "date": "2026-11-30",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/var-energi-brings-balder-phase-vi-onstream-81332",
+          "relevant": false
+        },
+        {
+          "title": "Serica extends CB&I well delivery contract for five years",
+          "summary": "Serica Energy extended its well delivery and well operatorship contract with CB&I’s Asset Solutions business in the UK North Sea for five years. The scope covers new well construction, complex electrical submersible…",
+          "date": "2026-11-30",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/serica-extends-cbi-well-delivery-contract-for-five-years-81327",
           "relevant": false
         },
         {
@@ -5225,6 +5257,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Shipping Coalition Calls for Alternative Global Climate Framework as IMO Talks Open",
+          "summary": "A coalition of 107 shipping organizations is urging governments to break the deadlock over international shipping’s decarbonization rules, calling for a pragmatic alternative global framework as the International…",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/shipping-coalition-calls-for-alternative-global-climate-framework-as-imo-talks-open/",
+          "relevant": false
+        },
+        {
           "title": "IMO Faces Pivotal Week on Global Shipping Carbon Rules",
           "summary": "Governments gathered at the International Maritime Organization (IMO) in London on Monday for a pivotal week of negotiations over the future of global shipping emissions regulations, with the fate of...",
           "date": "2026-11-30",
@@ -9284,6 +9324,15 @@
           "region": "SEA"
         },
         {
+          "title": "Searah brings Guntong C wells onstream 30 days early offshore Malaysia",
+          "summary": "Searah Malaysia finished its first drilling campaign at the Guntong C platform offshore Malaysia, bringing first oil onstream 30 days ahead of schedule. Four of the campaign’s five wells used extended-reach drilling…",
+          "date": "2026-11-30",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/searah-brings-guntong-c-wells-onstream-30-days-early-offshore-malaysia-81325",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
           "title": "Petronas Eyes 2030 Startup for Suriname's Offshore Gas Development",
           "summary": "Malaysian state-controlled energy producer Petronas still expects first gas from its offshore Block 52 project in Suriname in 2030 and is targeting startup in the first half of that year…",
           "date": "2026-11-30",
@@ -9302,20 +9351,20 @@
           "region": "SEA"
         },
         {
-          "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
-          "summary": "By Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) –A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as...",
-          "date": "2026-11-29",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
           "title": "Petronas Makes First Delivery of Bio-LNG from Malaysia to Japan",
           "summary": "Petronas said it had delivered its maiden cargo of bio-liquefied natural gas from Malaysia to Japan under an agreement with Tokyo Gas.",
           "date": "2026-11-29",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/petronas_makes_first_delivery_of_biolng_from_malaysia_to_japan-29-nov-2026-185186-article/?rss=true",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
+          "summary": "By Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) –A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as...",
+          "date": "2026-11-29",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/",
           "relevant": false,
           "region": "SEA"
         },
