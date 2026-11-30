@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T19:01:09Z",
+  "last_updated": "2026-11-30T20:01:01Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -312,6 +312,22 @@
       "short_title": "Tenders",
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
+        {
+          "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
+          "summary": "Cheniere Energy announced Monday that it has reached a positive final investment decision (FID) on the first phase of its Sabine Pass LNG expansion project in Louisiana, marking another major...",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion/",
+          "relevant": false
+        },
+        {
+          "title": "Trans Mountain to Ship Fully Loaded Tankers by Summer",
+          "summary": "Oil tankers off of Canada’s west coast will be able to carry 50% more crude by the end of next summer, according to Trans Mountain Corp.’s chief executive officer, increasing volumes available for sale to Asian markets.",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/trans-mountain-to-ship-fully-loaded-tankers-by-summer/",
+          "relevant": false
+        },
         {
           "title": "Seamec awards fresh subsea work to Adsun",
           "summary": "Indian offshore services provider Seamec has awarded a contract to compatriot Adsun Offshore Diving Contractors for subsea work on an offshore pipeline replacement project. The agreement covers diving services aboard…",
@@ -9297,24 +9313,6 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
-          "title": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
-          "summary": "The United Arab Emirates agreed to help Japan replenish depleted crude stockpiles and expand its own oil storage capacity in the country, following a similar deal between the Asian nation and Saudi Arabia.",
-          "date": "2026-11-30",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles/",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "Satellites Show Saudi Oil Loadings In Gulf Pick Up After Lull",
-          "summary": "By Julian Lee Nov 29, 2026 (Bloomberg) –Three oil tankers appeared to load crude at Saudi Arabia’s main export installations inside the Persian Gulf, a sign that activity might be set...",
-          "date": "2026-11-30",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull/",
-          "relevant": true,
-          "region": "KSA"
-        },
-        {
           "title": "Simandou sends first bulkers to Europe",
           "summary": "Guinea’s giant Simandou iron ore project has shipped its first cargoes to Europe, opening a new Atlantic trade after almost a year of exports exclusively to China. The Singapore-flagged, 82,050 dwt Tower Point…",
           "date": "2026-11-30",
@@ -9340,6 +9338,24 @@
           "source_url": "https://www.oedigital.com/news/544596-petronas-eyes-2030-startup-for-suriname-s-offshore-gas-development",
           "relevant": false,
           "region": "SEA"
+        },
+        {
+          "title": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
+          "summary": "The United Arab Emirates agreed to help Japan replenish depleted crude stockpiles and expand its own oil storage capacity in the country, following a similar deal between the Asian nation and Saudi Arabia.",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles/",
+          "relevant": true,
+          "region": "UAE"
+        },
+        {
+          "title": "Satellites Show Saudi Oil Loadings In Gulf Pick Up After Lull",
+          "summary": "By Julian Lee Nov 29, 2026 (Bloomberg) –Three oil tankers appeared to load crude at Saudi Arabia’s main export installations inside the Persian Gulf, a sign that activity might be set...",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull/",
+          "relevant": true,
+          "region": "KSA"
         },
         {
           "title": "CMA CGM takes plunge into car carrier ownership",
