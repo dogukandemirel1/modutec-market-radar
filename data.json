@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T13:01:11Z",
+  "last_updated": "2026-11-30T14:01:04Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -326,6 +326,14 @@
           "date": "2026-11-30",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/oceanstar-elite-and-weihua-strike-fpso-hull-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Petronas broadens Vietnam upstream position with three PSCs",
+          "summary": "Petronas subsidiary PC Vietnam has received certification for three offshore Vietnam production sharing contracts in blocks containing the Ca Voi Xanh gas field.",
+          "date": "2026-11-30",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/petronas-vietnam-upstream-position-three-pscs/",
           "relevant": false
         },
         {
@@ -5209,6 +5217,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Russia Sets New Ambitious NSR Shipping Targets Despite Stagnant Traffic and Shipbuilding Delays",
+          "summary": "Russia has again set ambitious new cargo targets for the Northern Sea Route (NSR), aiming to increase annual shipments to as much as 150.6 million tonnes by 2035, despite years of stagnant traffic and persistent delays…",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/russia-sets-new-ambitious-nsr-shipping-targets-despite-stagnant-traffic-and-shipbuilding-delays/",
+          "relevant": false
+        },
+        {
           "title": "Yang Ming sets sights on 24,000 teu club",
           "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said…",
           "date": "2026-11-30",
@@ -5222,6 +5238,14 @@
           "date": "2026-11-30",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/all-to-play-for-as-imo-convenes-for-crunch-climate-talks/",
+          "relevant": false
+        },
+        {
+          "title": "Iberdrola Gets Final Approval for Caruna Acquisition",
+          "summary": "Iberdrola said it had hurdled a Foreign Subsidies Regulation review by the European Commission for its EUR 5 billion acquisition of an 80 percent stake in Caruna, Finland's biggest electricity distribution operator.",
+          "date": "2026-11-30",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/iberdrola_gets_final_approval_for_caruna_acquisition-30-nov-2026-185195-article/?rss=true",
           "relevant": false
         },
         {
@@ -5265,19 +5289,19 @@
           "relevant": false
         },
         {
-          "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
-          "summary": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a…",
-          "date": "2026-11-27",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
-          "relevant": false
-        },
-        {
           "title": "Eni, Petronas Receive Indonesian Approval for Geliga Gas Project",
           "summary": "The project targets 5.9 trillion cubic feet of gas in place and 250 million barrels of associated condensate.",
           "date": "2026-11-27",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/eni_petronas_receive_indonesian_approval_for_geliga_gas_project-27-nov-2026-185185-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
+          "summary": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a…",
+          "date": "2026-11-27",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
           "relevant": false
         },
         {
