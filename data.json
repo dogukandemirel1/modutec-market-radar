@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T15:15:11Z",
+  "last_updated": "2026-11-30T16:01:07Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5224,6 +5224,14 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "IMO Faces Pivotal Week on Global Shipping Carbon Rules",
+          "summary": "Governments gathered at the International Maritime Organization (IMO) in London on Monday for a pivotal week of negotiations over the future of global shipping emissions regulations, with the fate of...",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/imo-faces-pivotal-week-on-global-shipping-carbon-rules/",
+          "relevant": false
+        },
         {
           "title": "Russia Sets New Ambitious NSR Shipping Targets Despite Stagnant Traffic and Shipbuilding Delays",
           "summary": "Russia has again set ambitious new cargo targets for the Northern Sea Route (NSR), aiming to increase annual shipments to as much as 150.6 million tonnes by 2035, despite years of stagnant traffic and persistent delays…",
