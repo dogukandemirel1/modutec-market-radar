@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T07:01:01Z",
+  "last_updated": "2026-11-30T08:01:05Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -305,11 +305,11 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
-          "title": "Netherlands opens 2GW offshore wind tender",
-          "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened…",
-          "date": "2026-11-27",
+          "title": "NYK clears final hurdles for NS United takeover",
+          "summary": "Japanese shipping giant Nippon Yusen Kaisha (NYK) is moving ahead with its near-$1bn takeover of NS United Kaiun after clearing the regulatory hurdles needed to launch a tender offer for the dry bulk shipping group. The…",
+          "date": "2026-11-30",
           "source_name": "Splash247",
-          "source_url": "https://splash247.com/netherlands-opens-2gw-offshore-wind-tender/",
+          "source_url": "https://splash247.com/nyk-clears-final-hurdles-for-ns-united-takeover/",
           "relevant": false
         },
         {
@@ -358,6 +358,14 @@
           "date": "2026-11-27",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/petronas-staatsolie-1-6bn-fid-suriname-gas-field/",
+          "relevant": false
+        },
+        {
+          "title": "Netherlands opens 2GW offshore wind tender",
+          "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened…",
+          "date": "2026-11-27",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/netherlands-opens-2gw-offshore-wind-tender/",
           "relevant": false
         },
         {
@@ -5121,6 +5129,22 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Germany warns Kyiv against further ship strikes in the Baltic",
+          "summary": "Germany has privately warned Ukraine that further attacks on Russian shipping in the Baltic Sea could jeopardise Berlin’s military support for Kyiv, as the geographical expansion of the maritime war causes increasing…",
+          "date": "2026-11-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/germany-warns-kyiv-against-further-ship-strikes-in-the-baltic/",
+          "relevant": false
+        },
+        {
+          "title": "All to play for as IMO convenes for crunch climate talks",
+          "summary": "Shipping’s regulatory future hangs in the balance as the International Maritime Organization (IMO) convenes in London this week for the 85th session of its Marine Environment Protection Committee (MEPC), with the fate…",
+          "date": "2026-11-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/all-to-play-for-as-imo-convenes-for-crunch-climate-talks/",
+          "relevant": false
+        },
+        {
           "title": "When governments cannot agree, how do shipowners invest?",
           "summary": "On the back of a wishy-washy COP31, Sunil Kapoor has this curtain raiser for this week’s MEPC meeting at IMO headquarters. Recently, during a discussion with a few guests from Japan, they asked why we were not…",
           "date": "2026-11-30",
@@ -9116,15 +9140,6 @@
           "region": "SEA"
         },
         {
-          "title": "Precious Shipping lines up five-ship buying spree",
-          "summary": "Thailand’s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia’s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry…",
-          "date": "2026-11-27",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
           "title": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations",
           "summary": "An attack on Saudi Arabia's oil refinery in the southern province of Jazan temporarily halted some of the facility's operations and killed one worker, the latest assault by Yemen's Iran-backed Houthis on the kingdom's…",
           "date": "2026-11-27",
@@ -9132,6 +9147,15 @@
           "source_url": "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/?rss=true",
           "relevant": true,
           "region": "KSA"
+        },
+        {
+          "title": "Precious Shipping lines up five-ship buying spree",
+          "summary": "Thailand’s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia’s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry…",
+          "date": "2026-11-27",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
+          "relevant": false,
+          "region": "SEA"
         },
         {
           "title": "Houthis Strike Saudi Ports on Red Sea",
