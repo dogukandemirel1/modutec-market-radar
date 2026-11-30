@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T09:01:06Z",
+  "last_updated": "2026-11-30T10:01:03Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -305,6 +305,22 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "OceanSTAR Elite and Weihua strike FPSO hull deal",
+          "summary": "Singapore-based offshore engineering specialist OceanSTAR Elite has signed an agreement with China’s Weihua Group to build standardised floating production hulls. The agreement, signed at Jiangsu Weihua Marine Heavy…",
+          "date": "2026-11-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/oceanstar-elite-and-weihua-strike-fpso-hull-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Finder Energy, TIMOR GAP reach FID on KTJ oil project in Timor-Leste",
+          "summary": "Australian-listed Finder Energy and Timor-Leste's national oil company TIMOR GAP have taken a final investment decision (FID) on the Kuda Tasi and Jahal (KTJ) oil development offshore Timor-Leste.",
+          "date": "2026-11-30",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project/",
+          "relevant": false
+        },
+        {
           "title": "NYK clears final hurdles for NS United takeover",
           "summary": "Japanese shipping giant Nippon Yusen Kaisha (NYK) is moving ahead with its near-$1bn takeover of NS United Kaiun after clearing the regulatory hurdles needed to launch a tender offer for the dry bulk shipping group. The…",
           "date": "2026-11-30",
@@ -358,6 +374,14 @@
           "date": "2026-11-27",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/petronas-staatsolie-1-6bn-fid-suriname-gas-field/",
+          "relevant": false
+        },
+        {
+          "title": "Northrop Grumman wins $1.1bn US Navy contract for E-130J test aircraft",
+          "summary": "Northrop Grumman has received a $1.13bn contract modification from the US Navy to proceed with the design, development, and delivery of three E-130J system demonstration test articles and associated initial spares. The…",
+          "date": "2026-11-27",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/northrop-grumman-e-130j-us-navy/",
           "relevant": false
         },
         {
@@ -473,14 +497,6 @@
           "relevant": false
         },
         {
-          "title": "Saipem secures $650m Saudi offshore EPCI work from Aramco",
-          "summary": "Saipem has secured two offshore contracts worth around $650m from Aramco for EPCI work at five fields in Saudi Arabia.",
-          "date": "2026-11-25",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/saipem-650m-saudi-offshore-aramco/",
-          "relevant": true
-        },
-        {
           "title": "HII wins $186m Royal Navy contract for REMUS 620 mine-hunting fleet",
           "summary": "The UK's NAD Group has awarded HII a contract to supply REMUS 620 UUVs for the Royal Navy's Mine-Hunting Capability (MHC) programme. The post HII wins $186m Royal Navy contract for REMUS 620 mine-hunting fleet appeared…",
           "date": "2026-11-25",
@@ -527,6 +543,14 @@
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544572-johan-castberg-oil-field-s-output-curtailed-by-offloading-system-fault",
           "relevant": false
+        },
+        {
+          "title": "Saipem secures $650m Saudi offshore EPCI work from Aramco",
+          "summary": "Saipem has secured two offshore contracts worth around $650m from Aramco for EPCI work at five fields in Saudi Arabia.",
+          "date": "2026-11-25",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/saipem-650m-saudi-offshore-aramco/",
+          "relevant": true
         },
         {
           "title": "ADNOC Places Restrictions on Tankers After Attacks",
@@ -5241,19 +5265,19 @@
           "relevant": false
         },
         {
-          "title": "Eldridge-led consortium to acquire Lukoil International assets",
-          "summary": "A consortium led by US investment firm Eldridge has agreed to acquire Lukoil International (LIG), in a transaction that would shift ownership of the Russian group’s non-Russian oil and gas assets to American and allied…",
-          "date": "2026-11-26",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/eldridge-consortium-to-acquire-lukoil-assets/",
-          "relevant": false
-        },
-        {
           "title": "Pratt & Whitney receives $2.53bn F-35 engine sustainment contract",
           "summary": "RTX’s Pratt & Whitney and Pratt & Whitney Military Engines divisions have received a $2.53bn US Navy contract action to sustain F135 propulsion systems used by F-35 Lightning II aircraft. The post Pratt & Whitney…",
           "date": "2026-11-26",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/pratt-whitney-f135-engines-2/",
+          "relevant": false
+        },
+        {
+          "title": "Eldridge-led consortium to acquire Lukoil International assets",
+          "summary": "A consortium led by US investment firm Eldridge has agreed to acquire Lukoil International (LIG), in a transaction that would shift ownership of the Russian group’s non-Russian oil and gas assets to American and allied…",
+          "date": "2026-11-26",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/eldridge-consortium-to-acquire-lukoil-assets/",
           "relevant": false
         },
         {
@@ -7921,6 +7945,14 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "LetkoBrosseau plans to oppose Canadian Natural’s $1.8bn Advantage bid",
+          "summary": "Investment manager Letko, Brosseau & Associates (LetkoBrosseau) has announced its intention to vote against the proposed C$2.53bn ($1.77bn) acquisition of Advantage Energy by Canadian Natural Resources.",
+          "date": "2026-11-30",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/letkobrosseau-oppose-canadian-naturals-advantage-bid/",
+          "relevant": false
+        },
+        {
           "title": "Marine Alliance snaps up German marine insurance broker Marincon",
           "summary": "Norwegian marine insurance group Marine Alliance has acquired Hamburg-based Marincon, adding a fourth specialist brokerage to its growing European network. The company has taken full ownership of Marincon GmbH & Co. KG…",
           "date": "2026-11-27",
@@ -9120,6 +9152,24 @@
           "source_url": "https://gcaptain.com/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull/",
           "relevant": true,
           "region": "KSA"
+        },
+        {
+          "title": "Simandou sends first bulkers to Europe",
+          "summary": "Guinea’s giant Simandou iron ore project has shipped its first cargoes to Europe, opening a new Atlantic trade after almost a year of exports exclusively to China. The Singapore-flagged, 82,050 dwt Tower Point…",
+          "date": "2026-11-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/simandou-sends-first-bulkers-to-europe/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Petronas Eyes 2030 Startup for Suriname's Offshore Gas Development",
+          "summary": "Malaysian state-controlled energy producer Petronas still expects first gas from its offshore Block 52 project in Suriname in 2030 and is targeting startup in the first half of that year…",
+          "date": "2026-11-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544596-petronas-eyes-2030-startup-for-suriname-s-offshore-gas-development",
+          "relevant": false,
+          "region": "SEA"
         },
         {
           "title": "CMA CGM takes plunge into car carrier ownership",
