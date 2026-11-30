@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T03:01:06Z",
+  "last_updated": "2026-11-30T04:01:00Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -9080,6 +9080,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Satellites Show Saudi Oil Loadings In Gulf Pick Up After Lull",
+          "summary": "By Julian Lee Nov 29, 2026 (Bloomberg) –Three oil tankers appeared to load crude at Saudi Arabia’s main export installations inside the Persian Gulf, a sign that activity might be set...",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull/",
+          "relevant": true,
+          "region": "KSA"
+        },
         {
           "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
           "summary": "By Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) –A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as...",
