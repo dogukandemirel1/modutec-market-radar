@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T11:01:07Z",
+  "last_updated": "2026-11-30T12:01:15Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -305,19 +305,19 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
-          "title": "Finder Energy, TIMOR GAP reach FID on KTJ oil project in Timor-Leste",
-          "summary": "Australian-listed Finder Energy and Timor-Leste's national oil company TIMOR GAP have taken a final investment decision (FID) on the Kuda Tasi and Jahal (KTJ) oil development offshore Timor-Leste.",
+          "title": "Seamec awards fresh subsea work to Adsun",
+          "summary": "Indian offshore services provider Seamec has awarded a contract to compatriot Adsun Offshore Diving Contractors for subsea work on an offshore pipeline replacement project. The agreement covers diving services aboard…",
           "date": "2026-11-30",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project/",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/seamec-awards-fresh-subsea-work-to-adsun/",
           "relevant": false
         },
         {
-          "title": "Johan Castberg Oilfield Ramps Up Production Following Repairs",
-          "summary": "Equinor's Arctic Johan Castberg oilfield began ramping up production on Friday after repairs and has since offloaded one cargo, a spokesperson for the Norwegian company said on Monday…",
+          "title": "Timor-Leste offshore oil project moves ahead with $583m investment",
+          "summary": "Australia’s Finder Energy and Timor-Leste’s national oil company, Timor GAP, have made the final investment decision on the $583m Kuda Tasi and Jahal (KTJ) offshore oil development. The investment decision comes…",
           "date": "2026-11-30",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544597-johan-castberg-oilfield-ramps-up-production-following-repairs",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/timor-leste-offshore-oil-project-moves-ahead-with-583m-investment/",
           "relevant": false
         },
         {
@@ -326,6 +326,46 @@
           "date": "2026-11-30",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/oceanstar-elite-and-weihua-strike-fpso-hull-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Finder Energy, TIMOR GAP reach FID on KTJ oil project in Timor-Leste",
+          "summary": "Australian-listed Finder Energy and Timor-Leste's national oil company TIMOR GAP have taken a final investment decision (FID) on the Kuda Tasi and Jahal (KTJ) oil development offshore Timor-Leste.",
+          "date": "2026-11-30",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project/",
+          "relevant": false
+        },
+        {
+          "title": "Equinor Faces Eight-Week Bacalhau Shutdown After FPSO Incident off Brazil",
+          "summary": "Equinor has suspended production at its Bacalhau oil field offshore Brazil following a dropped-object incident on the field's floating production, storage and offloading (FPSO) vessel…",
+          "date": "2026-11-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544600-equinor-faces-eight-week-bacalhau-shutdown-after-fpso-incident-off-brazil",
+          "relevant": false
+        },
+        {
+          "title": "Vår Energi Brings Balder Phase VI Onstream in North Sea",
+          "summary": "Vår Energi has started oil production from its Balder Phase VI project in the North Sea through the Jotun floating production, storage and offloading (FPSO) vessel…",
+          "date": "2026-11-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544599-v-r-energi-brings-balder-phase-vi-onstream-in-north-sea",
+          "relevant": false
+        },
+        {
+          "title": "Equinor Keeps Odfjell Drilling’s Deepsea Atlantic Rig on Contract Into 2028",
+          "summary": "Equinor has exercised an option for an additional well using Odfjell Drilling's Deepsea Atlantic semi-submersible rig, extending the unit's firm contract into the middle of the first quarter of 2028…",
+          "date": "2026-11-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544598-equinor-keeps-odfjell-drilling-s-deepsea-atlantic-rig-on-contract-into-2028",
+          "relevant": false
+        },
+        {
+          "title": "Johan Castberg Oilfield Ramps Up Production Following Repairs",
+          "summary": "Equinor's Arctic Johan Castberg oilfield began ramping up production on Friday after repairs and has since offloaded one cargo, a spokesperson for the Norwegian company said on Monday…",
+          "date": "2026-11-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544597-johan-castberg-oilfield-ramps-up-production-following-repairs",
           "relevant": false
         },
         {
@@ -5217,19 +5257,19 @@
           "relevant": false
         },
         {
-          "title": "Building a Culture of Safety: Leadership, Accountability, and Workforce Commitment",
-          "summary": "In the ship repair industry, safety is more than a regulatory requirement or a box to check. It is a fundamental part of successful operations and a responsibility that must be reinforced...",
-          "date": "2026-11-27",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/building-a-culture-of-safety-leadership-accountability-and-workforce-commitment/",
-          "relevant": false
-        },
-        {
           "title": "Eni, Petronas Receive Indonesian Approval for Geliga Gas Project",
           "summary": "The project targets 5.9 trillion cubic feet of gas in place and 250 million barrels of associated condensate.",
           "date": "2026-11-27",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/eni_petronas_receive_indonesian_approval_for_geliga_gas_project-27-nov-2026-185185-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Building a Culture of Safety: Leadership, Accountability, and Workforce Commitment",
+          "summary": "In the ship repair industry, safety is more than a regulatory requirement or a box to check. It is a fundamental part of successful operations and a responsibility that must be reinforced...",
+          "date": "2026-11-27",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/building-a-culture-of-safety-leadership-accountability-and-workforce-commitment/",
           "relevant": false
         },
         {
@@ -9153,6 +9193,15 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
+          "title": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
+          "summary": "The United Arab Emirates agreed to help Japan replenish depleted crude stockpiles and expand its own oil storage capacity in the country, following a similar deal between the Asian nation and Saudi Arabia.",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles/",
+          "relevant": true,
+          "region": "UAE"
+        },
+        {
           "title": "Satellites Show Saudi Oil Loadings In Gulf Pick Up After Lull",
           "summary": "By Julian Lee Nov 29, 2026 (Bloomberg) –Three oil tankers appeared to load crude at Saudi Arabia’s main export installations inside the Persian Gulf, a sign that activity might be set...",
           "date": "2026-11-30",
@@ -9162,20 +9211,20 @@
           "region": "KSA"
         },
         {
-          "title": "Petronas Eyes 2030 Startup for Suriname's Offshore Gas Development",
-          "summary": "Malaysian state-controlled energy producer Petronas still expects first gas from its offshore Block 52 project in Suriname in 2030 and is targeting startup in the first half of that year…",
-          "date": "2026-11-30",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544596-petronas-eyes-2030-startup-for-suriname-s-offshore-gas-development",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
           "title": "Simandou sends first bulkers to Europe",
           "summary": "Guinea’s giant Simandou iron ore project has shipped its first cargoes to Europe, opening a new Atlantic trade after almost a year of exports exclusively to China. The Singapore-flagged, 82,050 dwt Tower Point…",
           "date": "2026-11-30",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/simandou-sends-first-bulkers-to-europe/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Petronas Eyes 2030 Startup for Suriname's Offshore Gas Development",
+          "summary": "Malaysian state-controlled energy producer Petronas still expects first gas from its offshore Block 52 project in Suriname in 2030 and is targeting startup in the first half of that year…",
+          "date": "2026-11-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544596-petronas-eyes-2030-startup-for-suriname-s-offshore-gas-development",
           "relevant": false,
           "region": "SEA"
         },
