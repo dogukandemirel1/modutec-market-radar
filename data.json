@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T12:01:15Z",
+  "last_updated": "2026-11-30T13:01:11Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -337,11 +337,11 @@
           "relevant": false
         },
         {
-          "title": "Equinor Faces Eight-Week Bacalhau Shutdown After FPSO Incident off Brazil",
+          "title": "Eight-Week Shutdown Looms for Bacalhau FPSO After Incident off Brazil",
           "summary": "Equinor has suspended production at its Bacalhau oil field offshore Brazil following a dropped-object incident on the field's floating production, storage and offloading (FPSO) vessel…",
           "date": "2026-11-30",
           "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544600-equinor-faces-eight-week-bacalhau-shutdown-after-fpso-incident-off-brazil",
+          "source_url": "https://www.oedigital.com/news/544600-eight-week-shutdown-looms-for-bacalhau-fpso-after-incident-off-brazil",
           "relevant": false
         },
         {
@@ -366,6 +366,14 @@
           "date": "2026-11-30",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544597-johan-castberg-oilfield-ramps-up-production-following-repairs",
+          "relevant": false
+        },
+        {
+          "title": "Equinor Faces Eight-Week Bacalhau Shutdown After FPSO Incident off Brazil",
+          "summary": "Equinor has suspended production at its Bacalhau oil field offshore Brazil following a dropped-object incident on the field's floating production, storage and offloading (FPSO) vessel…",
+          "date": "2026-11-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544600-equinor-faces-eight-week-bacalhau-shutdown-after-fpso-incident-off-brazil",
           "relevant": false
         },
         {
@@ -5200,6 +5208,14 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "Yang Ming sets sights on 24,000 teu club",
+          "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said…",
+          "date": "2026-11-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
+          "relevant": false
+        },
         {
           "title": "All to play for as IMO convenes for crunch climate talks",
           "summary": "Shipping’s regulatory future hangs in the balance as the International Maritime Organization (IMO) convenes in London this week for the 85th session of its Marine Environment Protection Committee (MEPC), with the fate…",
