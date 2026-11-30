@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T10:01:03Z",
+  "last_updated": "2026-11-30T11:01:07Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -305,19 +305,27 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
-          "title": "OceanSTAR Elite and Weihua strike FPSO hull deal",
-          "summary": "Singapore-based offshore engineering specialist OceanSTAR Elite has signed an agreement with China’s Weihua Group to build standardised floating production hulls. The agreement, signed at Jiangsu Weihua Marine Heavy…",
-          "date": "2026-11-30",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/oceanstar-elite-and-weihua-strike-fpso-hull-deal/",
-          "relevant": false
-        },
-        {
           "title": "Finder Energy, TIMOR GAP reach FID on KTJ oil project in Timor-Leste",
           "summary": "Australian-listed Finder Energy and Timor-Leste's national oil company TIMOR GAP have taken a final investment decision (FID) on the Kuda Tasi and Jahal (KTJ) oil development offshore Timor-Leste.",
           "date": "2026-11-30",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project/",
+          "relevant": false
+        },
+        {
+          "title": "Johan Castberg Oilfield Ramps Up Production Following Repairs",
+          "summary": "Equinor's Arctic Johan Castberg oilfield began ramping up production on Friday after repairs and has since offloaded one cargo, a spokesperson for the Norwegian company said on Monday…",
+          "date": "2026-11-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544597-johan-castberg-oilfield-ramps-up-production-following-repairs",
+          "relevant": false
+        },
+        {
+          "title": "OceanSTAR Elite and Weihua strike FPSO hull deal",
+          "summary": "Singapore-based offshore engineering specialist OceanSTAR Elite has signed an agreement with China’s Weihua Group to build standardised floating production hulls. The agreement, signed at Jiangsu Weihua Marine Heavy…",
+          "date": "2026-11-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/oceanstar-elite-and-weihua-strike-fpso-hull-deal/",
           "relevant": false
         },
         {
@@ -9154,20 +9162,20 @@
           "region": "KSA"
         },
         {
-          "title": "Simandou sends first bulkers to Europe",
-          "summary": "Guinea’s giant Simandou iron ore project has shipped its first cargoes to Europe, opening a new Atlantic trade after almost a year of exports exclusively to China. The Singapore-flagged, 82,050 dwt Tower Point…",
-          "date": "2026-11-30",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/simandou-sends-first-bulkers-to-europe/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
           "title": "Petronas Eyes 2030 Startup for Suriname's Offshore Gas Development",
           "summary": "Malaysian state-controlled energy producer Petronas still expects first gas from its offshore Block 52 project in Suriname in 2030 and is targeting startup in the first half of that year…",
           "date": "2026-11-30",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544596-petronas-eyes-2030-startup-for-suriname-s-offshore-gas-development",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Simandou sends first bulkers to Europe",
+          "summary": "Guinea’s giant Simandou iron ore project has shipped its first cargoes to Europe, opening a new Atlantic trade after almost a year of exports exclusively to China. The Singapore-flagged, 82,050 dwt Tower Point…",
+          "date": "2026-11-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/simandou-sends-first-bulkers-to-europe/",
           "relevant": false,
           "region": "SEA"
         },
