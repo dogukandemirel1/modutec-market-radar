@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T12:01:06Z",
+  "last_updated": "2026-12-01T13:01:09Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -8,6 +8,14 @@
       "short_title": "Day-Rates",
       "description": "Benchmark day-rate trends for jackups, floaters and offshore support vessels across key regions.",
       "items": [
+        {
+          "title": "LA Earthquakes Trigger Chevron Refinery Safety System",
+          "summary": "'This unplanned utilization of the facility's safety flare system does not pose a safety risk to the community', Chevron told Rigzone.",
+          "date": "2026-12-01",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/la_earthquakes_trigger_chevron_refinery_safety_system-01-dec-2026-185205-article/?rss=true",
+          "relevant": false
+        },
         {
           "title": "Equinor adds one more well to Deepsea Atlantic contract",
           "summary": "Equinor has taken up a priced option for one more well on Odfjell Drilling’s semisubmersible Deepsea Atlantic, which extends the rig’s firm contract to mid-Q1 2028. The well will be drilled in direct continuation of the…",
@@ -321,6 +329,14 @@
           "relevant": false
         },
         {
+          "title": "Petronas Takes Over Vietnamese Gas Field from ExxonMobil",
+          "summary": "The Malaysian company secured additional Vietnamese blocks that include the Blue Whale field, for which ExxonMobil had already awarded a contract for a gas-to-power development.",
+          "date": "2026-12-01",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/petronas_takes_over_vietnamese_gas_field_from_exxonmobil-01-dec-2026-185206-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "BPCL Eyes $9B Debt to Build Indian Refinery",
           "summary": "State-owned Bharat Petroleum plans to raise about INR 823 billion through loans to build its first new refinery in 15 years, betting on India's growing fuel demand even as global consumption nears a peak.",
           "date": "2026-12-01",
@@ -343,6 +359,14 @@
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/eni-ypf-xrg-fid-argentina-lng/",
           "relevant": true
+        },
+        {
+          "title": "Shearwater Lands Four-Month Seismic Job Offshore Angola",
+          "summary": "Shearwater Geoservices has secured a contract from TotalEnergies for a four-dimensional (4D) towed streamer seismic survey offshore Angola, with operations scheduled…",
+          "date": "2026-12-01",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544630-shearwater-lands-four-month-seismic-job-offshore-angola",
+          "relevant": false
         },
         {
           "title": "Inpex Buys Into Petronas-Operated Oil Project Offshore Indonesia",
@@ -513,14 +537,6 @@
           "relevant": false
         },
         {
-          "title": "Iran, Turkey Extend Natural Gas Deal",
-          "summary": "Turkey extended its long-term natural gas import contract with Iran, according to people familiar with the matter.",
-          "date": "2026-11-27",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/iran_turkey_extend_natural_gas_deal-27-nov-2026-185188-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "CB&I wins five-year extension from Serica Energy in UK North Sea",
           "summary": "Chicago Bridge & Iron Company (CB&I) has secured a five-year contract extension from Serica Energy for well delivery and well operatorship services in the UK North Sea.",
           "date": "2026-11-27",
@@ -534,6 +550,14 @@
           "date": "2026-11-27",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/northrop-grumman-e-130j-us-navy/",
+          "relevant": false
+        },
+        {
+          "title": "Iran, Turkey Extend Natural Gas Deal",
+          "summary": "Turkey extended its long-term natural gas import contract with Iran, according to people familiar with the matter.",
+          "date": "2026-11-27",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/iran_turkey_extend_natural_gas_deal-27-nov-2026-185188-article/?rss=true",
           "relevant": false
         },
         {
@@ -5217,6 +5241,14 @@
           "relevant": false
         },
         {
+          "title": "Jan De Nul's Record-Breaking Cable Layer Sets Sail for First Assignment",
+          "summary": "Jan De Nul has commissioned its new cable laying vessel (CLV) Fleeming Jenkin, described as the world's largest of its kind, with a cable-carrying capacity of 28…",
+          "date": "2026-12-01",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544628-jan-de-nul-s-record-breaking-cable-layer-sets-sail-for-first-assignment",
+          "relevant": false
+        },
+        {
           "title": "Capability gets you shortlisted but it’s TCO that wins the charter",
           "summary": "Owners bidding for offshore wind support vessel work should expect charterers to ask harder questions about fuel and carbon. Kevin Brown, commercial and operations director at Bibby Marine, reports. Each autumn, we…",
           "date": "2026-12-01",
@@ -9110,6 +9142,15 @@
           "date": "2026-12-01",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Conrad Advances Mako Gas Project with MOPU Construction Start",
+          "summary": "Conrad Asia Energy has marked the first steel cutting for the mobile offshore production unit (MOPU) destined for its Mako gas development offshore Indonesia, with…",
+          "date": "2026-12-01",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544629-conrad-advances-mako-gas-project-with-mopu-construction-start",
           "relevant": false,
           "region": "SEA"
         },
