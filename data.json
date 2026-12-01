@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T22:30:59Z",
+  "last_updated": "2026-12-01T23:01:16Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -337,6 +337,14 @@
           "relevant": false
         },
         {
+          "title": "Transocean completes landmark $5.8bn Valaris deal",
+          "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/transocean-completes-landmark-5-8bn-valaris-deal/",
+          "relevant": false
+        },
+        {
           "title": "Hakuryu-5 lined up for three-well KTJ development after FID",
           "summary": "Finder Energy and TIMOR GAP took FID on the Kuda Tasi and Jahal (KTJ) oil project offshore Timor-Leste, which will be developed with three offshore production wells. The semisubmersible Hakuryu-5 has been contracted for…",
           "date": "2026-12-01",
@@ -398,14 +406,6 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544625-inpex-buys-into-petronas-operated-oil-project-offshore-indonesia",
-          "relevant": false
-        },
-        {
-          "title": "Transocean completes landmark $5.8bn Valaris deal",
-          "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when…",
-          "date": "2026-12-01",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/transocean-completes-landmark-5-8bn-valaris-deal/",
           "relevant": false
         },
         {
@@ -9233,6 +9233,15 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
+          "title": "Precious Shipping continues fleet overhaul with $7.8m bulker sale",
+          "summary": "Thailand’s Precious Shipping has agreed to sell another ageing handysize bulk carrier for $7.77m, continuing the Khalid Hashim-led company’s drive to replace older tonnage with larger and more efficient ships. The…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
           "title": "Halliburton field-tests slimhole look-ahead LWD system with Aramco",
           "summary": "Halliburton and Aramco carried out the first field deployment of a 4¾-in. horizontal look-ahead resistivity system for slimhole wells, developed under their joint Project BASIR. The logging-while-drilling tool is part…",
           "date": "2026-12-01",
@@ -9265,15 +9274,6 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544626-petronas-takes-operatorship-of-three-blocks-offshore-vietnam",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Precious Shipping continues fleet overhaul with $7.8m bulker sale",
-          "summary": "Thailand’s Precious Shipping has agreed to sell another ageing handysize bulk carrier for $7.77m, continuing the Khalid Hashim-led company’s drive to replace older tonnage with larger and more efficient ships. The…",
-          "date": "2026-12-01",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/",
           "relevant": false,
           "region": "SEA"
         },
