@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T17:01:10Z",
+  "last_updated": "2026-12-01T18:01:13Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -8016,6 +8016,14 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "Saab bolsters maritime autonomy with Mythos AI acquisition",
+          "summary": "Swedish defence prime Saab has completed its acquisition of US maritime autonomy specialist Mythos AI for an undisclosed sum. The post Saab bolsters maritime autonomy with Mythos AI acquisition appeared first on Naval…",
+          "date": "2026-12-01",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/saab-mythos-ai-acquisition/",
+          "relevant": false
+        },
         {
           "title": "Transocean Seals Valaris Takeover to Create 68-Rig Offshore Drilling Giant",
           "summary": "Transocean has completed its acquisition of Valaris, creating an offshore drilling company with a combined enterprise value of approximately $16.5 billion, a fleet…",
