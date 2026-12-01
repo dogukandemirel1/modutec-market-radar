@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T06:01:05Z",
+  "last_updated": "2026-12-01T07:01:16Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -313,6 +313,14 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Argentina gives go-ahead to world’s largest FLNG project",
+          "summary": "Argentina is poised to become a major new source of demand for LNG shipping after state-owned energy company YPF, Italy’s Eni, and Abu Dhabi’s XRG announced a final investment decision yesterday on a $51bn development…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/argentina-gives-go-ahead-to-worlds-largest-flng-project/",
+          "relevant": true
+        },
+        {
           "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
           "summary": "Cheniere Energy announced Monday that it has reached a positive final investment decision (FID) on the first phase of its Sabine Pass LNG expansion project in Louisiana, marking another major...",
           "date": "2026-11-30",
@@ -382,6 +390,14 @@
           "date": "2026-11-30",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/bw_offshore_boosts_earnings_outlook-30-nov-2026-185197-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Oil and gas contractors turn to niche growth avenues as their core market shrinks",
+          "summary": "Oil and gas contractors design, build, equip and maintain the world’s energy assets, and their order books depend on what operators choose to commission.",
+          "date": "2026-11-30",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/analyst-comment/oil-gas-contractors-niche-growth/",
           "relevant": false
         },
         {
@@ -5273,19 +5289,19 @@
           "relevant": false
         },
         {
-          "title": "OEEG 2026: international offshore buyers meet China’s supply chain as sanctioned investment heads for $137bn",
-          "summary": "The 2026 Offshore Energy & Engineering Global Conference (OEEG 2026) brought together more than 7,000 participants from 20 countries.",
-          "date": "2026-11-26",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/features/oeeg-2026-international-offshore-buyers-meet-chinas-supply-chain-as-sanctioned-investment-heads-for-137bn/",
-          "relevant": false
-        },
-        {
           "title": "Pratt & Whitney receives $2.53bn F-35 engine sustainment contract",
           "summary": "RTX’s Pratt & Whitney and Pratt & Whitney Military Engines divisions have received a $2.53bn US Navy contract action to sustain F135 propulsion systems used by F-35 Lightning II aircraft. The post Pratt & Whitney…",
           "date": "2026-11-26",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/pratt-whitney-f135-engines-2/",
+          "relevant": false
+        },
+        {
+          "title": "OEEG 2026: international offshore buyers meet China’s supply chain as sanctioned investment heads for $137bn",
+          "summary": "The 2026 Offshore Energy & Engineering Global Conference (OEEG 2026) brought together more than 7,000 participants from 20 countries.",
+          "date": "2026-11-26",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/features/oeeg-2026-international-offshore-buyers-meet-chinas-supply-chain-as-sanctioned-investment-heads-for-137bn/",
           "relevant": false
         },
         {
