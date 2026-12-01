@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T19:01:10Z",
+  "last_updated": "2026-12-01T20:01:02Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -329,6 +329,14 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Argentina Bets Big on Floating LNG With $51 Billion Export Project",
+          "summary": "Argentina’s ambitions to become a major global liquefied natural gas exporter took a significant step forward Monday as energy companies YPF, Eni and XRG announced a final investment decision on...",
+          "date": "2026-12-01",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/argentina-bets-big-on-floating-lng-with-51-billion-export-project/",
+          "relevant": false
+        },
+        {
           "title": "Transocean completes landmark $5.8bn Valaris deal",
           "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when…",
           "date": "2026-12-01",
@@ -425,14 +433,6 @@
           "relevant": false
         },
         {
-          "title": "Trans Mountain to Ship Fully Loaded Tankers by Summer",
-          "summary": "Oil tankers off of Canada’s west coast will be able to carry 50% more crude by the end of next summer, according to Trans Mountain Corp.’s chief executive officer, increasing volumes available for sale to Asian markets.",
-          "date": "2026-11-30",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/trans-mountain-to-ship-fully-loaded-tankers-by-summer/",
-          "relevant": false
-        },
-        {
           "title": "BW Offshore Boosts Earnings Outlook",
           "summary": "Floating production solutions provider BW Offshore raised the lower end of its full-year earnings guidance to reflect increasing contribution from BW Opal, deployed for the Barossa gas project in Australia's Northern…",
           "date": "2026-11-30",
@@ -462,6 +462,14 @@
           "date": "2026-11-30",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project/",
+          "relevant": false
+        },
+        {
+          "title": "Trans Mountain to Ship Fully Loaded Tankers by Summer",
+          "summary": "Oil tankers off of Canada’s west coast will be able to carry 50% more crude by the end of next summer, according to Trans Mountain Corp.’s chief executive officer, increasing volumes available for sale to Asian markets.",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/trans-mountain-to-ship-fully-loaded-tankers-by-summer/",
           "relevant": false
         },
         {
@@ -5249,6 +5257,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "IMO Carbon-Pricing Deal Appears Headed for Another Delay",
+          "summary": "Hopes for a breakthrough in the International Maritime Organization’s long-running negotiations over global shipping emissions appear to be fading, with governments still divided over carbon pricing and parts of the...",
+          "date": "2026-12-01",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/imo-carbon-pricing-deal-appears-headed-for-another-delay/",
+          "relevant": false
+        },
+        {
           "title": "Six-well Gorgon Stage 3 drilling program wins NOPSEMA approval",
           "summary": "Australia’s offshore regulator NOPSEMA accepted Chevron Australia’s environment plan for drilling six subsea production wells at the Geryon and Eurytion gas fields on 23 November 2026. The wells will be clustered around…",
           "date": "2026-12-01",
@@ -5305,14 +5321,6 @@
           "relevant": false
         },
         {
-          "title": "Shipping Coalition Calls for Alternative Global Climate Framework as IMO Talks Open",
-          "summary": "A coalition of 107 shipping organizations is urging governments to break the deadlock over international shipping’s decarbonization rules, calling for a pragmatic alternative global framework as the International…",
-          "date": "2026-11-30",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/shipping-coalition-calls-for-alternative-global-climate-framework-as-imo-talks-open/",
-          "relevant": false
-        },
-        {
           "title": "Hellenic Navy’s Second FDI HN Frigate HS Nearchos Reaches Greece",
           "summary": "The Hellenic Navy's second FDI HN frigate, HS Nearchos (F-602), arrived in Greece on November 30, 2026, welcomed at sea by HS Kimon and USV Pyrpolitis. The post Hellenic Navy’s Second FDI HN Frigate HS Nearchos Reaches…",
           "date": "2026-11-30",
@@ -5326,6 +5334,14 @@
           "date": "2026-11-30",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/iberdrola_gets_final_approval_for_caruna_acquisition-30-nov-2026-185195-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Shipping Coalition Calls for Alternative Global Climate Framework as IMO Talks Open",
+          "summary": "A coalition of 107 shipping organizations is urging governments to break the deadlock over international shipping’s decarbonization rules, calling for a pragmatic alternative global framework as the International…",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/shipping-coalition-calls-for-alternative-global-climate-framework-as-imo-talks-open/",
           "relevant": false
         },
         {
@@ -8016,6 +8032,14 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "UK P&I Club and TT Club Merger Clears Final Regulatory Hurdle",
+          "summary": "The UK P&I Club and TT Club have secured all necessary regulatory approvals for their planned merger, clearing the way for the creation of a new insurance group spanning the...",
+          "date": "2026-12-01",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/uk-pi-club-and-tt-club-merger-clears-final-regulatory-hurdle/",
+          "relevant": false
+        },
         {
           "title": "Transocean closes Valaris deal with combined 68-rig fleet",
           "summary": "Transocean completed its all-stock acquisition of Valaris on 1 December 2026, bringing together a combined fleet of 68 mobile offshore drilling units. The fleet comprises 33 ultra-deepwater drillships, seven harsh…",
