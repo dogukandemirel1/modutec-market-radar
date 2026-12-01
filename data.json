@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T13:01:09Z",
+  "last_updated": "2026-12-01T14:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -7968,6 +7968,14 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "Transocean Seals Valaris Takeover to Create 68-Rig Offshore Drilling Giant",
+          "summary": "Transocean has completed its acquisition of Valaris, creating an offshore drilling company with a combined enterprise value of approximately $16.5 billion, a fleet…",
+          "date": "2026-12-01",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544634-transocean-seals-valaris-takeover-to-create-68-rig-offshore-drilling-giant",
+          "relevant": false
+        },
         {
           "title": "Saipem-Subsea7 Merger Clears Australian Regulatory Hurdle",
           "summary": "Australia's competition regulator approved the proposed merger between Saipem and Subsea7 on Tuesday, removing a regulatory hurdle on a deal that faces opposition…",
