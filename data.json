@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T09:01:07Z",
+  "last_updated": "2026-12-01T10:01:04Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -497,14 +497,6 @@
           "relevant": false
         },
         {
-          "title": "Fincantieri signs contract to construct the 3rd LSS for the Italian Navy",
-          "summary": "The Temporary Grouping of Companies (RTI), led by Fincantieri with the participation of Leonardo, has signed an amendment to the contract with OCCAR (Organisation Conjointe de Coopération en matière d’Armement) for the…",
-          "date": "2026-11-27",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy/",
-          "relevant": false
-        },
-        {
           "title": "Iran, Turkey Extend Natural Gas Deal",
           "summary": "Turkey extended its long-term natural gas import contract with Iran, according to people familiar with the matter.",
           "date": "2026-11-27",
@@ -534,6 +526,14 @@
           "date": "2026-11-27",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/northrop-grumman-e-130j-us-navy/",
+          "relevant": false
+        },
+        {
+          "title": "Fincantieri signs contract to construct the 3rd LSS for the Italian Navy",
+          "summary": "The Temporary Grouping of Companies (RTI), led by Fincantieri with the participation of Leonardo, has signed an amendment to the contract with OCCAR (Organisation Conjointe de Coopération en matière d’Armement) for the…",
+          "date": "2026-11-27",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy/",
           "relevant": false
         },
         {
