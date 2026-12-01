@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T11:01:06Z",
+  "last_updated": "2026-12-01T12:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -329,12 +329,28 @@
           "relevant": false
         },
         {
+          "title": "Cheniere approves FID for phase 1 of Sabine Pass LNG expansion",
+          "summary": "Cheniere Energy approved a final investment decision (FID) for the first phase of its SPL Expansion Project in Cameron Parish, Louisiana, US.",
+          "date": "2026-12-01",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/cheniere-fid-phase-1-sabine-pass-lng-expansion/",
+          "relevant": false
+        },
+        {
           "title": "Eni, YPF and XRG reach FID on 12mtpa Argentina LNG development",
           "summary": "Eni, YPF and ADNOC’s international investment arm XRG have reached a final investment decision (FID) on the Argentina LNG project.",
           "date": "2026-12-01",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/eni-ypf-xrg-fid-argentina-lng/",
           "relevant": true
+        },
+        {
+          "title": "Inpex Buys Into Petronas-Operated Oil Project Offshore Indonesia",
+          "summary": "Inpex has acquired a 40% participating interest in the North Madura II Block offshore East Java, Indonesia, gaining a stake in an oil development where a final investment decision was reached in 2025…",
+          "date": "2026-12-01",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544625-inpex-buys-into-petronas-operated-oil-project-offshore-indonesia",
+          "relevant": false
         },
         {
           "title": "Fuel availability is winning the fuel debate",
@@ -513,19 +529,19 @@
           "relevant": false
         },
         {
-          "title": "Petronas and Staatsolie approve $1.6bn FID for Suriname gas field",
-          "summary": "Petronas, via its subsidiary Petronas Suriname, and Suriname’s state oil company Staatsolie have announced a $1.6bn final investment decision (FID) for the development of the Sloanea gas field in Block 52 offshore the…",
-          "date": "2026-11-27",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/petronas-staatsolie-1-6bn-fid-suriname-gas-field/",
-          "relevant": false
-        },
-        {
           "title": "Northrop Grumman wins $1.1bn US Navy contract for E-130J test aircraft",
           "summary": "Northrop Grumman has received a $1.13bn contract modification from the US Navy to proceed with the design, development, and delivery of three E-130J system demonstration test articles and associated initial spares. The…",
           "date": "2026-11-27",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/northrop-grumman-e-130j-us-navy/",
+          "relevant": false
+        },
+        {
+          "title": "Petronas and Staatsolie approve $1.6bn FID for Suriname gas field",
+          "summary": "Petronas, via its subsidiary Petronas Suriname, and Suriname’s state oil company Staatsolie have announced a $1.6bn final investment decision (FID) for the development of the Sloanea gas field in Block 52 offshore the…",
+          "date": "2026-11-27",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/petronas-staatsolie-1-6bn-fid-suriname-gas-field/",
           "relevant": false
         },
         {
@@ -9088,6 +9104,24 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Precious Shipping continues fleet overhaul with $7.8m bulker sale",
+          "summary": "Thailand’s Precious Shipping has agreed to sell another ageing handysize bulk carrier for $7.77m, continuing the Khalid Hashim-led company’s drive to replace older tonnage with larger and more efficient ships. The…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Petronas Takes Operatorship of Three Blocks Offshore Vietnam",
+          "summary": "Petronas, through its subsidiary PC Vietnam Limited (PCVL), has received an Investment Registration Certificate for three offshore blocks in Vietnam, where it will…",
+          "date": "2026-12-01",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544626-petronas-takes-operatorship-of-three-blocks-offshore-vietnam",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Kumiai Navigation returns to Kawasaki for another VLGC",
           "summary": "Singapore-based Kumiai Navigation has returned to Japan’s Kawasaki Heavy Industries for another very large gas carrier, securing a 10-year charter with Canadian energy group AltaGas for the newbuilding. The company…",
