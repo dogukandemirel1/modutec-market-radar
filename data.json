@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T10:01:04Z",
+  "last_updated": "2026-12-01T11:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -313,22 +313,6 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
-          "title": "Fuel availability is winning the fuel debate",
-          "summary": "The widening gap between LNG and methanol contracting suggests commercial practicality is increasingly shaping container shipping’s energy transition. Alex Byelyavtsev reports. Maersk is committing almost 484,000 teu of…",
-          "date": "2026-12-01",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/fuel-availability-is-winning-the-fuel-debate/",
-          "relevant": false
-        },
-        {
-          "title": "Argentina gives go-ahead to world’s largest FLNG project",
-          "summary": "Argentina is poised to become a major new source of demand for LNG shipping after state-owned energy company YPF, Italy’s Eni, and Abu Dhabi’s XRG announced a final investment decision yesterday on a $51bn development…",
-          "date": "2026-12-01",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/argentina-gives-go-ahead-to-worlds-largest-flng-project/",
-          "relevant": true
-        },
-        {
           "title": "Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG",
           "summary": "The U.S. Navy has awarded Sikorsky a $1.8 billion contract to build 25 MH-60R/CG multi-mission helicopters for the U.S. Coast Guard through 2032. The post Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG…",
           "date": "2026-12-01",
@@ -350,6 +334,22 @@
           "date": "2026-12-01",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/eni-ypf-xrg-fid-argentina-lng/",
+          "relevant": true
+        },
+        {
+          "title": "Fuel availability is winning the fuel debate",
+          "summary": "The widening gap between LNG and methanol contracting suggests commercial practicality is increasingly shaping container shipping’s energy transition. Alex Byelyavtsev reports. Maersk is committing almost 484,000 teu of…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/fuel-availability-is-winning-the-fuel-debate/",
+          "relevant": false
+        },
+        {
+          "title": "Argentina gives go-ahead to world’s largest FLNG project",
+          "summary": "Argentina is poised to become a major new source of demand for LNG shipping after state-owned energy company YPF, Italy’s Eni, and Abu Dhabi’s XRG announced a final investment decision yesterday on a $51bn development…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/argentina-gives-go-ahead-to-worlds-largest-flng-project/",
           "relevant": true
         },
         {
