@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T15:01:08Z",
+  "last_updated": "2026-12-01T16:01:07Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -8,6 +8,14 @@
       "short_title": "Day-Rates",
       "description": "Benchmark day-rate trends for jackups, floaters and offshore support vessels across key regions.",
       "items": [
+        {
+          "title": "Vår Energi and Equinor get drilling permits for North Sea wildcats",
+          "summary": "The Norwegian Offshore Directorate approved drilling permits for two wildcat wells in the North Sea on 24 November 2026. Both wells will be drilled with COSL semisubmersibles. Vår Energi will drill wildcat 35/10-17 S…",
+          "date": "2026-12-01",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/var-energi-and-equinor-get-drilling-permits-for-north-sea-wildcats-81347",
+          "relevant": false
+        },
         {
           "title": "LA Earthquakes Trigger Chevron Refinery Safety System",
           "summary": "'This unplanned utilization of the facility's safety flare system does not pose a safety risk to the community', Chevron told Rigzone.",
@@ -697,19 +705,19 @@
           "relevant": false
         },
         {
-          "title": "Expro to provide flowback for 200-well North Slope development",
-          "summary": "Expro secured a three-year contract with a major US operator to provide well flow management services on Alaska’s Arctic North Slope. The award is Expro’s largest Arctic project to date and includes two one-year…",
-          "date": "2026-11-25",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/expro-to-provide-flowback-for-200-well-north-slope-development-81321",
-          "relevant": false
-        },
-        {
           "title": "HII wins $186m Royal Navy contract for REMUS 620 mine-hunting fleet",
           "summary": "The UK's NAD Group has awarded HII a contract to supply REMUS 620 UUVs for the Royal Navy's Mine-Hunting Capability (MHC) programme. The post HII wins $186m Royal Navy contract for REMUS 620 mine-hunting fleet appeared…",
           "date": "2026-11-25",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/hii-royal-navy-remus-620/",
+          "relevant": false
+        },
+        {
+          "title": "Expro to provide flowback for 200-well North Slope development",
+          "summary": "Expro secured a three-year contract with a major US operator to provide well flow management services on Alaska’s Arctic North Slope. The award is Expro’s largest Arctic project to date and includes two one-year…",
+          "date": "2026-11-25",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/expro-to-provide-flowback-for-200-well-north-slope-development-81321",
           "relevant": false
         },
         {
@@ -5225,6 +5233,30 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "IMO kicks Net-Zero Framework decision into 2027",
+          "summary": "Shipping faces another year of regulatory uncertainty after delegates at the International Maritime Organization (IMO) agreed yesterday not to reconvene the extraordinary session scheduled for Friday, effectively…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/",
+          "relevant": false
+        },
+        {
+          "title": "Yang Ming sets sights on 24,000 teu club",
+          "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
+          "relevant": false
+        },
+        {
+          "title": "Six-well Gorgon Stage 3 drilling program wins NOPSEMA approval",
+          "summary": "Australia’s offshore regulator NOPSEMA accepted Chevron Australia’s environment plan for drilling six subsea production wells at the Geryon and Eurytion gas fields on 23 November 2026. The wells will be clustered around…",
+          "date": "2026-12-01",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/six-well-gorgon-stage-3-drilling-program-wins-nopsema-approval-81343",
+          "relevant": false
+        },
+        {
           "title": "Norway to Roll Out New Work Injury, Illness Compensation Rules Next Year",
           "summary": "New Norwegian regulations expanding the list of insured occupational illnesses and increasing compensation for work-related injuries will take effect next year, the government confirmed.",
           "date": "2026-12-01",
@@ -5249,22 +5281,6 @@
           "relevant": false
         },
         {
-          "title": "IMO kicks Net-Zero Framework decision into 2027",
-          "summary": "Shipping faces another year of regulatory uncertainty after delegates at the International Maritime Organization (IMO) agreed yesterday not to reconvene the extraordinary session scheduled for Friday, effectively…",
-          "date": "2026-12-01",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/",
-          "relevant": false
-        },
-        {
-          "title": "Yang Ming sets sights on 24,000 teu club",
-          "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said…",
-          "date": "2026-12-01",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
-          "relevant": false
-        },
-        {
           "title": "Capability gets you shortlisted but it’s TCO that wins the charter",
           "summary": "Owners bidding for offshore wind support vessel work should expect charterers to ask harder questions about fuel and carbon. Kevin Brown, commercial and operations director at Bibby Marine, reports. Each autumn, we…",
           "date": "2026-12-01",
@@ -5281,22 +5297,6 @@
           "relevant": false
         },
         {
-          "title": "IMO Faces Pivotal Week on Global Shipping Carbon Rules",
-          "summary": "Governments gathered at the International Maritime Organization (IMO) in London on Monday for a pivotal week of negotiations over the future of global shipping emissions regulations, with the fate of...",
-          "date": "2026-11-30",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/imo-faces-pivotal-week-on-global-shipping-carbon-rules/",
-          "relevant": false
-        },
-        {
-          "title": "Russia Sets New Ambitious NSR Shipping Targets Despite Stagnant Traffic and Shipbuilding Delays",
-          "summary": "Russia has again set ambitious new cargo targets for the Northern Sea Route (NSR), aiming to increase annual shipments to as much as 150.6 million tonnes by 2035, despite years of stagnant traffic and persistent delays…",
-          "date": "2026-11-30",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/russia-sets-new-ambitious-nsr-shipping-targets-despite-stagnant-traffic-and-shipbuilding-delays/",
-          "relevant": false
-        },
-        {
           "title": "Hellenic Navy’s Second FDI HN Frigate HS Nearchos Reaches Greece",
           "summary": "The Hellenic Navy's second FDI HN frigate, HS Nearchos (F-602), arrived in Greece on November 30, 2026, welcomed at sea by HS Kimon and USV Pyrpolitis. The post Hellenic Navy’s Second FDI HN Frigate HS Nearchos Reaches…",
           "date": "2026-11-30",
@@ -5310,6 +5310,22 @@
           "date": "2026-11-30",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/iberdrola_gets_final_approval_for_caruna_acquisition-30-nov-2026-185195-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "IMO Faces Pivotal Week on Global Shipping Carbon Rules",
+          "summary": "Governments gathered at the International Maritime Organization (IMO) in London on Monday for a pivotal week of negotiations over the future of global shipping emissions regulations, with the fate of...",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/imo-faces-pivotal-week-on-global-shipping-carbon-rules/",
+          "relevant": false
+        },
+        {
+          "title": "Russia Sets New Ambitious NSR Shipping Targets Despite Stagnant Traffic and Shipbuilding Delays",
+          "summary": "Russia has again set ambitious new cargo targets for the Northern Sea Route (NSR), aiming to increase annual shipments to as much as 150.6 million tonnes by 2035, despite years of stagnant traffic and persistent delays…",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/russia-sets-new-ambitious-nsr-shipping-targets-despite-stagnant-traffic-and-shipbuilding-delays/",
           "relevant": false
         },
         {
@@ -9161,6 +9177,15 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
+          "title": "Precious Shipping continues fleet overhaul with $7.8m bulker sale",
+          "summary": "Thailand’s Precious Shipping has agreed to sell another ageing handysize bulk carrier for $7.77m, continuing the Khalid Hashim-led company’s drive to replace older tonnage with larger and more efficient ships. The…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
           "title": "ADNOC Report Finds Energy AI Investment, Adoption Accelerating",
           "summary": "'AI is creating significant new opportunities for the energy industry to drive greater value, strengthen resilience, and improve safety and reliability', ADNOC MD and Group CEO Ahmed Al Jaber said.",
           "date": "2026-12-01",
@@ -9184,15 +9209,6 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544626-petronas-takes-operatorship-of-three-blocks-offshore-vietnam",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Precious Shipping continues fleet overhaul with $7.8m bulker sale",
-          "summary": "Thailand’s Precious Shipping has agreed to sell another ageing handysize bulk carrier for $7.77m, continuing the Khalid Hashim-led company’s drive to replace older tonnage with larger and more efficient ships. The…",
-          "date": "2026-12-01",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/",
           "relevant": false,
           "region": "SEA"
         },
