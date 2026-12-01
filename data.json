@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T16:01:07Z",
+  "last_updated": "2026-12-01T17:01:10Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -329,6 +329,22 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Transocean completes landmark $5.8bn Valaris deal",
+          "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/transocean-completes-landmark-5-8bn-valaris-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Hakuryu-5 lined up for three-well KTJ development after FID",
+          "summary": "Finder Energy and TIMOR GAP took FID on the Kuda Tasi and Jahal (KTJ) oil project offshore Timor-Leste, which will be developed with three offshore production wells. The semisubmersible Hakuryu-5 has been contracted for…",
+          "date": "2026-12-01",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/hakuryu-5-lined-up-for-three-well-ktj-development-after-fid-81349",
+          "relevant": false
+        },
+        {
           "title": "Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG",
           "summary": "The U.S. Navy has awarded Sikorsky a $1.8 billion contract to build 25 MH-60R/CG multi-mission helicopters for the U.S. Coast Guard through 2032. The post Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG…",
           "date": "2026-12-01",
@@ -425,22 +441,6 @@
           "relevant": false
         },
         {
-          "title": "Vår Energi brings Balder Phase VI onstream",
-          "summary": "Vår Energi started production from Balder Phase VI in the North Sea, with a single trilateral production well tied back to the Jotun FPSO. The project went from final investment decision to first oil in less than 18…",
-          "date": "2026-11-30",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/var-energi-brings-balder-phase-vi-onstream-81332",
-          "relevant": false
-        },
-        {
-          "title": "Serica extends CB&I well delivery contract for five years",
-          "summary": "Serica Energy extended its well delivery and well operatorship contract with CB&I’s Asset Solutions business in the UK North Sea for five years. The scope covers new well construction, complex electrical submersible…",
-          "date": "2026-11-30",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/serica-extends-cbi-well-delivery-contract-for-five-years-81327",
-          "relevant": false
-        },
-        {
           "title": "BW Offshore Boosts Earnings Outlook",
           "summary": "Floating production solutions provider BW Offshore raised the lower end of its full-year earnings guidance to reflect increasing contribution from BW Opal, deployed for the Barossa gas project in Australia's Northern…",
           "date": "2026-11-30",
@@ -470,6 +470,22 @@
           "date": "2026-11-30",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project/",
+          "relevant": false
+        },
+        {
+          "title": "Vår Energi brings Balder Phase VI onstream",
+          "summary": "Vår Energi started production from Balder Phase VI in the North Sea, with a single trilateral production well tied back to the Jotun FPSO. The project went from final investment decision to first oil in less than 18…",
+          "date": "2026-11-30",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/var-energi-brings-balder-phase-vi-onstream-81332",
+          "relevant": false
+        },
+        {
+          "title": "Serica extends CB&I well delivery contract for five years",
+          "summary": "Serica Energy extended its well delivery and well operatorship contract with CB&I’s Asset Solutions business in the UK North Sea for five years. The scope covers new well construction, complex electrical submersible…",
+          "date": "2026-11-30",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/serica-extends-cbi-well-delivery-contract-for-five-years-81327",
           "relevant": false
         },
         {
@@ -5233,22 +5249,6 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
-          "title": "IMO kicks Net-Zero Framework decision into 2027",
-          "summary": "Shipping faces another year of regulatory uncertainty after delegates at the International Maritime Organization (IMO) agreed yesterday not to reconvene the extraordinary session scheduled for Friday, effectively…",
-          "date": "2026-12-01",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/",
-          "relevant": false
-        },
-        {
-          "title": "Yang Ming sets sights on 24,000 teu club",
-          "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said…",
-          "date": "2026-12-01",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
-          "relevant": false
-        },
-        {
           "title": "Six-well Gorgon Stage 3 drilling program wins NOPSEMA approval",
           "summary": "Australia’s offshore regulator NOPSEMA accepted Chevron Australia’s environment plan for drilling six subsea production wells at the Geryon and Eurytion gas fields on 23 November 2026. The wells will be clustered around…",
           "date": "2026-12-01",
@@ -5278,6 +5278,22 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544628-jan-de-nul-s-record-breaking-cable-layer-sets-sail-for-first-assignment",
+          "relevant": false
+        },
+        {
+          "title": "IMO kicks Net-Zero Framework decision into 2027",
+          "summary": "Shipping faces another year of regulatory uncertainty after delegates at the International Maritime Organization (IMO) agreed yesterday not to reconvene the extraordinary session scheduled for Friday, effectively…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/",
+          "relevant": false
+        },
+        {
+          "title": "Yang Ming sets sights on 24,000 teu club",
+          "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
           "relevant": false
         },
         {
@@ -9184,6 +9200,15 @@
           "source_url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/",
           "relevant": false,
           "region": "SEA"
+        },
+        {
+          "title": "Halliburton field-tests slimhole look-ahead LWD system with Aramco",
+          "summary": "Halliburton and Aramco carried out the first field deployment of a 4¾-in. horizontal look-ahead resistivity system for slimhole wells, developed under their joint Project BASIR. The logging-while-drilling tool is part…",
+          "date": "2026-12-01",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/halliburton-field-tests-slimhole-look-ahead-lwd-system-with-aramco-81354",
+          "relevant": true,
+          "region": "KSA"
         },
         {
           "title": "ADNOC Report Finds Energy AI Investment, Adoption Accelerating",
