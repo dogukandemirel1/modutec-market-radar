@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T21:01:08Z",
+  "last_updated": "2026-12-01T22:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -425,14 +425,6 @@
           "relevant": true
         },
         {
-          "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
-          "summary": "Cheniere Energy announced Monday that it has reached a positive final investment decision (FID) on the first phase of its Sabine Pass LNG expansion project in Louisiana, marking another major...",
-          "date": "2026-11-30",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion/",
-          "relevant": false
-        },
-        {
           "title": "BW Offshore Boosts Earnings Outlook",
           "summary": "Floating production solutions provider BW Offshore raised the lower end of its full-year earnings guidance to reflect increasing contribution from BW Opal, deployed for the Barossa gas project in Australia's Northern…",
           "date": "2026-11-30",
@@ -462,6 +454,14 @@
           "date": "2026-11-30",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project/",
+          "relevant": false
+        },
+        {
+          "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
+          "summary": "Cheniere Energy announced Monday that it has reached a positive final investment decision (FID) on the first phase of its Sabine Pass LNG expansion project in Louisiana, marking another major...",
+          "date": "2026-11-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion/",
           "relevant": false
         },
         {
