@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T14:01:06Z",
+  "last_updated": "2026-12-01T15:01:08Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5225,6 +5225,30 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Norway to Roll Out New Work Injury, Illness Compensation Rules Next Year",
+          "summary": "New Norwegian regulations expanding the list of insured occupational illnesses and increasing compensation for work-related injuries will take effect next year, the government confirmed.",
+          "date": "2026-12-01",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/norway_to_roll_out_new_work_injury_illness_compensation_rules_next_year-01-dec-2026-185208-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Shell Targets Higher Oil Recovery at Gulf's Vito Field with Water Injection Ops",
+          "summary": "Shell has started water injection operations at its Vito oil field in the U.S. Gulf of America, targeting an increase of 60 million barrels of oil equivalent (mmboe)…",
+          "date": "2026-12-01",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544642-shell-targets-higher-oil-recovery-at-gulf-s-vito-field-with-water-injection-ops",
+          "relevant": false
+        },
+        {
+          "title": "Jan De Nul's Record-Breaking Cable Layer Sets Sail for First Assignment",
+          "summary": "Jan De Nul has commissioned its new cable laying vessel (CLV) Fleeming Jenkin, described as the world's largest of its kind, with a cable-carrying capacity of 28…",
+          "date": "2026-12-01",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544628-jan-de-nul-s-record-breaking-cable-layer-sets-sail-for-first-assignment",
+          "relevant": false
+        },
+        {
           "title": "IMO kicks Net-Zero Framework decision into 2027",
           "summary": "Shipping faces another year of regulatory uncertainty after delegates at the International Maritime Organization (IMO) agreed yesterday not to reconvene the extraordinary session scheduled for Friday, effectively…",
           "date": "2026-12-01",
@@ -5238,14 +5262,6 @@
           "date": "2026-12-01",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
-          "relevant": false
-        },
-        {
-          "title": "Jan De Nul's Record-Breaking Cable Layer Sets Sail for First Assignment",
-          "summary": "Jan De Nul has commissioned its new cable laying vessel (CLV) Fleeming Jenkin, described as the world's largest of its kind, with a cable-carrying capacity of 28…",
-          "date": "2026-12-01",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544628-jan-de-nul-s-record-breaking-cable-layer-sets-sail-for-first-assignment",
           "relevant": false
         },
         {
@@ -9145,13 +9161,13 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
-          "title": "Precious Shipping continues fleet overhaul with $7.8m bulker sale",
-          "summary": "Thailand’s Precious Shipping has agreed to sell another ageing handysize bulk carrier for $7.77m, continuing the Khalid Hashim-led company’s drive to replace older tonnage with larger and more efficient ships. The…",
+          "title": "ADNOC Report Finds Energy AI Investment, Adoption Accelerating",
+          "summary": "'AI is creating significant new opportunities for the energy industry to drive greater value, strengthen resilience, and improve safety and reliability', ADNOC MD and Group CEO Ahmed Al Jaber said.",
           "date": "2026-12-01",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/",
-          "relevant": false,
-          "region": "SEA"
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/adnoc_report_finds_energy_ai_investment_adoption_accelerating-01-dec-2026-185207-article/?rss=true",
+          "relevant": true,
+          "region": "UAE"
         },
         {
           "title": "Conrad Advances Mako Gas Project with MOPU Construction Start",
@@ -9168,6 +9184,15 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544626-petronas-takes-operatorship-of-three-blocks-offshore-vietnam",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Precious Shipping continues fleet overhaul with $7.8m bulker sale",
+          "summary": "Thailand’s Precious Shipping has agreed to sell another ageing handysize bulk carrier for $7.77m, continuing the Khalid Hashim-led company’s drive to replace older tonnage with larger and more efficient ships. The…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/",
           "relevant": false,
           "region": "SEA"
         },
