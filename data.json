@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T08:01:04Z",
+  "last_updated": "2026-12-01T09:01:07Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -329,6 +329,22 @@
           "relevant": true
         },
         {
+          "title": "Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG",
+          "summary": "The U.S. Navy has awarded Sikorsky a $1.8 billion contract to build 25 MH-60R/CG multi-mission helicopters for the U.S. Coast Guard through 2032. The post Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG…",
+          "date": "2026-12-01",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg/",
+          "relevant": false
+        },
+        {
+          "title": "BPCL Eyes $9B Debt to Build Indian Refinery",
+          "summary": "State-owned Bharat Petroleum plans to raise about INR 823 billion through loans to build its first new refinery in 15 years, betting on India's growing fuel demand even as global consumption nears a peak.",
+          "date": "2026-12-01",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/bpcl_eyes_9b_debt_to_build_indian_refinery-01-dec-2026-185203-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "Eni, YPF and XRG reach FID on 12mtpa Argentina LNG development",
           "summary": "Eni, YPF and ADNOC’s international investment arm XRG have reached a final investment decision (FID) on the Argentina LNG project.",
           "date": "2026-12-01",
@@ -350,14 +366,6 @@
           "date": "2026-11-30",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/trans-mountain-to-ship-fully-loaded-tankers-by-summer/",
-          "relevant": false
-        },
-        {
-          "title": "Seamec awards fresh subsea work to Adsun",
-          "summary": "Indian offshore services provider Seamec has awarded a contract to compatriot Adsun Offshore Diving Contractors for subsea work on an offshore pipeline replacement project. The agreement covers diving services aboard…",
-          "date": "2026-11-30",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/seamec-awards-fresh-subsea-work-to-adsun/",
           "relevant": false
         },
         {
@@ -449,6 +457,14 @@
           "relevant": false
         },
         {
+          "title": "Seamec awards fresh subsea work to Adsun",
+          "summary": "Indian offshore services provider Seamec has awarded a contract to compatriot Adsun Offshore Diving Contractors for subsea work on an offshore pipeline replacement project. The agreement covers diving services aboard…",
+          "date": "2026-11-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/seamec-awards-fresh-subsea-work-to-adsun/",
+          "relevant": false
+        },
+        {
           "title": "Timor-Leste offshore oil project moves ahead with $583m investment",
           "summary": "Australia’s Finder Energy and Timor-Leste’s national oil company, Timor GAP, have made the final investment decision on the $583m Kuda Tasi and Jahal (KTJ) offshore oil development. The investment decision comes…",
           "date": "2026-11-30",
@@ -497,14 +513,6 @@
           "relevant": false
         },
         {
-          "title": "Saipem Bags New Middle East Deals Worth $650MM",
-          "summary": "The deals are the latest in a line of Middle East contracts, which are worth billions of dollars, Saipem's website shows.",
-          "date": "2026-11-27",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/saipem_bags_new_middle_east_deals_worth_650mm-27-nov-2026-185183-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "CB&I wins five-year extension from Serica Energy in UK North Sea",
           "summary": "Chicago Bridge & Iron Company (CB&I) has secured a five-year contract extension from Serica Energy for well delivery and well operatorship services in the UK North Sea.",
           "date": "2026-11-27",
@@ -526,6 +534,14 @@
           "date": "2026-11-27",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/northrop-grumman-e-130j-us-navy/",
+          "relevant": false
+        },
+        {
+          "title": "Saipem Bags New Middle East Deals Worth $650MM",
+          "summary": "The deals are the latest in a line of Middle East contracts, which are worth billions of dollars, Saipem's website shows.",
+          "date": "2026-11-27",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/saipem_bags_new_middle_east_deals_worth_650mm-27-nov-2026-185183-article/?rss=true",
           "relevant": false
         },
         {
@@ -7905,6 +7921,14 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "Saipem-Subsea7 Merger Clears Australian Regulatory Hurdle",
+          "summary": "Australia's competition regulator approved the proposed merger between Saipem and Subsea7 on Tuesday, removing a regulatory hurdle on a deal that faces opposition…",
+          "date": "2026-12-01",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544622-saipem-subsea7-merger-clears-australian-regulatory-hurdle",
+          "relevant": false
+        },
+        {
           "title": "LetkoBrosseau plans to oppose Canadian Natural’s $1.8bn Advantage bid",
           "summary": "Investment manager Letko, Brosseau & Associates (LetkoBrosseau) has announced its intention to vote against the proposed C$2.53bn ($1.77bn) acquisition of Advantage Energy by Canadian Natural Resources.",
           "date": "2026-11-30",
@@ -9064,6 +9088,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Kumiai Navigation returns to Kawasaki for another VLGC",
+          "summary": "Singapore-based Kumiai Navigation has returned to Japan’s Kawasaki Heavy Industries for another very large gas carrier, securing a 10-year charter with Canadian energy group AltaGas for the newbuilding. The company…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/kumiai-navigation-returns-to-kawasaki-for-another-vlgc/",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Prima rules out Jadestone takeover amid escalating boardroom dispute",
           "summary": "Indonesian oil and gas player Prima Energy has reiterated that it has no intention of launching a takeover bid for Asia-Pacific upstream operator Jadestone Energy as the dispute over board representation intensifies…",
