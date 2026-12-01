@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T07:01:16Z",
+  "last_updated": "2026-12-01T08:01:04Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -313,11 +313,27 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Fuel availability is winning the fuel debate",
+          "summary": "The widening gap between LNG and methanol contracting suggests commercial practicality is increasingly shaping container shipping’s energy transition. Alex Byelyavtsev reports. Maersk is committing almost 484,000 teu of…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/fuel-availability-is-winning-the-fuel-debate/",
+          "relevant": false
+        },
+        {
           "title": "Argentina gives go-ahead to world’s largest FLNG project",
           "summary": "Argentina is poised to become a major new source of demand for LNG shipping after state-owned energy company YPF, Italy’s Eni, and Abu Dhabi’s XRG announced a final investment decision yesterday on a $51bn development…",
           "date": "2026-12-01",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/argentina-gives-go-ahead-to-worlds-largest-flng-project/",
+          "relevant": true
+        },
+        {
+          "title": "Eni, YPF and XRG reach FID on 12mtpa Argentina LNG development",
+          "summary": "Eni, YPF and ADNOC’s international investment arm XRG have reached a final investment decision (FID) on the Argentina LNG project.",
+          "date": "2026-12-01",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/eni-ypf-xrg-fid-argentina-lng/",
           "relevant": true
         },
         {
@@ -342,22 +358,6 @@
           "date": "2026-11-30",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/seamec-awards-fresh-subsea-work-to-adsun/",
-          "relevant": false
-        },
-        {
-          "title": "Timor-Leste offshore oil project moves ahead with $583m investment",
-          "summary": "Australia’s Finder Energy and Timor-Leste’s national oil company, Timor GAP, have made the final investment decision on the $583m Kuda Tasi and Jahal (KTJ) offshore oil development. The investment decision comes…",
-          "date": "2026-11-30",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/timor-leste-offshore-oil-project-moves-ahead-with-583m-investment/",
-          "relevant": false
-        },
-        {
-          "title": "OceanSTAR Elite and Weihua strike FPSO hull deal",
-          "summary": "Singapore-based offshore engineering specialist OceanSTAR Elite has signed an agreement with China’s Weihua Group to build standardised floating production hulls. The agreement, signed at Jiangsu Weihua Marine Heavy…",
-          "date": "2026-11-30",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/oceanstar-elite-and-weihua-strike-fpso-hull-deal/",
           "relevant": false
         },
         {
@@ -446,6 +446,22 @@
           "date": "2026-11-30",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544597-johan-castberg-oilfield-ramps-up-production-following-repairs",
+          "relevant": false
+        },
+        {
+          "title": "Timor-Leste offshore oil project moves ahead with $583m investment",
+          "summary": "Australia’s Finder Energy and Timor-Leste’s national oil company, Timor GAP, have made the final investment decision on the $583m Kuda Tasi and Jahal (KTJ) offshore oil development. The investment decision comes…",
+          "date": "2026-11-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/timor-leste-offshore-oil-project-moves-ahead-with-583m-investment/",
+          "relevant": false
+        },
+        {
+          "title": "OceanSTAR Elite and Weihua strike FPSO hull deal",
+          "summary": "Singapore-based offshore engineering specialist OceanSTAR Elite has signed an agreement with China’s Weihua Group to build standardised floating production hulls. The agreement, signed at Jiangsu Weihua Marine Heavy…",
+          "date": "2026-11-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/oceanstar-elite-and-weihua-strike-fpso-hull-deal/",
           "relevant": false
         },
         {
@@ -577,19 +593,19 @@
           "relevant": false
         },
         {
-          "title": "UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal",
-          "summary": "Babcock has signed a record £8.7 billion Gateway Agreement with the UK Ministry of Defence to succeed the Future Maritime Support Programme. The post UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal…",
-          "date": "2026-11-26",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal/",
-          "relevant": false
-        },
-        {
           "title": "UK Government: new submarine deal “should” improve availability",
           "summary": "The UK's submarine fleets have been plagued by poor availability in recent years, as Babcock receives a new maintenance contract. The post UK Government: new submarine deal “should” improve availability appeared first…",
           "date": "2026-11-26",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/uk-government-new-submarine-deal-should-improve-availability/",
+          "relevant": false
+        },
+        {
+          "title": "UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal",
+          "summary": "Babcock has signed a record £8.7 billion Gateway Agreement with the UK Ministry of Defence to succeed the Future Maritime Support Programme. The post UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal…",
+          "date": "2026-11-26",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal/",
           "relevant": false
         },
         {
@@ -5153,6 +5169,30 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "IMO kicks Net-Zero Framework decision into 2027",
+          "summary": "Shipping faces another year of regulatory uncertainty after delegates at the International Maritime Organization (IMO) agreed yesterday not to reconvene the extraordinary session scheduled for Friday, effectively…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/",
+          "relevant": false
+        },
+        {
+          "title": "Yang Ming sets sights on 24,000 teu club",
+          "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
+          "relevant": false
+        },
+        {
+          "title": "Capability gets you shortlisted but it’s TCO that wins the charter",
+          "summary": "Owners bidding for offshore wind support vessel work should expect charterers to ask harder questions about fuel and carbon. Kevin Brown, commercial and operations director at Bibby Marine, reports. Each autumn, we…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/capability-gets-you-shortlisted-but-its-tco-that-wins-the-charter/",
+          "relevant": false
+        },
+        {
           "title": "Shipping Coalition Calls for Alternative Global Climate Framework as IMO Talks Open",
           "summary": "A coalition of 107 shipping organizations is urging governments to break the deadlock over international shipping’s decarbonization rules, calling for a pragmatic alternative global framework as the International…",
           "date": "2026-11-30",
@@ -5174,14 +5214,6 @@
           "date": "2026-11-30",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/russia-sets-new-ambitious-nsr-shipping-targets-despite-stagnant-traffic-and-shipbuilding-delays/",
-          "relevant": false
-        },
-        {
-          "title": "Yang Ming sets sights on 24,000 teu club",
-          "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said…",
-          "date": "2026-11-30",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
           "relevant": false
         },
         {
@@ -9033,11 +9065,11 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
-          "title": "Simandou sends first bulkers to Europe",
-          "summary": "Guinea’s giant Simandou iron ore project has shipped its first cargoes to Europe, opening a new Atlantic trade after almost a year of exports exclusively to China. The Singapore-flagged, 82,050 dwt Tower Point…",
-          "date": "2026-11-30",
+          "title": "Prima rules out Jadestone takeover amid escalating boardroom dispute",
+          "summary": "Indonesian oil and gas player Prima Energy has reiterated that it has no intention of launching a takeover bid for Asia-Pacific upstream operator Jadestone Energy as the dispute over board representation intensifies…",
+          "date": "2026-12-01",
           "source_name": "Splash247",
-          "source_url": "https://splash247.com/simandou-sends-first-bulkers-to-europe/",
+          "source_url": "https://splash247.com/prima-rules-out-jadestone-takeover-amid-escalating-boardroom-dispute/",
           "relevant": false,
           "region": "SEA"
         },
@@ -9056,6 +9088,15 @@
           "date": "2026-11-30",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544596-petronas-eyes-2030-startup-for-suriname-s-offshore-gas-development",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Simandou sends first bulkers to Europe",
+          "summary": "Guinea’s giant Simandou iron ore project has shipped its first cargoes to Europe, opening a new Atlantic trade after almost a year of exports exclusively to China. The Singapore-flagged, 82,050 dwt Tower Point…",
+          "date": "2026-11-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/simandou-sends-first-bulkers-to-europe/",
           "relevant": false,
           "region": "SEA"
         },
