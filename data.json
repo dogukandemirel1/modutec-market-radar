@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T15:01:13Z",
+  "last_updated": "2026-12-02T16:01:09Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5233,6 +5233,14 @@
           "relevant": false
         },
         {
+          "title": "Halliburton names Shannon Slocum as next CEO",
+          "summary": "Halliburton’s board unanimously elected Shannon Slocum to succeed Jeff Miller as president and CEO, effective 10 February 2027. Mr Slocum, currently EVP and COO and a member of the board, will become president and COO…",
+          "date": "2026-12-02",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/halliburton-names-shannon-slocum-as-next-ceo-81379",
+          "relevant": false
+        },
+        {
           "title": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker",
           "summary": "EUNAVFOR Operation ATALANTA boarded the EU-sanctioned Russian shadow fleet tanker Soufia 1 in the Arabian Sea on December 1, confirming it sailed flagless. The post Operation ATALANTA Boards First Russian Shadow Fleet…",
           "date": "2026-12-02",
@@ -5249,14 +5257,6 @@
           "relevant": false
         },
         {
-          "title": "Six-well Gorgon Stage 3 drilling program wins NOPSEMA approval",
-          "summary": "Australia’s offshore regulator NOPSEMA accepted Chevron Australia’s environment plan for drilling six subsea production wells at the Geryon and Eurytion gas fields on 23 November 2026. The wells will be clustered around…",
-          "date": "2026-12-01",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/six-well-gorgon-stage-3-drilling-program-wins-nopsema-approval-81343",
-          "relevant": false
-        },
-        {
           "title": "Norway to Roll Out New Work Injury, Illness Compensation Rules Next Year",
           "summary": "New Norwegian regulations expanding the list of insured occupational illnesses and increasing compensation for work-related injuries will take effect next year, the government confirmed.",
           "date": "2026-12-01",
@@ -5270,6 +5270,14 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544642-shell-targets-higher-oil-recovery-at-gulf-s-vito-field-with-water-injection-ops",
+          "relevant": false
+        },
+        {
+          "title": "Six-well Gorgon Stage 3 drilling program wins NOPSEMA approval",
+          "summary": "Australia’s offshore regulator NOPSEMA accepted Chevron Australia’s environment plan for drilling six subsea production wells at the Geryon and Eurytion gas fields on 23 November 2026. The wells will be clustered around…",
+          "date": "2026-12-01",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/six-well-gorgon-stage-3-drilling-program-wins-nopsema-approval-81343",
           "relevant": false
         },
         {
@@ -7982,6 +7990,22 @@
           "date": "2026-12-02",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/seaspan-acquires-ontario-shipyards/",
+          "relevant": false
+        },
+        {
+          "title": "SSV Catarina drills Kutei Basin gas discovery for Eni-PETRONAS venture",
+          "summary": "Searah, the 50/50 joint venture between Eni and PETRONAS, discovered gas with the Jangkrik NE Upside-1 exploration well in the Kutei Basin, about 40 km off East Kalimantan, Indonesia. Preliminary estimates indicate…",
+          "date": "2026-12-02",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/ssv-catarina-drills-kutei-basin-gas-discovery-for-eni-petronas-venture-81374",
+          "relevant": false
+        },
+        {
+          "title": "Shell Takes Full Control of Tri Star",
+          "summary": "'The acquisition strengthens Shell's company-owned mobility and convenience retail presence in the U.S., adding 320 fuel and convenience retail sites in Tennessee and surrounding states'.",
+          "date": "2026-12-02",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/shell_takes_full_control_of_tri_star-02-dec-2026-185219-article/?rss=true",
           "relevant": false
         },
         {
