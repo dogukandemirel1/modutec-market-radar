@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T07:01:04Z",
+  "last_updated": "2026-12-02T08:01:02Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -337,6 +337,14 @@
           "relevant": false
         },
         {
+          "title": "Harbour Energy books Well-Safe jackup for decom campaign",
+          "summary": "Aberdeen-based decommissioning specialist Well-Safe Solutions has secured a rig contract with UK independent Harbour Energy for well abandonment work in the East Irish Sea. The deal will see the company deploy its…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/harbour-energy-books-well-safe-jackup-for-decom-campaign/",
+          "relevant": true
+        },
+        {
           "title": "Argentina Bets Big on Floating LNG With $51 Billion Export Project",
           "summary": "Argentina’s ambitions to become a major global liquefied natural gas exporter took a significant step forward Monday as energy companies YPF, Eni and XRG announced a final investment decision on...",
           "date": "2026-12-01",
@@ -569,19 +577,19 @@
           "relevant": false
         },
         {
-          "title": "CB&I wins five-year extension from Serica Energy in UK North Sea",
-          "summary": "Chicago Bridge & Iron Company (CB&I) has secured a five-year contract extension from Serica Energy for well delivery and well operatorship services in the UK North Sea.",
-          "date": "2026-11-27",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/cbi-five-year-extension-serica-energy/",
-          "relevant": false
-        },
-        {
           "title": "Northrop Grumman wins $1.1bn US Navy contract for E-130J test aircraft",
           "summary": "Northrop Grumman has received a $1.13bn contract modification from the US Navy to proceed with the design, development, and delivery of three E-130J system demonstration test articles and associated initial spares. The…",
           "date": "2026-11-27",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/northrop-grumman-e-130j-us-navy/",
+          "relevant": false
+        },
+        {
+          "title": "CB&I wins five-year extension from Serica Energy in UK North Sea",
+          "summary": "Chicago Bridge & Iron Company (CB&I) has secured a five-year contract extension from Serica Energy for well delivery and well operatorship services in the UK North Sea.",
+          "date": "2026-11-27",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/cbi-five-year-extension-serica-energy/",
           "relevant": false
         },
         {
@@ -5169,6 +5177,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Norway calls for IMO action over growing zombie fleet",
+          "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/norway-calls-for-imo-action-over-growing-zombie-fleet/",
+          "relevant": false
+        },
+        {
           "title": "IMO Carbon-Pricing Deal Appears Headed for Another Delay",
           "summary": "Hopes for a breakthrough in the International Maritime Organization’s long-running negotiations over global shipping emissions appear to be fading, with governments still divided over carbon pricing and parts of the...",
           "date": "2026-12-01",
@@ -9081,13 +9097,13 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
-          "title": "Precious Shipping continues fleet overhaul with $7.8m bulker sale",
-          "summary": "Thailand’s Precious Shipping has agreed to sell another ageing handysize bulk carrier for $7.77m, continuing the Khalid Hashim-led company’s drive to replace older tonnage with larger and more efficient ships. The…",
-          "date": "2026-12-01",
+          "title": "Gulf Marine Services lands Middle East vessel deal",
+          "summary": "UAE-based offshore support vessel owner Gulf Marine Services (GMS) has secured a long-term contract for one of its mid-size liftboats and an extension for another vessel operating in the Middle East. The London-listed…",
+          "date": "2026-12-02",
           "source_name": "Splash247",
-          "source_url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/",
-          "relevant": false,
-          "region": "SEA"
+          "source_url": "https://splash247.com/gulf-marine-services-lands-middle-east-vessel-deal/",
+          "relevant": true,
+          "region": "UAE"
         },
         {
           "title": "Halliburton field-tests slimhole look-ahead LWD system with Aramco",
@@ -9122,6 +9138,15 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544626-petronas-takes-operatorship-of-three-blocks-offshore-vietnam",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Precious Shipping continues fleet overhaul with $7.8m bulker sale",
+          "summary": "Thailand’s Precious Shipping has agreed to sell another ageing handysize bulk carrier for $7.77m, continuing the Khalid Hashim-led company’s drive to replace older tonnage with larger and more efficient ships. The…",
+          "date": "2026-12-01",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/",
           "relevant": false,
           "region": "SEA"
         },
