@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T17:01:07Z",
+  "last_updated": "2026-12-02T18:01:17Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -334,6 +334,14 @@
           "date": "2026-12-02",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/iran-war-to-create-lasting-risk-premium-for-lng-flow-vitol-says/",
+          "relevant": false
+        },
+        {
+          "title": "Tsakos deepens shuttle tanker play with fresh order",
+          "summary": "Greek tanker owner Tsakos Energy Navigation (TEN) is expanding its presence in the offshore loading market with another shuttle tanker newbuilding in South Korea, backed by long-term employment. The New York-listed…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/tsakos-deepens-shuttle-tanker-play-with-fresh-order/",
           "relevant": false
         },
         {
@@ -5209,6 +5217,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Russian Shadow Fleet Tanker Strikes Bridge, Temporarily Shutting Dardanelles to Shipping",
+          "summary": "A sanctioned Russian oil tanker struck a pier of Turkey’s 1915 Çanakkale Bridge before running aground on Tuesday, temporarily shutting the Dardanelles to shipping. The 274-meter, Russian-flagged Senator was sailing...",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/russian-shadow-fleet-tanker-strikes-bridge-temporarily-shutting-dardanelles-to-shipping/",
+          "relevant": false
+        },
+        {
           "title": "Sanctioned LNG Carrier Calls at Norway, Raising Questions Over Norwegian Support for Russian Gas Operations",
           "summary": "The sanctioned LNG carrier Melicertes, formerly known as North Moon, received assistance from Norwegian port authorities for a crew exchange off the Arctic port of Vardø on Tuesday, raising fresh questions about…",
           "date": "2026-12-02",
@@ -5225,22 +5241,6 @@
           "relevant": false
         },
         {
-          "title": "Vale forecasts 3% drop in seaborne iron ore demand by 2030",
-          "summary": "Brazilian mining giant Vale expects global seaborne iron ore demand to shrink by nearly 3% by 2030, with weakening Chinese appetite for the steelmaking ingredient outweighing growth across emerging markets. Presenting…",
-          "date": "2026-12-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/vale-forecasts-3-drop-in-seaborne-iron-ore-demand-by-2030/",
-          "relevant": false
-        },
-        {
-          "title": "Shandong Dadong targets VLCC and large bulker construction",
-          "summary": "China’s Shandong province is moving to consolidate shipbuilding capacity at a new facility targeting some of the largest vessels in the commercial fleet. The provincial government’s industry department has put forward a…",
-          "date": "2026-12-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/shandong-dadong-targets-vlcc-and-large-bulker-construction/",
-          "relevant": false
-        },
-        {
           "title": "Halliburton names Shannon Slocum as next CEO",
           "summary": "Halliburton’s board unanimously elected Shannon Slocum to succeed Jeff Miller as president and CEO, effective 10 February 2027. Mr Slocum, currently EVP and COO and a member of the board, will become president and COO…",
           "date": "2026-12-02",
@@ -5254,6 +5254,22 @@
           "date": "2026-12-02",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+          "relevant": false
+        },
+        {
+          "title": "Vale forecasts 3% drop in seaborne iron ore demand by 2030",
+          "summary": "Brazilian mining giant Vale expects global seaborne iron ore demand to shrink by nearly 3% by 2030, with weakening Chinese appetite for the steelmaking ingredient outweighing growth across emerging markets. Presenting…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/vale-forecasts-3-drop-in-seaborne-iron-ore-demand-by-2030/",
+          "relevant": false
+        },
+        {
+          "title": "Shandong Dadong targets VLCC and large bulker construction",
+          "summary": "China’s Shandong province is moving to consolidate shipbuilding capacity at a new facility targeting some of the largest vessels in the commercial fleet. The provincial government’s industry department has put forward a…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/shandong-dadong-targets-vlcc-and-large-bulker-construction/",
           "relevant": false
         },
         {
