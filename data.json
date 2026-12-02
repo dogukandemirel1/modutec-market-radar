@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T06:01:04Z",
+  "last_updated": "2026-12-02T07:01:04Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -329,19 +329,19 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Transocean completes landmark $5.8bn Valaris deal",
+          "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/transocean-completes-landmark-5-8bn-valaris-deal/",
+          "relevant": false
+        },
+        {
           "title": "Argentina Bets Big on Floating LNG With $51 Billion Export Project",
           "summary": "Argentina’s ambitions to become a major global liquefied natural gas exporter took a significant step forward Monday as energy companies YPF, Eni and XRG announced a final investment decision on...",
           "date": "2026-12-01",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/argentina-bets-big-on-floating-lng-with-51-billion-export-project/",
-          "relevant": false
-        },
-        {
-          "title": "Transocean completes landmark $5.8bn Valaris deal",
-          "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when…",
-          "date": "2026-12-01",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/transocean-completes-landmark-5-8bn-valaris-deal/",
           "relevant": false
         },
         {
@@ -7896,6 +7896,14 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "Seaspan acquires Ontario Shipyards",
+          "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a deal that significantly expands its geographical footprint and strengthens Canada’s domestic shipbuilding and repair capabilities. The acquisition gives the…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/seaspan-acquires-ontario-shipyards/",
+          "relevant": false
+        },
         {
           "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
           "summary": "Transocean has completed its acquisition of rival offshore drilling contractor Valaris, creating a combined company with an enterprise value of approximately $16.5 billion and a global fleet of 68 offshore...",
