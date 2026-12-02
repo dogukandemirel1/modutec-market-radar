@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T09:01:05Z",
+  "last_updated": "2026-12-02T10:01:04Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -399,6 +399,14 @@
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/eni-ypf-xrg-fid-argentina-lng/",
           "relevant": true
+        },
+        {
+          "title": "Sikorsky wins $1.8bn deal to build 25 MH-60R/CG Coast Guard helicopters",
+          "summary": "The US Navy has awarded Sikorsky Aircraft, a Lockheed Martin company, a $1.8bn contract to develop and produce 25 “uniquely configured” MH-60R/CG multi-mission helicopters for the US Coast Guard. The post Sikorsky wins…",
+          "date": "2026-12-01",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/sikorsky-coast-guard-mh-60r/",
+          "relevant": false
         },
         {
           "title": "Shearwater Lands Four-Month Seismic Job Offshore Angola",
@@ -7929,11 +7937,27 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "Australian watchdog approves Saipem–Subsea 7 megamerger",
+          "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/",
+          "relevant": false
+        },
+        {
           "title": "Seaspan acquires Ontario Shipyards",
           "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a deal that significantly expands its geographical footprint and strengthens Canada’s domestic shipbuilding and repair capabilities. The acquisition gives the…",
           "date": "2026-12-02",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/seaspan-acquires-ontario-shipyards/",
+          "relevant": false
+        },
+        {
+          "title": "EIG's MidOcean Takes 13.05% Stake in Santos",
+          "summary": "MidOcean Energy, a liquefied natural gas (LNG) investment company formed and managed by EIG, has acquired a 13.05% economic interest in Santos, expanding its exposure…",
+          "date": "2026-12-02",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544699-eig-s-midocean-takes-13-05-stake-in-santos",
           "relevant": false
         },
         {
