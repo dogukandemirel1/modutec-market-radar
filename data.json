@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T21:01:08Z",
+  "last_updated": "2026-12-02T22:01:03Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -337,14 +337,6 @@
           "relevant": false
         },
         {
-          "title": "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says",
-          "summary": "Liquefied natural gas buyers will likely face a lasting supply risk premium on prices, potentially reshaping future contracts as the war in the Middle East continues to disrupt global flows of the fuel, according to…",
-          "date": "2026-12-02",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/iran-war-to-create-lasting-risk-premium-for-lng-flow-vitol-says/",
-          "relevant": false
-        },
-        {
           "title": "Tsakos deepens shuttle tanker play with fresh order",
           "summary": "Greek tanker owner Tsakos Energy Navigation (TEN) is expanding its presence in the offshore loading market with another shuttle tanker newbuilding in South Korea, backed by long-term employment. The New York-listed…",
           "date": "2026-12-02",
@@ -366,6 +358,14 @@
           "date": "2026-12-02",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/nextgeo-bags-54m-offshore-survey-deal-in-mediterranean/",
+          "relevant": false
+        },
+        {
+          "title": "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says",
+          "summary": "Liquefied natural gas buyers will likely face a lasting supply risk premium on prices, potentially reshaping future contracts as the war in the Middle East continues to disrupt global flows of the fuel, according to…",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/iran-war-to-create-lasting-risk-premium-for-lng-flow-vitol-says/",
           "relevant": false
         },
         {
@@ -409,14 +409,6 @@
           "relevant": false
         },
         {
-          "title": "BPCL Eyes $9B Debt to Build Indian Refinery",
-          "summary": "State-owned Bharat Petroleum plans to raise about INR 823 billion through loans to build its first new refinery in 15 years, betting on India's growing fuel demand even as global consumption nears a peak.",
-          "date": "2026-12-01",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/bpcl_eyes_9b_debt_to_build_indian_refinery-01-dec-2026-185203-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "Cheniere approves FID for phase 1 of Sabine Pass LNG expansion",
           "summary": "Cheniere Energy approved a final investment decision (FID) for the first phase of its SPL Expansion Project in Cameron Parish, Louisiana, US.",
           "date": "2026-12-01",
@@ -446,6 +438,14 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544630-shearwater-lands-four-month-seismic-job-offshore-angola",
+          "relevant": false
+        },
+        {
+          "title": "BPCL Eyes $9B Debt to Build Indian Refinery",
+          "summary": "State-owned Bharat Petroleum plans to raise about INR 823 billion through loans to build its first new refinery in 15 years, betting on India's growing fuel demand even as global consumption nears a peak.",
+          "date": "2026-12-01",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/bpcl_eyes_9b_debt_to_build_indian_refinery-01-dec-2026-185203-article/?rss=true",
           "relevant": false
         },
         {
