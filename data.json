@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T16:01:09Z",
+  "last_updated": "2026-12-02T17:01:07Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -9,19 +9,19 @@
       "description": "Benchmark day-rate trends for jackups, floaters and offshore support vessels across key regions.",
       "items": [
         {
-          "title": "Vår Energi and Equinor get drilling permits for North Sea wildcats",
-          "summary": "The Norwegian Offshore Directorate approved drilling permits for two wildcat wells in the North Sea on 24 November 2026. Both wells will be drilled with COSL semisubmersibles. Vår Energi will drill wildcat 35/10-17 S…",
-          "date": "2026-12-01",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/var-energi-and-equinor-get-drilling-permits-for-north-sea-wildcats-81347",
-          "relevant": false
-        },
-        {
           "title": "LA Earthquakes Trigger Chevron Refinery Safety System",
           "summary": "'This unplanned utilization of the facility's safety flare system does not pose a safety risk to the community', Chevron told Rigzone.",
           "date": "2026-12-01",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/la_earthquakes_trigger_chevron_refinery_safety_system-01-dec-2026-185205-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Vår Energi and Equinor get drilling permits for North Sea wildcats",
+          "summary": "The Norwegian Offshore Directorate approved drilling permits for two wildcat wells in the North Sea on 24 November 2026. Both wells will be drilled with COSL semisubmersibles. Vår Energi will drill wildcat 35/10-17 S…",
+          "date": "2026-12-01",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/var-energi-and-equinor-get-drilling-permits-for-north-sea-wildcats-81347",
           "relevant": false
         },
         {
@@ -334,6 +334,14 @@
           "date": "2026-12-02",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/iran-war-to-create-lasting-risk-premium-for-lng-flow-vitol-says/",
+          "relevant": false
+        },
+        {
+          "title": "Malaysian liner MTT books four more newbuilds in China",
+          "summary": "Malaysian liner operator MTT Shipping and Logistics has stepped up its fleet expansion programme with contracts for four feeder containerships in China, taking its newbuilding tally to 16 vessels. The Bursa…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/malaysian-liner-mtt-books-four-more-newbuilds-in-china/",
           "relevant": false
         },
         {
@@ -7985,14 +7993,6 @@
           "relevant": false
         },
         {
-          "title": "Seaspan acquires Ontario Shipyards",
-          "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a deal that significantly expands its geographical footprint and strengthens Canada’s domestic shipbuilding and repair capabilities. The acquisition gives the…",
-          "date": "2026-12-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/seaspan-acquires-ontario-shipyards/",
-          "relevant": false
-        },
-        {
           "title": "SSV Catarina drills Kutei Basin gas discovery for Eni-PETRONAS venture",
           "summary": "Searah, the 50/50 joint venture between Eni and PETRONAS, discovered gas with the Jangkrik NE Upside-1 exploration well in the Kutei Basin, about 40 km off East Kalimantan, Indonesia. Preliminary estimates indicate…",
           "date": "2026-12-02",
@@ -8030,6 +8030,14 @@
           "date": "2026-12-02",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544699-eig-s-midocean-takes-13-05-stake-in-santos",
+          "relevant": false
+        },
+        {
+          "title": "Seaspan acquires Ontario Shipyards",
+          "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a deal that significantly expands its geographical footprint and strengthens Canada’s domestic shipbuilding and repair capabilities. The acquisition gives the…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/seaspan-acquires-ontario-shipyards/",
           "relevant": false
         },
         {
