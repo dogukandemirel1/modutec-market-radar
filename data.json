@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T19:01:15Z",
+  "last_updated": "2026-12-02T20:01:09Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -328,6 +328,14 @@
       "short_title": "Tenders",
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
+        {
+          "title": "Trump’s Russian Diesel Deal Falters as Tanker Sails Away From U.S.",
+          "summary": "By Will Kubzansky, Shariq Khan and Jack Wittels (Bloomberg) — A tanker loaded with Russian diesel accelerated away from the patch of international waters east of New York where it was...",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/trumps-russian-diesel-deal-falters-as-tanker-sails-away-from-u-s/",
+          "relevant": false
+        },
         {
           "title": "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says",
           "summary": "Liquefied natural gas buyers will likely face a lasting supply risk premium on prices, potentially reshaping future contracts as the war in the Middle East continues to disrupt global flows of the fuel, according to…",
@@ -5217,6 +5225,30 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding",
+          "summary": "European Union naval forces have released a sanctioned oil tanker after confirming it was operating without nationality during a landmark boarding in the Arabian Sea, offering new insight into how...",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/eu-releases-stateless-shadow-fleet-tanker-following-landmark-indian-ocean-boarding/",
+          "relevant": false
+        },
+        {
+          "title": "IMO Identifies Nearly 600 Ships Flying False Flags as Maritime Fraud Expands",
+          "summary": "The International Maritime Organization (IMO) has identified 587 vessels flying false flags, highlighting the growing scale of fraudulent ship registration as Western governments step up efforts to disrupt Russia’s…",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/imo-identifies-nearly-600-ships-flying-false-flags-as-maritime-fraud-expands/",
+          "relevant": false
+        },
+        {
+          "title": "Onboard Carbon Capture Works at Sea, but Economics Remain a Hurdle",
+          "summary": "Onboard carbon capture technology has proven effective on ships operating in commercial service, but high energy requirements, limited shoreside infrastructure and regulatory uncertainty continue to stand in the way…",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/onboard-carbon-capture-works-at-sea-but-economics-remain-a-hurdle/",
+          "relevant": false
+        },
+        {
           "title": "Russian Shadow Fleet Tanker Strikes Bridge, Temporarily Shutting Dardanelles to Shipping",
           "summary": "A sanctioned Russian oil tanker struck a pier of Turkey’s 1915 Çanakkale Bridge before running aground on Tuesday, temporarily shutting the Dardanelles to shipping. The 274-meter, Russian-flagged Senator was sailing...",
           "date": "2026-12-02",
@@ -5230,6 +5262,14 @@
           "date": "2026-12-02",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/sanctioned-lng-carrier-calls-at-norway-raising-questions-over-norwegian-support-for-russian-gas-operations/",
+          "relevant": false
+        },
+        {
+          "title": "Norway calls for IMO action over growing zombie fleet",
+          "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/norway-calls-for-imo-action-over-growing-zombie-fleet/",
           "relevant": false
         },
         {
@@ -5249,14 +5289,6 @@
           "relevant": false
         },
         {
-          "title": "Norway calls for IMO action over growing zombie fleet",
-          "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships…",
-          "date": "2026-12-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/norway-calls-for-imo-action-over-growing-zombie-fleet/",
-          "relevant": false
-        },
-        {
           "title": "Vale forecasts 3% drop in seaborne iron ore demand by 2030",
           "summary": "Brazilian mining giant Vale expects global seaborne iron ore demand to shrink by nearly 3% by 2030, with weakening Chinese appetite for the steelmaking ingredient outweighing growth across emerging markets. Presenting…",
           "date": "2026-12-02",
@@ -5273,14 +5305,6 @@
           "relevant": false
         },
         {
-          "title": "IMO Carbon-Pricing Deal Appears Headed for Another Delay",
-          "summary": "Hopes for a breakthrough in the International Maritime Organization’s long-running negotiations over global shipping emissions appear to be fading, with governments still divided over carbon pricing and parts of the...",
-          "date": "2026-12-01",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/imo-carbon-pricing-deal-appears-headed-for-another-delay/",
-          "relevant": false
-        },
-        {
           "title": "Norway to Roll Out New Work Injury, Illness Compensation Rules Next Year",
           "summary": "New Norwegian regulations expanding the list of insured occupational illnesses and increasing compensation for work-related injuries will take effect next year, the government confirmed.",
           "date": "2026-12-01",
@@ -5294,6 +5318,14 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544642-shell-targets-higher-oil-recovery-at-gulf-s-vito-field-with-water-injection-ops",
+          "relevant": false
+        },
+        {
+          "title": "IMO Carbon-Pricing Deal Appears Headed for Another Delay",
+          "summary": "Hopes for a breakthrough in the International Maritime Organization’s long-running negotiations over global shipping emissions appear to be fading, with governments still divided over carbon pricing and parts of the...",
+          "date": "2026-12-01",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/imo-carbon-pricing-deal-appears-headed-for-another-delay/",
           "relevant": false
         },
         {
@@ -8001,6 +8033,22 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "Seaspan Acquires Ontario Shipyards in Major Expansion of Canadian Shipbuilding Capacity",
+          "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a landmark deal that significantly expands its national footprint and positions the company to capitalize on growing Canadian defense and maritime…",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/seaspan-acquires-ontario-shipyards-in-major-expansion-of-canadian-shipbuilding-capacity/",
+          "relevant": false
+        },
+        {
+          "title": "Australian watchdog approves Saipem–Subsea 7 megamerger",
+          "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/",
+          "relevant": false
+        },
+        {
           "title": "SSV Catarina drills Kutei Basin gas discovery for Eni-PETRONAS venture",
           "summary": "Searah, the 50/50 joint venture between Eni and PETRONAS, discovered gas with the Jangkrik NE Upside-1 exploration well in the Kutei Basin, about 40 km off East Kalimantan, Indonesia. Preliminary estimates indicate…",
           "date": "2026-12-02",
@@ -8041,35 +8089,11 @@
           "relevant": false
         },
         {
-          "title": "Australian watchdog approves Saipem–Subsea 7 megamerger",
-          "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The…",
-          "date": "2026-12-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/",
-          "relevant": false
-        },
-        {
           "title": "Seaspan acquires Ontario Shipyards",
           "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a deal that significantly expands its geographical footprint and strengthens Canada’s domestic shipbuilding and repair capabilities. The acquisition gives the…",
           "date": "2026-12-02",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/seaspan-acquires-ontario-shipyards/",
-          "relevant": false
-        },
-        {
-          "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
-          "summary": "Transocean has completed its acquisition of rival offshore drilling contractor Valaris, creating a combined company with an enterprise value of approximately $16.5 billion and a global fleet of 68 offshore...",
-          "date": "2026-12-01",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/transocean-closes-valaris-acquisition-creating-16-5-billion-offshore-drilling-giant/",
-          "relevant": false
-        },
-        {
-          "title": "UK P&I Club and TT Club Merger Clears Final Regulatory Hurdle",
-          "summary": "The UK P&I Club and TT Club have secured all necessary regulatory approvals for their planned merger, clearing the way for the creation of a new insurance group spanning the...",
-          "date": "2026-12-01",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/uk-pi-club-and-tt-club-merger-clears-final-regulatory-hurdle/",
           "relevant": false
         },
         {
@@ -8094,6 +8118,22 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544634-transocean-seals-valaris-takeover-to-create-68-rig-offshore-drilling-giant",
+          "relevant": false
+        },
+        {
+          "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
+          "summary": "Transocean has completed its acquisition of rival offshore drilling contractor Valaris, creating a combined company with an enterprise value of approximately $16.5 billion and a global fleet of 68 offshore...",
+          "date": "2026-12-01",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/transocean-closes-valaris-acquisition-creating-16-5-billion-offshore-drilling-giant/",
+          "relevant": false
+        },
+        {
+          "title": "UK P&I Club and TT Club Merger Clears Final Regulatory Hurdle",
+          "summary": "The UK P&I Club and TT Club have secured all necessary regulatory approvals for their planned merger, clearing the way for the creation of a new insurance group spanning the...",
+          "date": "2026-12-01",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/uk-pi-club-and-tt-club-merger-clears-final-regulatory-hurdle/",
           "relevant": false
         },
         {
