@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T10:01:04Z",
+  "last_updated": "2026-12-02T11:01:09Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5209,6 +5209,14 @@
           "relevant": false
         },
         {
+          "title": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker",
+          "summary": "EUNAVFOR Operation ATALANTA boarded the EU-sanctioned Russian shadow fleet tanker Soufia 1 in the Arabian Sea on December 1, confirming it sailed flagless. The post Operation ATALANTA Boards First Russian Shadow Fleet…",
+          "date": "2026-12-02",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+          "relevant": false
+        },
+        {
           "title": "IMO Carbon-Pricing Deal Appears Headed for Another Delay",
           "summary": "Hopes for a breakthrough in the International Maritime Organization’s long-running negotiations over global shipping emissions appear to be fading, with governments still divided over carbon pricing and parts of the...",
           "date": "2026-12-01",
@@ -9136,6 +9144,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Allseas Completes Deepwater Work for Philippines' Malampaya Gas Project",
+          "summary": "Allseas has completed offshore installation work for the Malampaya Phase 4 gas development offshore Palawan in the Philippines, delivering subsea infrastructure…",
+          "date": "2026-12-02",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544706-allseas-completes-deepwater-work-for-philippines-malampaya-gas-project",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Gulf Marine Services lands Middle East vessel deal",
           "summary": "UAE-based offshore support vessel owner Gulf Marine Services (GMS) has secured a long-term contract for one of its mid-size liftboats and an extension for another vessel operating in the Middle East. The London-listed…",
