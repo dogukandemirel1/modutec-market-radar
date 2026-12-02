@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T11:01:09Z",
+  "last_updated": "2026-12-02T12:01:20Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -329,6 +329,22 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says",
+          "summary": "Liquefied natural gas buyers will likely face a lasting supply risk premium on prices, potentially reshaping future contracts as the war in the Middle East continues to disrupt global flows of the fuel, according to…",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/iran-war-to-create-lasting-risk-premium-for-lng-flow-vitol-says/",
+          "relevant": false
+        },
+        {
+          "title": "NextGeo bags $54m offshore survey deal in Mediterranean",
+          "summary": "Italian offshore survey specialist Next Geosolutions has secured a contract worth approximately €50m ($54.3m) for a major subsea electricity interconnection project in the Eastern Mediterranean. The contract, awarded by…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/nextgeo-bags-54m-offshore-survey-deal-in-mediterranean/",
+          "relevant": false
+        },
+        {
           "title": "Transocean completes landmark $5.8bn Valaris deal",
           "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when…",
           "date": "2026-12-02",
@@ -343,14 +359,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/harbour-energy-books-well-safe-jackup-for-decom-campaign/",
           "relevant": true
-        },
-        {
-          "title": "Argentina Bets Big on Floating LNG With $51 Billion Export Project",
-          "summary": "Argentina’s ambitions to become a major global liquefied natural gas exporter took a significant step forward Monday as energy companies YPF, Eni and XRG announced a final investment decision on...",
-          "date": "2026-12-01",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/argentina-bets-big-on-floating-lng-with-51-billion-export-project/",
-          "relevant": false
         },
         {
           "title": "Hakuryu-5 lined up for three-well KTJ development after FID",
@@ -414,6 +422,14 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544630-shearwater-lands-four-month-seismic-job-offshore-angola",
+          "relevant": false
+        },
+        {
+          "title": "Argentina Bets Big on Floating LNG With $51 Billion Export Project",
+          "summary": "Argentina’s ambitions to become a major global liquefied natural gas exporter took a significant step forward Monday as energy companies YPF, Eni and XRG announced a final investment decision on...",
+          "date": "2026-12-01",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/argentina-bets-big-on-floating-lng-with-51-billion-export-project/",
           "relevant": false
         },
         {
@@ -5185,6 +5201,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Sanctioned LNG Carrier Calls at Norway, Raising Questions Over Norwegian Support for Russian Gas Operations",
+          "summary": "The sanctioned LNG carrier Melicertes, formerly known as North Moon, received assistance from Norwegian port authorities for a crew exchange off the Arctic port of Vardø on Tuesday, raising fresh questions about…",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/sanctioned-lng-carrier-calls-at-norway-raising-questions-over-norwegian-support-for-russian-gas-operations/",
+          "relevant": false
+        },
+        {
           "title": "Norway calls for IMO action over growing zombie fleet",
           "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships…",
           "date": "2026-12-02",
@@ -7961,6 +7985,14 @@
           "relevant": false
         },
         {
+          "title": "Transocean completes $5.8bn all-stock acquisition of Valaris",
+          "summary": "Offshore drilling company Transocean has completed its $5.8bn acquisition of Valaris, creating a combined fleet of 68 rigs.",
+          "date": "2026-12-02",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/transocean-completes-5-8bn-acquisition-valaris/",
+          "relevant": false
+        },
+        {
           "title": "EIG's MidOcean Takes 13.05% Stake in Santos",
           "summary": "MidOcean Energy, a liquefied natural gas (LNG) investment company formed and managed by EIG, has acquired a 13.05% economic interest in Santos, expanding its exposure…",
           "date": "2026-12-02",
@@ -9144,6 +9176,24 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Indonesia's Kutei Basin Yields Major 700Bcf Gas Discovery for Searah",
+          "summary": "A new gas discovery estimated to contain around 700 billion cubic feet (Bcf) of gas initially in place has been made in Indonesia's Kutei Basin, approximately 40 kilometers offshore East Kalimantan…",
+          "date": "2026-12-02",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544713-indonesia-s-kutei-basin-yields-major-700bcf-gas-discovery-for-searah",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Rem Offshore Takes Delivery of Third Vard-Built CSOV",
+          "summary": "Vard has delivered a new commissioning service operation vessel (CSOV) to Rem Offshore from its Vard Vung Tau shipyard in Vietnam, completing the third vessel of…",
+          "date": "2026-12-02",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544710-rem-offshore-takes-delivery-of-third-vard-built-csov",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Allseas Completes Deepwater Work for Philippines' Malampaya Gas Project",
           "summary": "Allseas has completed offshore installation work for the Malampaya Phase 4 gas development offshore Palawan in the Philippines, delivering subsea infrastructure…",
