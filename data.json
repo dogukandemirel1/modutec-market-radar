@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T18:01:17Z",
+  "last_updated": "2026-12-02T19:01:15Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5233,14 +5233,6 @@
           "relevant": false
         },
         {
-          "title": "Norway calls for IMO action over growing zombie fleet",
-          "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships…",
-          "date": "2026-12-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/norway-calls-for-imo-action-over-growing-zombie-fleet/",
-          "relevant": false
-        },
-        {
           "title": "Halliburton names Shannon Slocum as next CEO",
           "summary": "Halliburton’s board unanimously elected Shannon Slocum to succeed Jeff Miller as president and CEO, effective 10 February 2027. Mr Slocum, currently EVP and COO and a member of the board, will become president and COO…",
           "date": "2026-12-02",
@@ -5254,6 +5246,14 @@
           "date": "2026-12-02",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+          "relevant": false
+        },
+        {
+          "title": "Norway calls for IMO action over growing zombie fleet",
+          "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/norway-calls-for-imo-action-over-growing-zombie-fleet/",
           "relevant": false
         },
         {
@@ -8001,14 +8001,6 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
-          "title": "Australian watchdog approves Saipem–Subsea 7 megamerger",
-          "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The…",
-          "date": "2026-12-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/",
-          "relevant": false
-        },
-        {
           "title": "SSV Catarina drills Kutei Basin gas discovery for Eni-PETRONAS venture",
           "summary": "Searah, the 50/50 joint venture between Eni and PETRONAS, discovered gas with the Jangkrik NE Upside-1 exploration well in the Kutei Basin, about 40 km off East Kalimantan, Indonesia. Preliminary estimates indicate…",
           "date": "2026-12-02",
@@ -8046,6 +8038,14 @@
           "date": "2026-12-02",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544699-eig-s-midocean-takes-13-05-stake-in-santos",
+          "relevant": false
+        },
+        {
+          "title": "Australian watchdog approves Saipem–Subsea 7 megamerger",
+          "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/",
           "relevant": false
         },
         {
