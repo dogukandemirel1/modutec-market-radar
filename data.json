@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T23:01:16Z",
+  "last_updated": "2026-12-02T00:01:05Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5159,94 +5159,6 @@
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/10/metal-shark-awarded-contract-for-13-patrol-boats-for-vietnam/",
           "relevant": false
-        },
-        {
-          "title": "BlueNewables and Naturgy testing Spanish waters as 1MW floating solar project kicks off in Valencia",
-          "summary": "BlueNewables and Naturgy have broken ground on Spain’s first major offshore test, deploying a 1MW floating solar project off the coast of Valencia.",
-          "date": "2026-10-02",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/02/bluenewables-and-naturgy-testing-spanish-waters-as-1mw-floating-solar-project-kicks-off-in-valencia",
-          "relevant": false
-        },
-        {
-          "title": "RTX’s Raytheon awarded multi-year contract for SM-6 interceptors",
-          "summary": "The US Department of War is seeking to build up stockpiles of key munitions, such as the US Navy's SM-6 multi-role missile. The post RTX’s Raytheon awarded multi-year contract for SM-6 interceptors appeared first on…",
-          "date": "2026-10-02",
-          "source_name": "Naval Technology",
-          "source_url": "https://www.naval-technology.com/news/rtxs-raytheon-awarded-multi-year-contract-for-sm-6-interceptors/",
-          "relevant": false
-        },
-        {
-          "title": "IRIS-T SLM for the German Navy: agreement on adaptation development for the F125 frigates",
-          "summary": "Diehl Defence and the Federal Office of Bundeswehr Equipment, Information Technology, and In-Service Support (BAAINBw) have signed a contract for the adaptation development of IRIS-T SLM. The aim is to make the system…",
-          "date": "2026-10-02",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/iris-t-slm-for-the-german-navy-agreement-on-adaptation-development-for-the-f125-frigates/",
-          "relevant": false
-        },
-        {
-          "title": "DOF Nears Large Contract for I-Class Vessel",
-          "summary": "DOF Group has received a letter of intent for a contract valued at between $50 million and $100 million that would secure work for one of its I-class vessels in the first half of 2028…",
-          "date": "2026-10-02",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543428-dof-nears-large-contract-for-i-class-vessel",
-          "relevant": false
-        },
-        {
-          "title": "DNV Backs Blue Ammonia FPSO Concept from BW Offshore and McDermott",
-          "summary": "BW Offshore's blue ammonia floating production, storage and offloading (FPSO) concept, jointly developed with McDermott, has received Approval in Principle (AiP) from DNV…",
-          "date": "2026-10-02",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543425-dnv-backs-blue-ammonia-fpso-concept-from-bw-offshore-and-mcdermott",
-          "relevant": false
-        },
-        {
-          "title": "Golden Energy’s PSV Gets Two New Charters",
-          "summary": "Golden Energy Offshore Services (GEOS) has secured two new charter contracts for its large platform supply vessel (PSV) Energy Swan with a combined estimated firm value of about $8…",
-          "date": "2026-10-02",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543424-golden-energy-s-psv-gets-two-new-charters",
-          "relevant": false
-        },
-        {
-          "title": "DOF secures preliminary award for 2028 project",
-          "summary": "Norwegian offshore vessel owner DOF has received a letter of intent to hire an I-class vessel in 2028. The scope of work includes DOF’s in-house project management and engineering, procurement, and logistics support…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/dof-secures-preliminary-award-for-2028-project/",
-          "relevant": false
-        },
-        {
-          "title": "Chevron extends Australia asset-integrity deal with EnerMech",
-          "summary": "UK oilfield services specialist EnerMech has secured a five-year extension to its non-destructive testing contract with Chevron Australia, retaining the inspection and asset-integrity work until the end of 2031. The…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/chevron-extends-australia-asset-integrity-deal-with-enermech/",
-          "relevant": false
-        },
-        {
-          "title": "MOL lands Vale charter for two tri-fuel ore carriers",
-          "summary": "Japanese shipping giant Mitsui OSK Lines (MOL) will operate two 210,000-dwt ore carriers for Vale under a 25-year contract, introducing tri-fuel propulsion to the long-haul iron ore trade. MOL Ocean Bulk, the group’s…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/mol-lands-vale-charter-for-two-tri-fuel-ore-carriers/",
-          "relevant": false
-        },
-        {
-          "title": "Carlova returns to Japan with Imabari aframax pair",
-          "summary": "Anthony Inglessis-led Carlova Maritime has ordered two 114,000 dwt aframax tankers at Imabari Shipbuilding, marking the Greek owner’s first newbuilding contracts in Japan since emerging from the break-up of Samos…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/carlova-returns-to-japan-with-imabari-aframax-pair/",
-          "relevant": false
-        },
-        {
-          "title": "Fresh attacks hit Hormuz tanker and Saudi oil gateway",
-          "summary": "Kuwait Oil Tanker Company has suffered its second VLCC strike in four days, while a separate projectile attack at Saudi Arabia’s Yanbu port briefly disrupted loading operations, piling fresh security pressure on two of…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/fresh-attacks-hit-hormuz-tanker-and-saudi-oil-gateway/",
-          "relevant": true
         }
       ]
     },
@@ -7975,54 +7887,6 @@
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/trump-says-he-did-not-jump-the-gun-on-south-korea-alaska-lng-investment-announcement/",
           "relevant": false
-        },
-        {
-          "title": "MidOcean gets hold of $4 billion in major capital raise to fuel global LNG push",
-          "summary": "Backed by global institutional and sovereign investors, MidOcean Energy has banked $4 billion to expand its international LNG portfolio.",
-          "date": "2026-10-02",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/02/midocean-gets-hold-of-dollar4-billion-in-major-capital-raise-to-fuel-global-lng-push",
-          "relevant": false
-        },
-        {
-          "title": "DOF gets ‘large’ booking for its vessel to undertake undisclosed subsea campaign",
-          "summary": "DOF bags a new letter of intent (LoI) for an undisclosed subsea campaign, locking in I-class vessel work for 2028.",
-          "date": "2026-10-02",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/02/dof-gets-large-booking-for-its-vessel-to-undertake-undisclosed-subsea-campaign",
-          "relevant": false
-        },
-        {
-          "title": "Canada PM Invokes New Powers to Fast-Track Oil Pipeline",
-          "summary": "Prime Minister Mark Carney is expediting regulatory approval for a new, high-capacity oil pipeline to expand Canada's access to Asian markets.",
-          "date": "2026-10-02",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/canada_pm_invokes_new_powers_to_fasttrack_oil_pipeline-02-oct-2026-184763-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Iran Wants Sanctions Eased to Allow Back Nuclear Inspectors",
-          "summary": "The concession could help break deadlocked peace talks with the U.S.",
-          "date": "2026-10-02",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/iran_wants_sanctions_eased_to_allow_back_nuclear_inspectors-02-oct-2026-184755-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Mitsubishi puts $635m behind shipyard expansion",
-          "summary": "Mitsubishi Heavy Industries is putting around ¥100bn ($635m) into expanding shipbuilding capacity at Shimonoseki, sealing a land deal with the city for a new production base on the artificial island of Choshu Dejima…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/mitsubishi-puts-635m-behind-shipyard-expansion/",
-          "relevant": false
-        },
-        {
-          "title": "ConocoPhillips reviews sale of Norway business",
-          "summary": "ConocoPhillips is considering selling its Norwegian operations and the Teesside terminal in the UK after receiving an unsolicited offer for the linked North Sea assets. The US producer has informed employees, partners…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/conocophillips-reviews-sale-of-norway-business/",
-          "relevant": false
         }
       ]
     },
@@ -8032,6 +7896,14 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
+          "summary": "Transocean has completed its acquisition of rival offshore drilling contractor Valaris, creating a combined company with an enterprise value of approximately $16.5 billion and a global fleet of 68 offshore...",
+          "date": "2026-12-01",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/transocean-closes-valaris-acquisition-creating-16-5-billion-offshore-drilling-giant/",
+          "relevant": false
+        },
         {
           "title": "UK P&I Club and TT Club Merger Clears Final Regulatory Hurdle",
           "summary": "The UK P&I Club and TT Club have secured all necessary regulatory approvals for their planned merger, clearing the way for the creation of a new insurance group spanning the...",
@@ -9190,38 +9062,6 @@
           "date": "2026-10-05",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/grace-energy-nearly-doubles-money-on-ex-dynacom-suezmax/",
-          "relevant": true
-        },
-        {
-          "title": "BP taking the wheel of Namibian license trio as farm-in deal clear final regulatory gate",
-          "summary": "Namibia approves Eco Atlantic's farm-down to BP across three offshore licenses, bringing the partial divestment to the homestretch.",
-          "date": "2026-10-02",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/02/bp-taking-the-wheel-of-namibian-license-trio-as-farm-in-deal-clear-final-regulatory-gate",
-          "relevant": false
-        },
-        {
-          "title": "Matador adds 156 net Delaware Basin locations as Paloma deal closes",
-          "summary": "Matador Resources completed its acquisition of Paloma Permian for $1.255 billion in cash, subject to customary post-closing adjustments. The purchase adds approximately 16,500 net primarily undeveloped acres in Eddy and…",
-          "date": "2026-10-02",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/matador-adds-156-net-delaware-basin-locations-as-paloma-deal-closes-80201",
-          "relevant": false
-        },
-        {
-          "title": "South Africa advances landmark ports shake-up",
-          "summary": "South Africa is pressing ahead with one of the most significant restructurings of its troubled ports sector in decades, with cabinet backing the separation of Transnet National Ports Authority (TNPA) from Transnet and…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/south-africa-advances-landmark-ports-shake-up/",
-          "relevant": false
-        },
-        {
-          "title": "Kotug takes majority stake in Vortex Offshore",
-          "summary": "Offshore towage specialist Kotug International has acquired a majority interest in Dubai-based Vortex Offshore. Financial terms and the exact size of the stake were not disclosed. Vortex will retain its existing brand…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/kotug-takes-majority-stake-in-vortex-offshore/",
           "relevant": true
         }
       ]
@@ -11568,68 +11408,6 @@
           "date": "2026-10-03",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/10/desan-shipyard-launches-first-mpms-for-malaysian-coast-guard-in-istanbul/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "TGS on 3D imaging mission to unlock new insights into Malaysia's offshore discovery",
-          "summary": "TGS is in charge of 3D seismic reprocessing for Petronas’ Malaysian hydrocarbon discovery offshore Sabah, targeting reduced subsurface risk.",
-          "date": "2026-10-02",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/02/tgs-on-3d-imaging-mission-to-unlock-new-insights-into-malaysias-offshore-discovery",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Singapore Launches First Sentinel-class Offshore Patrol Vessel in Germany",
-          "summary": "On October 1, 2026, the Republic of Singapore Navy (RSN) has launched its first new Sentinel-class Offshore Patrol Vessel (OPV), Sentinel, in Germany. The launch ceremony was attended by Singapore’s Minister for…",
-          "date": "2026-10-02",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/singapore-launches-first-sentinel-class-offshore-patrol-vessel-in-germany/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Saudis Plan Assault on Houthis to Break Red Sea Chokehold",
-          "summary": "Saudi Arabia is planning an offensive against Iran-backed Houthi militants in Yemen, with options being considered including a coastal push to secure the Red Sea shipping route or an assault on multiple fronts, regional…",
-          "date": "2026-10-02",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/saudis-plan-assault-on-houthis-to-break-red-sea-chokehold/",
-          "relevant": true,
-          "region": "KSA"
-        },
-        {
-          "title": "U.S. Adds Carrier and 10,000 Troops to Middle East",
-          "summary": "The Pentagon is deploying an additional aircraft carrier and 10,000 sailors and Marines to the Persian Gulf, according to a US official, a move that gives American commanders more options if President Donald Trump…",
-          "date": "2026-10-02",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/us-adds-carrier-and-10000-troops-to-middle-east/",
-          "relevant": false
-        },
-        {
-          "title": "ONE folds Hong Kong regional HQ into Singapore",
-          "summary": "Ocean Network Express is consolidating its Asian regional management in Singapore, folding its Hong Kong-based East Asia headquarters into a new Asia Pacific operation from April 1, 2027. The Japanese containerline said…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/one-folds-hong-kong-regional-hq-into-singapore/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Fragmented trade drives dry bulk tonne-mile demand",
-          "summary": "Dry bulk shipping has entered the final quarter of 2026 in considerably better shape than most owners expected, with industry leaders at last week’s Splash Singapore conference arguing that increasingly fragmented trade…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/fragmented-trade-drives-dry-bulk-tonne-mile-demand/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "TGS advances seismic work in Malaysia and Gabon",
-          "summary": "Energy data group TGS is advancing offshore exploration work in Asia and Africa through a seismic reprocessing project over Petronas’s Megah discovery offshore Malaysia and a new 10-year data partnership with Gabon’s…",
-          "date": "2026-10-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/tgs-advances-seismic-work-in-malaysia-and-gabon/",
           "relevant": false,
           "region": "SEA"
         }
