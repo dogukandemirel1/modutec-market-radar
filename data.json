@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T14:01:14Z",
+  "last_updated": "2026-12-03T15:01:10Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5280,6 +5280,14 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "Brussels spells out insurance rules for blacklisted vessels",
+          "summary": "The European Commission has clarified that sanctions against individual vessels do not prevent marine insurers from compensating third parties for damage caused by blacklisted ships, provided the claimants themselves…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/brussels-spells-out-insurance-rules-for-blacklisted-vessels/",
+          "relevant": false
+        },
         {
           "title": "UK set to delay Rosebank oilfield decision into 2027",
           "summary": "The UK government is expected to postpone a decision on the Rosebank offshore oil development until at least January 2027, prolonging regulatory uncertainty over one of the country’s largest undeveloped oilfields. The…",
