@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T06:01:07Z",
+  "last_updated": "2026-12-03T07:01:08Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5249,14 +5249,6 @@
           "relevant": false
         },
         {
-          "title": "Norway calls for IMO action over growing zombie fleet",
-          "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships…",
-          "date": "2026-12-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/norway-calls-for-imo-action-over-growing-zombie-fleet/",
-          "relevant": false
-        },
-        {
           "title": "Halliburton names Shannon Slocum as next CEO",
           "summary": "Halliburton’s board unanimously elected Shannon Slocum to succeed Jeff Miller as president and CEO, effective 10 February 2027. Mr Slocum, currently EVP and COO and a member of the board, will become president and COO…",
           "date": "2026-12-02",
@@ -5270,6 +5262,14 @@
           "date": "2026-12-02",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+          "relevant": false
+        },
+        {
+          "title": "Norway calls for IMO action over growing zombie fleet",
+          "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/norway-calls-for-imo-action-over-growing-zombie-fleet/",
           "relevant": false
         },
         {
