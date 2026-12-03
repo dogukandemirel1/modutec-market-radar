@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T15:01:10Z",
+  "last_updated": "2026-12-03T16:01:11Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -345,6 +345,14 @@
           "relevant": false
         },
         {
+          "title": "Harbour contracts Well-Safe Protector for Calder decommissioning",
+          "summary": "Harbour Energy signed Well-Safe Solutions to provide the harsh-environment jackup Well-Safe Protector for decommissioning work on three firm wells at the Calder field in the East Irish Sea. The contract includes an…",
+          "date": "2026-12-03",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/harbour-contracts-well-safe-protector-for-calder-decommissioning-81398",
+          "relevant": false
+        },
+        {
           "title": "Scotland Approves 3.6GW Floating Offshore Wind Farm",
           "summary": "Scotland has granted consent for the 3.6 GW Ossian floating offshore wind farm array in the North Sea, making it the world's largest consented floating wind project…",
           "date": "2026-12-03",
@@ -457,14 +465,6 @@
           "relevant": true
         },
         {
-          "title": "Hakuryu-5 lined up for three-well KTJ development after FID",
-          "summary": "Finder Energy and TIMOR GAP took FID on the Kuda Tasi and Jahal (KTJ) oil project offshore Timor-Leste, which will be developed with three offshore production wells. The semisubmersible Hakuryu-5 has been contracted for…",
-          "date": "2026-12-01",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/hakuryu-5-lined-up-for-three-well-ktj-development-after-fid-81349",
-          "relevant": false
-        },
-        {
           "title": "Cheniere approves FID for phase 1 of Sabine Pass LNG expansion",
           "summary": "Cheniere Energy approved a final investment decision (FID) for the first phase of its SPL Expansion Project in Cameron Parish, Louisiana, US.",
           "date": "2026-12-01",
@@ -478,6 +478,14 @@
           "date": "2026-12-01",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/sikorsky-coast-guard-mh-60r/",
+          "relevant": false
+        },
+        {
+          "title": "Hakuryu-5 lined up for three-well KTJ development after FID",
+          "summary": "Finder Energy and TIMOR GAP took FID on the Kuda Tasi and Jahal (KTJ) oil project offshore Timor-Leste, which will be developed with three offshore production wells. The semisubmersible Hakuryu-5 has been contracted for…",
+          "date": "2026-12-01",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/hakuryu-5-lined-up-for-three-well-ktj-development-after-fid-81349",
           "relevant": false
         },
         {
@@ -5281,6 +5289,22 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "IMO Net-Zero Framework Faces Major Overhaul as Climate Talks Stall Again",
+          "summary": "Governments at the International Maritime Organization (IMO) are poised to further delay the adoption of global shipping emissions regulations, while reopening key provisions of the landmark Net-Zero Framework (NZF)…",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/imo-net-zero-framework-faces-major-overhaul-as-climate-talks-stall-again/",
+          "relevant": false
+        },
+        {
+          "title": "The Missing Link in Lifeboat Safety",
+          "summary": "A lack of standardised terminology and clear regulatory guidelines for davit suspension parts is creating a safety-critical point of failure for lifeboats. Paul Watkins, Global Regulatory & Compliance Manager at...",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/the-missing-link-in-lifeboat-safety/",
+          "relevant": false
+        },
+        {
           "title": "Brussels spells out insurance rules for blacklisted vessels",
           "summary": "The European Commission has clarified that sanctions against individual vessels do not prevent marine insurers from compensating third parties for damage caused by blacklisted ships, provided the claimants themselves…",
           "date": "2026-12-03",
@@ -5377,14 +5401,6 @@
           "relevant": false
         },
         {
-          "title": "Sanctioned LNG Carrier Calls at Norway, Raising Questions Over Norwegian Support for Russian Gas Operations",
-          "summary": "The sanctioned LNG carrier Melicertes, formerly known as North Moon, received assistance from Norwegian port authorities for a crew exchange off the Arctic port of Vardø on Tuesday, raising fresh questions about…",
-          "date": "2026-12-02",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/sanctioned-lng-carrier-calls-at-norway-raising-questions-over-norwegian-support-for-russian-gas-operations/",
-          "relevant": false
-        },
-        {
           "title": "Halliburton names Shannon Slocum as next CEO",
           "summary": "Halliburton’s board unanimously elected Shannon Slocum to succeed Jeff Miller as president and CEO, effective 10 February 2027. Mr Slocum, currently EVP and COO and a member of the board, will become president and COO…",
           "date": "2026-12-02",
@@ -5398,6 +5414,14 @@
           "date": "2026-12-02",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+          "relevant": false
+        },
+        {
+          "title": "Sanctioned LNG Carrier Calls at Norway, Raising Questions Over Norwegian Support for Russian Gas Operations",
+          "summary": "The sanctioned LNG carrier Melicertes, formerly known as North Moon, received assistance from Norwegian port authorities for a crew exchange off the Arctic port of Vardø on Tuesday, raising fresh questions about…",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/sanctioned-lng-carrier-calls-at-norway-raising-questions-over-norwegian-support-for-russian-gas-operations/",
           "relevant": false
         },
         {
@@ -8217,19 +8241,19 @@
           "relevant": false
         },
         {
-          "title": "Transocean closes Valaris deal with combined 68-rig fleet",
-          "summary": "Transocean completed its all-stock acquisition of Valaris on 1 December 2026, bringing together a combined fleet of 68 mobile offshore drilling units. The fleet comprises 33 ultra-deepwater drillships, seven harsh…",
-          "date": "2026-12-01",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/transocean-closes-valaris-deal-with-combined-68-rig-fleet-81359",
-          "relevant": false
-        },
-        {
           "title": "Saab bolsters maritime autonomy with Mythos AI acquisition",
           "summary": "Swedish defence prime Saab has completed its acquisition of US maritime autonomy specialist Mythos AI for an undisclosed sum. The post Saab bolsters maritime autonomy with Mythos AI acquisition appeared first on Naval…",
           "date": "2026-12-01",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/saab-mythos-ai-acquisition/",
+          "relevant": false
+        },
+        {
+          "title": "Transocean closes Valaris deal with combined 68-rig fleet",
+          "summary": "Transocean completed its all-stock acquisition of Valaris on 1 December 2026, bringing together a combined fleet of 68 mobile offshore drilling units. The fleet comprises 33 ultra-deepwater drillships, seven harsh…",
+          "date": "2026-12-01",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/transocean-closes-valaris-deal-with-combined-68-rig-fleet-81359",
           "relevant": false
         },
         {
