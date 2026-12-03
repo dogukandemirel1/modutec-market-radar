@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T07:01:08Z",
+  "last_updated": "2026-12-03T08:01:03Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -328,6 +328,14 @@
       "short_title": "Tenders",
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
+        {
+          "title": "UK hands out five offshore carbon storage licences",
+          "summary": "The UK’s North Sea Transition Authority (NSTA) has offered five carbon storage licences to Equinor, Spirit Energy, and Net Zero North Sea Storage in the first batch of awards under the country’s second carbon storage…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/uk-hands-out-five-offshore-carbon-storage-licences/",
+          "relevant": false
+        },
         {
           "title": "Trump’s Russian Diesel Deal Falters as Tanker Sails Away From U.S.",
           "summary": "By Will Kubzansky, Shariq Khan and Jack Wittels (Bloomberg) — A tanker loaded with Russian diesel accelerated away from the patch of international waters east of New York where it was...",
@@ -8017,14 +8025,6 @@
           "relevant": false
         },
         {
-          "title": "Australian watchdog approves Saipem–Subsea 7 megamerger",
-          "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The…",
-          "date": "2026-12-02",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/",
-          "relevant": false
-        },
-        {
           "title": "SSV Catarina drills Kutei Basin gas discovery for Eni-PETRONAS venture",
           "summary": "Searah, the 50/50 joint venture between Eni and PETRONAS, discovered gas with the Jangkrik NE Upside-1 exploration well in the Kutei Basin, about 40 km off East Kalimantan, Indonesia. Preliminary estimates indicate…",
           "date": "2026-12-02",
@@ -8062,6 +8062,14 @@
           "date": "2026-12-02",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544699-eig-s-midocean-takes-13-05-stake-in-santos",
+          "relevant": false
+        },
+        {
+          "title": "Australian watchdog approves Saipem–Subsea 7 megamerger",
+          "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The…",
+          "date": "2026-12-02",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/",
           "relevant": false
         },
         {
