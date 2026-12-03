@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T22:01:12Z",
+  "last_updated": "2026-12-03T23:01:08Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5358,6 +5358,14 @@
           "date": "2026-12-03",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/gulf-maritime-security-incidents-hit-150/",
+          "relevant": false
+        },
+        {
+          "title": "Oil Falls as Traders Take Profits",
+          "summary": "Crude prices retreated as rising US inventories and thin trading pressured markets.",
+          "date": "2026-12-03",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/?rss=true",
           "relevant": false
         },
         {
