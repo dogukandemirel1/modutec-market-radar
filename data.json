@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T08:01:03Z",
+  "last_updated": "2026-12-03T09:01:10Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -337,6 +337,14 @@
           "relevant": false
         },
         {
+          "title": "TotalEnergies, Partners Greenlight Two Gas Developments Offshore Malaysia",
+          "summary": "TotalEnergies and its partners have reached a final investment decision (FID) to develop the Teja and Pepulut gas fields in Block SK408 offshore Malaysia, targeting…",
+          "date": "2026-12-03",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544752-totalenergies-partners-greenlight-two-gas-developments-offshore-malaysia",
+          "relevant": false
+        },
+        {
           "title": "Trump’s Russian Diesel Deal Falters as Tanker Sails Away From U.S.",
           "summary": "By Will Kubzansky, Shariq Khan and Jack Wittels (Bloomberg) — A tanker loaded with Russian diesel accelerated away from the patch of international waters east of New York where it was...",
           "date": "2026-12-02",
@@ -401,14 +409,6 @@
           "relevant": false
         },
         {
-          "title": "Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG",
-          "summary": "The U.S. Navy has awarded Sikorsky a $1.8 billion contract to build 25 MH-60R/CG multi-mission helicopters for the U.S. Coast Guard through 2032. The post Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG…",
-          "date": "2026-12-01",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg/",
-          "relevant": false
-        },
-        {
           "title": "Petronas Takes Over Vietnamese Gas Field from ExxonMobil",
           "summary": "The Malaysian company secured additional Vietnamese blocks that include the Blue Whale field, for which ExxonMobil had already awarded a contract for a gas-to-power development.",
           "date": "2026-12-01",
@@ -438,6 +438,14 @@
           "date": "2026-12-01",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/sikorsky-coast-guard-mh-60r/",
+          "relevant": false
+        },
+        {
+          "title": "Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG",
+          "summary": "The U.S. Navy has awarded Sikorsky a $1.8 billion contract to build 25 MH-60R/CG multi-mission helicopters for the U.S. Coast Guard through 2032. The post Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG…",
+          "date": "2026-12-01",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg/",
           "relevant": false
         },
         {
@@ -5217,6 +5225,22 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Acrimony mounts as IMO climate talks enter final stretch",
+          "summary": "Frustrations boiled over at the International Maritime Organization (IMO) yesterday, with an unnamed Vanuatu delegate accusing an “oil mafia” of holding up shipping’s decarbonisation legislation. Pacific island nations…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/acrimony-mounts-as-imo-climate-talks-enter-final-stretch/",
+          "relevant": false
+        },
+        {
+          "title": "Gulf maritime security incidents hit 150",
+          "summary": "A large LNG carrier has become the latest casualty of the maritime conflict in the Strait of Hormuz, while Iranian military authorities claim a succession of tankers have caught fire in the strategic waterway over the…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/gulf-maritime-security-incidents-hit-150/",
+          "relevant": false
+        },
+        {
           "title": "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding",
           "summary": "European Union naval forces have released a sanctioned oil tanker after confirming it was operating without nationality during a landmark boarding in the Arabian Sea, offering new insight into how...",
           "date": "2026-12-02",
@@ -9256,6 +9280,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Singapore Strait robbers strike again",
+          "summary": "Sea robbers have boarded another bulk carrier in the Singapore Strait, less than a month after regional maritime security authorities warned of a resurgence in attacks along one of the world’s busiest shipping arteries…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/singapore-strait-robbers-strike-again/",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Indonesia's Kutei Basin Yields Major 700Bcf Gas Discovery for Searah",
           "summary": "A new gas discovery estimated to contain around 700 billion cubic feet (Bcf) of gas initially in place has been made in Indonesia's Kutei Basin, approximately 40 kilometers offshore East Kalimantan…",
