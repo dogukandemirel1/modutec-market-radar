@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T17:01:15Z",
+  "last_updated": "2026-12-03T18:01:09Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -328,6 +328,14 @@
       "short_title": "Tenders",
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
+        {
+          "title": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
+          "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/germany-allows-energy-majors-to-hand-back-costly-wind-leases/",
+          "relevant": false
+        },
         {
           "title": "Ithaca Energy hands EnerMech five-year offshore services deal",
           "summary": "Aberdeen-based engineering services specialist EnerMech has secured a five-year contract from Ithaca Energy covering crane and lifting equipment operations across its North Sea asset portfolio. The deal will see the…",
@@ -5289,6 +5297,22 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
+          "summary": "More than five months after British forces seized the sanctioned oil tanker Smyrtos in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 metric tons of...",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
+          "relevant": false
+        },
+        {
+          "title": "IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz",
+          "summary": "Attacks on commercial shipping in and around the Strait of Hormuz have intensified sharply over the past two months, with the International Maritime Organization (IMO) confirming 151 vessel-related incidents since...",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/",
+          "relevant": false
+        },
+        {
           "title": "IMO Net-Zero Framework Faces Major Overhaul as Climate Talks Stall Again",
           "summary": "Governments at the International Maritime Organization (IMO) are poised to further delay the adoption of global shipping emissions regulations, while reopening key provisions of the landmark Net-Zero Framework (NZF)…",
           "date": "2026-12-03",
@@ -5377,6 +5401,22 @@
           "relevant": false
         },
         {
+          "title": "Halliburton names Shannon Slocum as next CEO",
+          "summary": "Halliburton’s board unanimously elected Shannon Slocum to succeed Jeff Miller as president and CEO, effective 10 February 2027. Mr Slocum, currently EVP and COO and a member of the board, will become president and COO…",
+          "date": "2026-12-02",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/halliburton-names-shannon-slocum-as-next-ceo-81379",
+          "relevant": false
+        },
+        {
+          "title": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker",
+          "summary": "EUNAVFOR Operation ATALANTA boarded the EU-sanctioned Russian shadow fleet tanker Soufia 1 in the Arabian Sea on December 1, confirming it sailed flagless. The post Operation ATALANTA Boards First Russian Shadow Fleet…",
+          "date": "2026-12-02",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+          "relevant": false
+        },
+        {
           "title": "IMO Identifies Nearly 600 Ships Flying False Flags as Maritime Fraud Expands",
           "summary": "The International Maritime Organization (IMO) has identified 587 vessels flying false flags, highlighting the growing scale of fraudulent ship registration as Western governments step up efforts to disrupt Russia’s…",
           "date": "2026-12-02",
@@ -5398,22 +5438,6 @@
           "date": "2026-12-02",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/russian-shadow-fleet-tanker-strikes-bridge-temporarily-shutting-dardanelles-to-shipping/",
-          "relevant": false
-        },
-        {
-          "title": "Halliburton names Shannon Slocum as next CEO",
-          "summary": "Halliburton’s board unanimously elected Shannon Slocum to succeed Jeff Miller as president and CEO, effective 10 February 2027. Mr Slocum, currently EVP and COO and a member of the board, will become president and COO…",
-          "date": "2026-12-02",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/halliburton-names-shannon-slocum-as-next-ceo-81379",
-          "relevant": false
-        },
-        {
-          "title": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker",
-          "summary": "EUNAVFOR Operation ATALANTA boarded the EU-sanctioned Russian shadow fleet tanker Soufia 1 in the Arabian Sea on December 1, confirming it sailed flagless. The post Operation ATALANTA Boards First Russian Shadow Fleet…",
-          "date": "2026-12-02",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
           "relevant": false
         },
         {
@@ -8177,14 +8201,6 @@
           "relevant": false
         },
         {
-          "title": "Seaspan Acquires Ontario Shipyards in Major Expansion of Canadian Shipbuilding Capacity",
-          "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a landmark deal that significantly expands its national footprint and positions the company to capitalize on growing Canadian defense and maritime…",
-          "date": "2026-12-02",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/seaspan-acquires-ontario-shipyards-in-major-expansion-of-canadian-shipbuilding-capacity/",
-          "relevant": false
-        },
-        {
           "title": "SSV Catarina drills Kutei Basin gas discovery for Eni-PETRONAS venture",
           "summary": "Searah, the 50/50 joint venture between Eni and PETRONAS, discovered gas with the Jangkrik NE Upside-1 exploration well in the Kutei Basin, about 40 km off East Kalimantan, Indonesia. Preliminary estimates indicate…",
           "date": "2026-12-02",
@@ -8214,6 +8230,14 @@
           "date": "2026-12-02",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/transocean-completes-5-8bn-acquisition-valaris/",
+          "relevant": false
+        },
+        {
+          "title": "Seaspan Acquires Ontario Shipyards in Major Expansion of Canadian Shipbuilding Capacity",
+          "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a landmark deal that significantly expands its national footprint and positions the company to capitalize on growing Canadian defense and maritime…",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/seaspan-acquires-ontario-shipyards-in-major-expansion-of-canadian-shipbuilding-capacity/",
           "relevant": false
         },
         {
