@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T13:01:11Z",
+  "last_updated": "2026-12-03T14:01:14Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -342,6 +342,22 @@
           "date": "2026-12-03",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/petrobras-taps-tgs-for-five-month-buzios-survey/",
+          "relevant": false
+        },
+        {
+          "title": "Scotland Approves 3.6GW Floating Offshore Wind Farm",
+          "summary": "Scotland has granted consent for the 3.6 GW Ossian floating offshore wind farm array in the North Sea, making it the world's largest consented floating wind project…",
+          "date": "2026-12-03",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544769-scotland-approves-3-6gw-floating-offshore-wind-farm",
+          "relevant": false
+        },
+        {
+          "title": "Well-Safe Gets Three-Well Decom Job for Harbour Energy",
+          "summary": "Well-Safe Solutions has secured a contract from Harbour Energy to deploy its Well-Safe Protector jack-up rig for a three-well decommissioning campaign at the Calder field in the East Irish Sea…",
+          "date": "2026-12-03",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544765-well-safe-gets-three-well-decom-job-for-harbour-energy",
           "relevant": false
         },
         {
@@ -5297,6 +5313,14 @@
           "relevant": false
         },
         {
+          "title": "Finder Energy Sanctions $574M Oil Development Offshore Timor-Leste",
+          "summary": "Finder Energy and its partner Timor Gap have reached a final investment decision (FID) on the $574 million Kuda Tasi and Jahal (KTJ) oil development offshore Timor-Leste…",
+          "date": "2026-12-03",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544767-finder-energy-sanctions-574m-oil-development-offshore-timor-leste",
+          "relevant": false
+        },
+        {
           "title": "Dogger Bank A Agrees Transmission Asset Sale to Equitix and Kyuden",
           "summary": "Dogger Bank A has signed agreements to divest its offshore electricity transmission assets to a consortium comprising Equitix and Kyuden Group, advancing the transfer…",
           "date": "2026-12-03",
@@ -8112,6 +8136,14 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "EIG-managed MidOcean acquires 13.05% economic interest in Santos",
+          "summary": "MidOcean Energy has acquired a 13.05% economic interest in Santos after an offer to increase its holding was substantially oversubscribed.",
+          "date": "2026-12-03",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/midocean-acquires-economic-interest-santos/",
+          "relevant": false
+        },
         {
           "title": "Seaspan Acquires Ontario Shipyards in Major Expansion of Canadian Shipbuilding Capacity",
           "summary": "Canada’s Seaspan Shipyards has acquired Ontario Shipyards in a landmark deal that significantly expands its national footprint and positions the company to capitalize on growing Canadian defense and maritime…",
