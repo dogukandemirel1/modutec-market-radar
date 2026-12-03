@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T21:01:09Z",
+  "last_updated": "2026-12-03T22:01:12Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5297,6 +5297,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
+          "summary": "Plans for a global carbon tax on shipping are looking increasingly fragile, with little sign the industry’s regulator is gearing up to adopt new rules as it meets to discuss greenhouse gas emissions.",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/global-shipping-carbon-tax-in-jeopardy-as-london-talks-stall/",
+          "relevant": false
+        },
+        {
           "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
           "summary": "More than five months after British forces seized the sanctioned oil tanker Smyrtos in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 metric tons of...",
           "date": "2026-12-03",
@@ -5318,14 +5326,6 @@
           "date": "2026-12-03",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/imo-net-zero-framework-faces-major-overhaul-as-climate-talks-stall-again/",
-          "relevant": false
-        },
-        {
-          "title": "The Missing Link in Lifeboat Safety",
-          "summary": "A lack of standardised terminology and clear regulatory guidelines for davit suspension parts is creating a safety-critical point of failure for lifeboats. Paul Watkins, Global Regulatory & Compliance Manager at...",
-          "date": "2026-12-03",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/the-missing-link-in-lifeboat-safety/",
           "relevant": false
         },
         {
@@ -5390,6 +5390,14 @@
           "date": "2026-12-03",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544754-peru-clears-environmental-hurdle-for-anadarko-s-offshore-drilling-plans",
+          "relevant": false
+        },
+        {
+          "title": "The Missing Link in Lifeboat Safety",
+          "summary": "A lack of standardised terminology and clear regulatory guidelines for davit suspension parts is creating a safety-critical point of failure for lifeboats. Paul Watkins, Global Regulatory & Compliance Manager at...",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/the-missing-link-in-lifeboat-safety/",
           "relevant": false
         },
         {
@@ -8193,6 +8201,14 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers",
+          "summary": "The U.S. Coast Guard plans to launch a competition in 2027 to build 11 new medium domestic icebreakers, adopting a commercial shipbuilding acquisition model similar to that used by the...",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/coast-guard-turns-to-commercial-shipbuilding-model-for-11-new-domestic-icebreakers/",
+          "relevant": false
+        },
+        {
           "title": "EIG-managed MidOcean acquires 13.05% economic interest in Santos",
           "summary": "MidOcean Energy has acquired a 13.05% economic interest in Santos after an offer to increase its holding was substantially oversubscribed.",
           "date": "2026-12-03",
@@ -9440,6 +9456,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
+          "summary": "PT PAL Indonesia conducted the first open-water torpedo test from its KSOT autonomous submarine off East Java with LPD KRI Makassar. The post Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine appeared…",
+          "date": "2026-12-03",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Eni Makes New 'Significant' Discovery offshore Indonesia",
           "summary": "'Including undrilled reservoir segments, total gas initially in place could reach approximately 1.5 trillion cubic feet', Eni said about the Kutei Basin discovery.",
