@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T09:01:10Z",
+  "last_updated": "2026-12-03T10:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -329,11 +329,19 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
-          "title": "UK hands out five offshore carbon storage licences",
-          "summary": "The UK’s North Sea Transition Authority (NSTA) has offered five carbon storage licences to Equinor, Spirit Energy, and Net Zero North Sea Storage in the first batch of awards under the country’s second carbon storage…",
+          "title": "Petrobras taps TGS for five-month Búzios survey",
+          "summary": "Oslo-listed seismic specialist TGS has secured a 4D OBN monitoring contract for Petrobras over the Búzios field in Brazil’s Santos Basin. The survey area is located approximately 180 km offshore Rio de Janeiro, in water…",
           "date": "2026-12-03",
           "source_name": "Splash247",
-          "source_url": "https://splash247.com/uk-hands-out-five-offshore-carbon-storage-licences/",
+          "source_url": "https://splash247.com/petrobras-taps-tgs-for-five-month-buzios-survey/",
+          "relevant": false
+        },
+        {
+          "title": "Shell Moves Ahead with Integrated Gas Development Offshore Sarawak",
+          "summary": "Sarawak Shell Berhad has taken a final investment decision on an integrated offshore gas development involving four fields and three unmanned wellhead platforms off Malaysia's Sarawak coast…",
+          "date": "2026-12-03",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544753-shell-moves-ahead-with-integrated-gas-development-offshore-sarawak",
           "relevant": false
         },
         {
@@ -342,6 +350,14 @@
           "date": "2026-12-03",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544752-totalenergies-partners-greenlight-two-gas-developments-offshore-malaysia",
+          "relevant": false
+        },
+        {
+          "title": "UK hands out five offshore carbon storage licences",
+          "summary": "The UK’s North Sea Transition Authority (NSTA) has offered five carbon storage licences to Equinor, Spirit Energy, and Net Zero North Sea Storage in the first batch of awards under the country’s second carbon storage…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/uk-hands-out-five-offshore-carbon-storage-licences/",
           "relevant": false
         },
         {
@@ -409,14 +425,6 @@
           "relevant": false
         },
         {
-          "title": "Petronas Takes Over Vietnamese Gas Field from ExxonMobil",
-          "summary": "The Malaysian company secured additional Vietnamese blocks that include the Blue Whale field, for which ExxonMobil had already awarded a contract for a gas-to-power development.",
-          "date": "2026-12-01",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/petronas_takes_over_vietnamese_gas_field_from_exxonmobil-01-dec-2026-185206-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "Cheniere approves FID for phase 1 of Sabine Pass LNG expansion",
           "summary": "Cheniere Energy approved a final investment decision (FID) for the first phase of its SPL Expansion Project in Cameron Parish, Louisiana, US.",
           "date": "2026-12-01",
@@ -438,6 +446,14 @@
           "date": "2026-12-01",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/sikorsky-coast-guard-mh-60r/",
+          "relevant": false
+        },
+        {
+          "title": "Petronas Takes Over Vietnamese Gas Field from ExxonMobil",
+          "summary": "The Malaysian company secured additional Vietnamese blocks that include the Blue Whale field, for which ExxonMobil had already awarded a contract for a gas-to-power development.",
+          "date": "2026-12-01",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/petronas_takes_over_vietnamese_gas_field_from_exxonmobil-01-dec-2026-185206-article/?rss=true",
           "relevant": false
         },
         {
