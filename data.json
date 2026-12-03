@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T19:01:15Z",
+  "last_updated": "2026-12-03T20:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5393,14 +5393,6 @@
           "relevant": false
         },
         {
-          "title": "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding",
-          "summary": "European Union naval forces have released a sanctioned oil tanker after confirming it was operating without nationality during a landmark boarding in the Arabian Sea, offering new insight into how...",
-          "date": "2026-12-02",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/eu-releases-stateless-shadow-fleet-tanker-following-landmark-indian-ocean-boarding/",
-          "relevant": false
-        },
-        {
           "title": "Halliburton names Shannon Slocum as next CEO",
           "summary": "Halliburton’s board unanimously elected Shannon Slocum to succeed Jeff Miller as president and CEO, effective 10 February 2027. Mr Slocum, currently EVP and COO and a member of the board, will become president and COO…",
           "date": "2026-12-02",
@@ -5414,6 +5406,14 @@
           "date": "2026-12-02",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+          "relevant": false
+        },
+        {
+          "title": "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding",
+          "summary": "European Union naval forces have released a sanctioned oil tanker after confirming it was operating without nationality during a landmark boarding in the Arabian Sea, offering new insight into how...",
+          "date": "2026-12-02",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/eu-releases-stateless-shadow-fleet-tanker-following-landmark-indian-ocean-boarding/",
           "relevant": false
         },
         {
