@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T12:01:11Z",
+  "last_updated": "2026-12-03T13:01:11Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -457,20 +457,20 @@
           "relevant": false
         },
         {
-          "title": "Eni, YPF and XRG reach FID on 12mtpa Argentina LNG development",
-          "summary": "Eni, YPF and ADNOC’s international investment arm XRG have reached a final investment decision (FID) on the Argentina LNG project.",
-          "date": "2026-12-01",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/eni-ypf-xrg-fid-argentina-lng/",
-          "relevant": true
-        },
-        {
           "title": "Sikorsky wins $1.8bn deal to build 25 MH-60R/CG Coast Guard helicopters",
           "summary": "The US Navy has awarded Sikorsky Aircraft, a Lockheed Martin company, a $1.8bn contract to develop and produce 25 “uniquely configured” MH-60R/CG multi-mission helicopters for the US Coast Guard. The post Sikorsky wins…",
           "date": "2026-12-01",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/sikorsky-coast-guard-mh-60r/",
           "relevant": false
+        },
+        {
+          "title": "Eni, YPF and XRG reach FID on 12mtpa Argentina LNG development",
+          "summary": "Eni, YPF and ADNOC’s international investment arm XRG have reached a final investment decision (FID) on the Argentina LNG project.",
+          "date": "2026-12-01",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/eni-ypf-xrg-fid-argentina-lng/",
+          "relevant": true
         },
         {
           "title": "Petronas Takes Over Vietnamese Gas Field from ExxonMobil",
@@ -5289,6 +5289,14 @@
           "relevant": false
         },
         {
+          "title": "Texas Oil Regulator Sounds Alarm on AI Cyber Threats",
+          "summary": "'As cyber threats grow more frequent and sophisticated, we must act now', RRC Commissioner Wayne Christian said.",
+          "date": "2026-12-03",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/texas_oil_regulator_sounds_alarm_on_ai_cyber_threats-03-dec-2026-185228-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "Dogger Bank A Agrees Transmission Asset Sale to Equitix and Kyuden",
           "summary": "Dogger Bank A has signed agreements to divest its offshore electricity transmission assets to a consortium comprising Equitix and Kyuden Group, advancing the transfer…",
           "date": "2026-12-03",
@@ -9344,6 +9352,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Eni Makes New 'Significant' Discovery offshore Indonesia",
+          "summary": "'Including undrilled reservoir segments, total gas initially in place could reach approximately 1.5 trillion cubic feet', Eni said about the Kutei Basin discovery.",
+          "date": "2026-12-03",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/eni_makes_new_significant_discovery_offshore_indonesia-03-dec-2026-185229-article/?rss=true",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Singapore Strait robbers strike again",
           "summary": "Sea robbers have boarded another bulk carrier in the Singapore Strait, less than a month after regional maritime security authorities warned of a resurgence in attacks along one of the world’s busiest shipping arteries…",
