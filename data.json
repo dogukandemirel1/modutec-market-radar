@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T11:01:10Z",
+  "last_updated": "2026-12-03T12:01:11Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -342,6 +342,14 @@
           "date": "2026-12-03",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/petrobras-taps-tgs-for-five-month-buzios-survey/",
+          "relevant": false
+        },
+        {
+          "title": "Petrobras Taps TGS for 4D Survey at Búzios Field",
+          "summary": "Norwegian energy data company TGS has secured a contract from Petrobras to carry out a 4D ocean-bottom node (OBN) monitoring survey at the Búzios field in the Santos Basin offshore Brazil…",
+          "date": "2026-12-03",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544760-petrobras-taps-tgs-for-4d-survey-at-b-zios-field",
           "relevant": false
         },
         {
@@ -5256,6 +5264,14 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "UK set to delay Rosebank oilfield decision into 2027",
+          "summary": "The UK government is expected to postpone a decision on the Rosebank offshore oil development until at least January 2027, prolonging regulatory uncertainty over one of the country’s largest undeveloped oilfields. The…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/uk-set-to-delay-rosebank-oilfield-decision-into-2027/",
+          "relevant": false
+        },
         {
           "title": "Acrimony mounts as IMO climate talks enter final stretch",
           "summary": "Frustrations boiled over at the International Maritime Organization (IMO) yesterday, with an unnamed Vanuatu delegate accusing an “oil mafia” of holding up shipping’s decarbonisation legislation. Pacific island nations…",
