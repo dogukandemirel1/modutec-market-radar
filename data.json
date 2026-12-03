@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T10:01:06Z",
+  "last_updated": "2026-12-03T11:01:10Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -329,11 +329,27 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Ithaca Energy hands EnerMech five-year offshore services deal",
+          "summary": "Aberdeen-based engineering services specialist EnerMech has secured a five-year contract from Ithaca Energy covering crane and lifting equipment operations across its North Sea asset portfolio. The deal will see the…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/ithaca-energy-hands-enermech-five-year-offshore-services-deal/",
+          "relevant": true
+        },
+        {
           "title": "Petrobras taps TGS for five-month Búzios survey",
           "summary": "Oslo-listed seismic specialist TGS has secured a 4D OBN monitoring contract for Petrobras over the Búzios field in Brazil’s Santos Basin. The survey area is located approximately 180 km offshore Rio de Janeiro, in water…",
           "date": "2026-12-03",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/petrobras-taps-tgs-for-five-month-buzios-survey/",
+          "relevant": false
+        },
+        {
+          "title": "Germany Plans One-Time Offshore Wind Site Returns, Financial Relief",
+          "summary": "Germany's cabinet has backed a proposal to allow developers to return previously awarded offshore wind sites through a one-time arrangement, alongside measures aimed…",
+          "date": "2026-12-03",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544759-germany-plans-one-time-offshore-wind-site-returns-financial-relief",
           "relevant": false
         },
         {
@@ -5254,6 +5270,22 @@
           "date": "2026-12-03",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/gulf-maritime-security-incidents-hit-150/",
+          "relevant": false
+        },
+        {
+          "title": "Dogger Bank A Agrees Transmission Asset Sale to Equitix and Kyuden",
+          "summary": "Dogger Bank A has signed agreements to divest its offshore electricity transmission assets to a consortium comprising Equitix and Kyuden Group, advancing the transfer…",
+          "date": "2026-12-03",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544757-dogger-bank-a-agrees-transmission-asset-sale-to-equitix-and-kyuden",
+          "relevant": false
+        },
+        {
+          "title": "Peru Clears Environmental Hurdle for Anadarko's Offshore Drilling Plans",
+          "summary": "Peru has approved an environmental impact study for an offshore oil and gas exploration project operated by Occidental Petroleum's Anadarko, clearing a key regulatory…",
+          "date": "2026-12-03",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544754-peru-clears-environmental-hurdle-for-anadarko-s-offshore-drilling-plans",
           "relevant": false
         },
         {
