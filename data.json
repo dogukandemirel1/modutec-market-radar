@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T04:01:06Z",
+  "last_updated": "2026-12-03T05:01:12Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -393,14 +393,6 @@
           "relevant": false
         },
         {
-          "title": "Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG",
-          "summary": "The U.S. Navy has awarded Sikorsky a $1.8 billion contract to build 25 MH-60R/CG multi-mission helicopters for the U.S. Coast Guard through 2032. The post Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG…",
-          "date": "2026-12-01",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg/",
-          "relevant": false
-        },
-        {
           "title": "Petronas Takes Over Vietnamese Gas Field from ExxonMobil",
           "summary": "The Malaysian company secured additional Vietnamese blocks that include the Blue Whale field, for which ExxonMobil had already awarded a contract for a gas-to-power development.",
           "date": "2026-12-01",
@@ -438,6 +430,14 @@
           "date": "2026-12-01",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544630-shearwater-lands-four-month-seismic-job-offshore-angola",
+          "relevant": false
+        },
+        {
+          "title": "Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG",
+          "summary": "The U.S. Navy has awarded Sikorsky a $1.8 billion contract to build 25 MH-60R/CG multi-mission helicopters for the U.S. Coast Guard through 2032. The post Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG…",
+          "date": "2026-12-01",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg/",
           "relevant": false
         },
         {
