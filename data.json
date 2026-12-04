@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T05:01:11Z",
+  "last_updated": "2026-12-04T05:07:45Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5288,6 +5288,14 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "FERC Grants Delfin LNG Extension for US FLNG Project's Onshore Infrastructure",
+          "summary": "Delfin LNG said on Thursday the US Federal Energy Regulatory Commission has granted it a three-year extension until September 28, 2030, to complete construction…",
+          "date": "2026-12-04",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544783-ferc-grants-delfin-lng-extension-for-us-flng-project-s-onshore-infrastructure",
+          "relevant": false
+        },
         {
           "title": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
           "summary": "Plans for a global carbon tax on shipping are looking increasingly fragile, with little sign the industry’s regulator is gearing up to adopt new rules as it meets to discuss greenhouse gas emissions.",
