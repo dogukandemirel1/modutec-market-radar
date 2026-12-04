@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T17:01:09Z",
+  "last_updated": "2026-12-04T18:01:07Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -344,6 +344,14 @@
       "short_title": "Tenders",
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
+        {
+          "title": "MARAD Honors Riverboat Captain for Heroism in Mississippi River Disaster",
+          "summary": "The U.S. Maritime Administration (MARAD) on Thursday awarded Captain Leonard Stewart the U.S. Merchant Marine Meritorious Service Medal for his extraordinary leadership during the November 13 sinking of the…",
+          "date": "2026-12-04",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/marad-honors-riverboat-captain-for-heroism-in-mississippi-river-disaster/",
+          "relevant": false
+        },
         {
           "title": "Germany moves to let developers hand back offshore wind sites",
           "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative…",
@@ -5401,6 +5409,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "IMO Pushes Global Shipping Emissions Deal Into 2027 as Net-Zero Framework Remains in Limbo",
+          "summary": "The International Maritime Organization (IMO) has once again failed to reach agreement on a global regulatory framework to decarbonize international shipping, extending negotiations into 2027 and raising fresh questions…",
+          "date": "2026-12-04",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/imo-pushes-global-shipping-emissions-deal-into-2027-as-net-zero-framework-remains-in-limbo/",
+          "relevant": false
+        },
+        {
           "title": "IMO climate talks go backwards as petrostates tighten their grip",
           "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of…",
           "date": "2026-12-04",
@@ -9646,6 +9662,15 @@
           "date": "2026-12-04",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "China's Floating Stockpile of Iranian Oil Comes to an End",
+          "summary": "A stockpile of Iranian oil floating in Southeast Asian waters, a vital store for Chinese refiners, has dwindled to nearly zero after months of war in the Persian Gulf.",
+          "date": "2026-12-04",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/chinas_floating_stockpile_of_iranian_oil_comes_to_an_end-04-dec-2026-185245-article/?rss=true",
           "relevant": false,
           "region": "SEA"
         },
