@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T07:01:21Z",
+  "last_updated": "2026-12-04T08:01:11Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -337,11 +337,27 @@
           "relevant": false
         },
         {
+          "title": "Rio pushes the boat out for Christmas",
+          "summary": "While most people struggle to get their Christmas trees through the front door, in Rio de Janeiro the job requires a flotilla of barges and a team of naval engineers. The Brazilian city’s spectacular floating Christmas…",
+          "date": "2026-12-04",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/rio-pushes-the-boat-out-for-christmas/",
+          "relevant": false
+        },
+        {
           "title": "SLB OneSubsea lands Timor-Leste subsea deal",
           "summary": "Australian oil and gas company Finder Energy has awarded SLB OneSubsea an early works contract for the Kuda Tasi and Jahal (KTJ) offshore oil development in Timor-Leste. The contract will allow engineering and…",
           "date": "2026-12-04",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/slb-onesubsea-lands-timor-leste-subsea-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Vattenfall and CIP greenlight 1GW Dutch offshore wind farm",
+          "summary": "Swedish utility Vattenfall and Copenhagen Infrastructure Partners (CIP) have taken a final investment decision on the first phase of the 1GW Zeevonk offshore wind development in the Dutch North Sea. Construction is…",
+          "date": "2026-12-04",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/vattenfall-and-cip-greenlight-1gw-dutch-offshore-wind-farm/",
           "relevant": false
         },
         {
@@ -358,22 +374,6 @@
           "date": "2026-12-03",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/germany-allows-energy-majors-to-hand-back-costly-wind-leases/",
-          "relevant": false
-        },
-        {
-          "title": "Ithaca Energy hands EnerMech five-year offshore services deal",
-          "summary": "Aberdeen-based engineering services specialist EnerMech has secured a five-year contract from Ithaca Energy covering crane and lifting equipment operations across its North Sea asset portfolio. The deal will see the…",
-          "date": "2026-12-03",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/ithaca-energy-hands-enermech-five-year-offshore-services-deal/",
-          "relevant": true
-        },
-        {
-          "title": "Petrobras taps TGS for five-month Búzios survey",
-          "summary": "Oslo-listed seismic specialist TGS has secured a 4D OBN monitoring contract for Petrobras over the Búzios field in Brazil’s Santos Basin. The survey area is located approximately 180 km offshore Rio de Janeiro, in water…",
-          "date": "2026-12-03",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/petrobras-taps-tgs-for-five-month-buzios-survey/",
           "relevant": false
         },
         {
@@ -422,6 +422,22 @@
           "date": "2026-12-03",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544753-shell-moves-ahead-with-integrated-gas-development-offshore-sarawak",
+          "relevant": false
+        },
+        {
+          "title": "Ithaca Energy hands EnerMech five-year offshore services deal",
+          "summary": "Aberdeen-based engineering services specialist EnerMech has secured a five-year contract from Ithaca Energy covering crane and lifting equipment operations across its North Sea asset portfolio. The deal will see the…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/ithaca-energy-hands-enermech-five-year-offshore-services-deal/",
+          "relevant": true
+        },
+        {
+          "title": "Petrobras taps TGS for five-month Búzios survey",
+          "summary": "Oslo-listed seismic specialist TGS has secured a 4D OBN monitoring contract for Petrobras over the Búzios field in Brazil’s Santos Basin. The survey area is located approximately 180 km offshore Rio de Janeiro, in water…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/petrobras-taps-tgs-for-five-month-buzios-survey/",
           "relevant": false
         },
         {
@@ -5313,11 +5329,35 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "IMO climate talks go backwards as petrostates tighten their grip",
+          "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of…",
+          "date": "2026-12-04",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/",
+          "relevant": false
+        },
+        {
+          "title": "Splash Wrap: Another year of uncertainty beckons",
+          "summary": "Shipping looks set to enter 2027 with precious little clarity over either its trading routes or its future fuels. Acrimony at the International Maritime Organization’s (IMO) headquarters in London this week saw…",
+          "date": "2026-12-04",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/splash-wrap-another-year-of-uncertainty-beckons/",
+          "relevant": false
+        },
+        {
           "title": "Subsea7 in Argentina's Crosshairs Over Falklands Oil Development",
           "summary": "Argentina announced Thursday that it will start sanctions proceedings against four entities allegedly involved in oil-related activities in the Falkland Islands…",
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544785-subsea7-in-argentina-s-crosshairs-over-falklands-oil-development",
+          "relevant": false
+        },
+        {
+          "title": "FERC Grants Delfin LNG Extension for US FLNG Project's Onshore Bit",
+          "summary": "Delfin LNG said on Thursday the US Federal Energy Regulatory Commission has granted it a three-year extension until September 28, 2030, to complete construction…",
+          "date": "2026-12-04",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544783-ferc-grants-delfin-lng-extension-for-us-flng-project-s-onshore-bit",
           "relevant": false
         },
         {
@@ -5361,22 +5401,6 @@
           "relevant": false
         },
         {
-          "title": "Brussels spells out insurance rules for blacklisted vessels",
-          "summary": "The European Commission has clarified that sanctions against individual vessels do not prevent marine insurers from compensating third parties for damage caused by blacklisted ships, provided the claimants themselves…",
-          "date": "2026-12-03",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/brussels-spells-out-insurance-rules-for-blacklisted-vessels/",
-          "relevant": false
-        },
-        {
-          "title": "UK set to delay Rosebank oilfield decision into 2027",
-          "summary": "The UK government is expected to postpone a decision on the Rosebank offshore oil development until at least January 2027, prolonging regulatory uncertainty over one of the country’s largest undeveloped oilfields. The…",
-          "date": "2026-12-03",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/uk-set-to-delay-rosebank-oilfield-decision-into-2027/",
-          "relevant": false
-        },
-        {
           "title": "Oil Falls as Traders Take Profits",
           "summary": "Crude prices retreated as rising US inventories and thin trading pressured markets.",
           "date": "2026-12-03",
@@ -5414,6 +5438,22 @@
           "date": "2026-12-03",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544754-peru-clears-environmental-hurdle-for-anadarko-s-offshore-drilling-plans",
+          "relevant": false
+        },
+        {
+          "title": "Brussels spells out insurance rules for blacklisted vessels",
+          "summary": "The European Commission has clarified that sanctions against individual vessels do not prevent marine insurers from compensating third parties for damage caused by blacklisted ships, provided the claimants themselves…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/brussels-spells-out-insurance-rules-for-blacklisted-vessels/",
+          "relevant": false
+        },
+        {
+          "title": "UK set to delay Rosebank oilfield decision into 2027",
+          "summary": "The UK government is expected to postpone a decision on the Rosebank offshore oil development until at least January 2027, prolonging regulatory uncertainty over one of the country’s largest undeveloped oilfields. The…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/uk-set-to-delay-rosebank-oilfield-decision-into-2027/",
           "relevant": false
         },
         {
