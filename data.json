@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T06:01:07Z",
+  "last_updated": "2026-12-04T07:01:21Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -328,6 +328,30 @@
       "short_title": "Tenders",
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
+        {
+          "title": "China’s limestone export boom opens new trade for panamaxes",
+          "summary": "China’s emergence as a major limestone exporter is creating new employment opportunities for panamaxes and kamsarmaxes as the war in the Middle East redraws the map of another dry bulk trade. China loaded 7.11m tonnes…",
+          "date": "2026-12-04",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/chinas-limestone-export-boom-opens-new-trade-for-panamaxes/",
+          "relevant": false
+        },
+        {
+          "title": "SLB OneSubsea lands Timor-Leste subsea deal",
+          "summary": "Australian oil and gas company Finder Energy has awarded SLB OneSubsea an early works contract for the Kuda Tasi and Jahal (KTJ) offshore oil development in Timor-Leste. The contract will allow engineering and…",
+          "date": "2026-12-04",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/slb-onesubsea-lands-timor-leste-subsea-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Vattenfall, CIP Give Go-Ahead for 1GW Dutch Offshore Wind Farm",
+          "summary": "Vattenfall and Copenhagen Infrastructure Partners (CIP) have taken a final investment decision (FID) on the 1 GW Zeevonk Phase I offshore wind farm in the Netherlands…",
+          "date": "2026-12-04",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544787-vattenfall-cip-give-go-ahead-for-1gw-dutch-offshore-wind-farm",
+          "relevant": false
+        },
         {
           "title": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
           "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
@@ -5353,22 +5377,6 @@
           "relevant": false
         },
         {
-          "title": "Acrimony mounts as IMO climate talks enter final stretch",
-          "summary": "Frustrations boiled over at the International Maritime Organization (IMO) yesterday, with an unnamed Vanuatu delegate accusing an “oil mafia” of holding up shipping’s decarbonisation legislation. Pacific island nations…",
-          "date": "2026-12-03",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/acrimony-mounts-as-imo-climate-talks-enter-final-stretch/",
-          "relevant": false
-        },
-        {
-          "title": "Gulf maritime security incidents hit 150",
-          "summary": "A large LNG carrier has become the latest casualty of the maritime conflict in the Strait of Hormuz, while Iranian military authorities claim a succession of tankers have caught fire in the strategic waterway over the…",
-          "date": "2026-12-03",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/gulf-maritime-security-incidents-hit-150/",
-          "relevant": false
-        },
-        {
           "title": "Oil Falls as Traders Take Profits",
           "summary": "Crude prices retreated as rising US inventories and thin trading pressured markets.",
           "date": "2026-12-03",
@@ -5406,6 +5414,22 @@
           "date": "2026-12-03",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544754-peru-clears-environmental-hurdle-for-anadarko-s-offshore-drilling-plans",
+          "relevant": false
+        },
+        {
+          "title": "Acrimony mounts as IMO climate talks enter final stretch",
+          "summary": "Frustrations boiled over at the International Maritime Organization (IMO) yesterday, with an unnamed Vanuatu delegate accusing an “oil mafia” of holding up shipping’s decarbonisation legislation. Pacific island nations…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/acrimony-mounts-as-imo-climate-talks-enter-final-stretch/",
+          "relevant": false
+        },
+        {
+          "title": "Gulf maritime security incidents hit 150",
+          "summary": "A large LNG carrier has become the latest casualty of the maritime conflict in the Strait of Hormuz, while Iranian military authorities claim a succession of tankers have caught fire in the strategic waterway over the…",
+          "date": "2026-12-03",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/gulf-maritime-security-incidents-hit-150/",
           "relevant": false
         },
         {
@@ -9465,6 +9489,15 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
+          "title": "Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform",
+          "summary": "Turkish shipbuilder Desan has been selected to build a 94.5-meter Multi-Purpose Command Platform (MPCP) for the Royal Malaysian Navy. The post Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform appeared…",
+          "date": "2026-12-04",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
           "title": "Petronas Finds More Oil in Suriname's Offshore Block",
           "summary": "Malaysia’s Petronas has made another oil discovery at the Kiskadee-1 exploration well in Block 52 offshore Suriname, marking its ninth successful well in the country…",
           "date": "2026-12-04",
@@ -9474,20 +9507,20 @@
           "region": "SEA"
         },
         {
-          "title": "Eni Makes New 'Significant' Discovery offshore Indonesia",
-          "summary": "'Including undrilled reservoir segments, total gas initially in place could reach approximately 1.5 trillion cubic feet', Eni said about the Kutei Basin discovery.",
-          "date": "2026-12-03",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/eni_makes_new_significant_discovery_offshore_indonesia-03-dec-2026-185229-article/?rss=true",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
           "title": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
           "summary": "PT PAL Indonesia conducted the first open-water torpedo test from its KSOT autonomous submarine off East Java with LPD KRI Makassar. The post Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine appeared…",
           "date": "2026-12-03",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Eni Makes New 'Significant' Discovery offshore Indonesia",
+          "summary": "'Including undrilled reservoir segments, total gas initially in place could reach approximately 1.5 trillion cubic feet', Eni said about the Kutei Basin discovery.",
+          "date": "2026-12-03",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/eni_makes_new_significant_discovery_offshore_indonesia-03-dec-2026-185229-article/?rss=true",
           "relevant": false,
           "region": "SEA"
         },
