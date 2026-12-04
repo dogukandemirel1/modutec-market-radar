@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T14:01:05Z",
+  "last_updated": "2026-12-04T15:01:09Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -8,6 +8,14 @@
       "short_title": "Day-Rates",
       "description": "Benchmark day-rate trends for jackups, floaters and offshore support vessels across key regions.",
       "items": [
+        {
+          "title": "Gulf Coast Refinery Utilization Sets New Record",
+          "summary": "'PADD 3 (Gulf Coast) refinery utilization just hit >100 percent for the first time EVER', Patrick De Haan, Head of Petroleum Analysis at GasBuddy, highlighted.",
+          "date": "2026-12-04",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/gulf_coast_refinery_utilization_sets_new_record-04-dec-2026-185239-article/?rss=true",
+          "relevant": false
+        },
         {
           "title": "LA Earthquakes Trigger Chevron Refinery Safety System",
           "summary": "'This unplanned utilization of the facility's safety flare system does not pose a safety risk to the community', Chevron told Rigzone.",
@@ -8369,19 +8377,19 @@
           "relevant": false
         },
         {
-          "title": "Shell Takes Full Control of Tri Star",
-          "summary": "'The acquisition strengthens Shell's company-owned mobility and convenience retail presence in the U.S., adding 320 fuel and convenience retail sites in Tennessee and surrounding states'.",
-          "date": "2026-12-02",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/shell_takes_full_control_of_tri_star-02-dec-2026-185219-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "Transocean completes $5.8bn all-stock acquisition of Valaris",
           "summary": "Offshore drilling company Transocean has completed its $5.8bn acquisition of Valaris, creating a combined fleet of 68 rigs.",
           "date": "2026-12-02",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/transocean-completes-5-8bn-acquisition-valaris/",
+          "relevant": false
+        },
+        {
+          "title": "Shell Takes Full Control of Tri Star",
+          "summary": "'The acquisition strengthens Shell's company-owned mobility and convenience retail presence in the U.S., adding 320 fuel and convenience retail sites in Tennessee and surrounding states'.",
+          "date": "2026-12-02",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/shell_takes_full_control_of_tri_star-02-dec-2026-185219-article/?rss=true",
           "relevant": false
         },
         {
