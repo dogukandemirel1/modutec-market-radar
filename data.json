@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T15:01:09Z",
+  "last_updated": "2026-12-04T16:01:05Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -8,6 +8,14 @@
       "short_title": "Day-Rates",
       "description": "Benchmark day-rate trends for jackups, floaters and offshore support vessels across key regions.",
       "items": [
+        {
+          "title": "Jindal secures two ONGC jackup deployments",
+          "summary": "Jindal Drilling received two Notifications of Award from ONGC to deploy its jackups Jindal Star and Virtue-I, each under a three-year contract. Jindal Star will work at an effective day rate of approximately $55,172.45…",
+          "date": "2026-12-04",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/jindal-secures-two-ongc-jackup-deployments-81413",
+          "relevant": false
+        },
         {
           "title": "Gulf Coast Refinery Utilization Sets New Record",
           "summary": "'PADD 3 (Gulf Coast) refinery utilization just hit >100 percent for the first time EVER', Patrick De Haan, Head of Petroleum Analysis at GasBuddy, highlighted.",
@@ -5401,6 +5409,14 @@
           "relevant": false
         },
         {
+          "title": "Predator pushes Snowcap-3 spud to January in Trinidad",
+          "summary": "Predator Oil & Gas now expects to spud the Snowcap-3 well onshore Trinidad in January while it waits for updated annual certification of the Star Valley rig. The drilling program already has regulatory approval. The…",
+          "date": "2026-12-04",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/predator-pushes-snowcap-3-spud-to-january-in-trinidad-81415",
+          "relevant": false
+        },
+        {
           "title": "BP Sets Up $6.1B Trust to Settle Deepwater Horizon Payments",
           "summary": "BP has established a $6.1 billion trust, funded using available cash, to pay remaining penalties and settlements over the deadly Deepwater Horizon catastrophe in the Gulf of America in 2010.",
           "date": "2026-12-04",
@@ -5457,14 +5473,6 @@
           "relevant": false
         },
         {
-          "title": "IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz",
-          "summary": "Attacks on commercial shipping in and around the Strait of Hormuz have intensified sharply over the past two months, with the International Maritime Organization (IMO) confirming 151 vessel-related incidents since...",
-          "date": "2026-12-03",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/",
-          "relevant": false
-        },
-        {
           "title": "Oil Falls as Traders Take Profits",
           "summary": "Crude prices retreated as rising US inventories and thin trading pressured markets.",
           "date": "2026-12-03",
@@ -5486,6 +5494,14 @@
           "date": "2026-12-03",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544767-finder-energy-sanctions-574m-oil-development-offshore-timor-leste",
+          "relevant": false
+        },
+        {
+          "title": "IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz",
+          "summary": "Attacks on commercial shipping in and around the Strait of Hormuz have intensified sharply over the past two months, with the International Maritime Organization (IMO) confirming 151 vessel-related incidents since...",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/",
           "relevant": false
         },
         {
@@ -8369,19 +8385,19 @@
           "relevant": false
         },
         {
-          "title": "SSV Catarina drills Kutei Basin gas discovery for Eni-PETRONAS venture",
-          "summary": "Searah, the 50/50 joint venture between Eni and PETRONAS, discovered gas with the Jangkrik NE Upside-1 exploration well in the Kutei Basin, about 40 km off East Kalimantan, Indonesia. Preliminary estimates indicate…",
-          "date": "2026-12-02",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/ssv-catarina-drills-kutei-basin-gas-discovery-for-eni-petronas-venture-81374",
-          "relevant": false
-        },
-        {
           "title": "Transocean completes $5.8bn all-stock acquisition of Valaris",
           "summary": "Offshore drilling company Transocean has completed its $5.8bn acquisition of Valaris, creating a combined fleet of 68 rigs.",
           "date": "2026-12-02",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/transocean-completes-5-8bn-acquisition-valaris/",
+          "relevant": false
+        },
+        {
+          "title": "SSV Catarina drills Kutei Basin gas discovery for Eni-PETRONAS venture",
+          "summary": "Searah, the 50/50 joint venture between Eni and PETRONAS, discovered gas with the Jangkrik NE Upside-1 exploration well in the Kutei Basin, about 40 km off East Kalimantan, Indonesia. Preliminary estimates indicate…",
+          "date": "2026-12-02",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/ssv-catarina-drills-kutei-basin-gas-discovery-for-eni-petronas-venture-81374",
           "relevant": false
         },
         {
