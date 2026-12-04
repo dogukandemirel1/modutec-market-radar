@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T05:07:45Z",
+  "last_updated": "2026-12-04T06:01:07Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5289,6 +5289,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Subsea7 in Argentina's Crosshairs Over Falklands Oil Development",
+          "summary": "Argentina announced Thursday that it will start sanctions proceedings against four entities allegedly involved in oil-related activities in the Falkland Islands…",
+          "date": "2026-12-04",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544785-subsea7-in-argentina-s-crosshairs-over-falklands-oil-development",
+          "relevant": false
+        },
+        {
           "title": "FERC Grants Delfin LNG Extension for US FLNG Project's Onshore Infrastructure",
           "summary": "Delfin LNG said on Thursday the US Federal Energy Regulatory Commission has granted it a three-year extension until September 28, 2030, to complete construction…",
           "date": "2026-12-04",
@@ -9457,11 +9465,11 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
-          "title": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
-          "summary": "PT PAL Indonesia conducted the first open-water torpedo test from its KSOT autonomous submarine off East Java with LPD KRI Makassar. The post Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine appeared…",
-          "date": "2026-12-03",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
+          "title": "Petronas Finds More Oil in Suriname's Offshore Block",
+          "summary": "Malaysia’s Petronas has made another oil discovery at the Kiskadee-1 exploration well in Block 52 offshore Suriname, marking its ninth successful well in the country…",
+          "date": "2026-12-04",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544786-petronas-finds-more-oil-in-suriname-s-offshore-block",
           "relevant": false,
           "region": "SEA"
         },
@@ -9471,6 +9479,15 @@
           "date": "2026-12-03",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/eni_makes_new_significant_discovery_offshore_indonesia-03-dec-2026-185229-article/?rss=true",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
+          "summary": "PT PAL Indonesia conducted the first open-water torpedo test from its KSOT autonomous submarine off East Java with LPD KRI Makassar. The post Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine appeared…",
+          "date": "2026-12-03",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
           "relevant": false,
           "region": "SEA"
         },
