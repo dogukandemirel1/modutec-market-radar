@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T21:01:04Z",
+  "last_updated": "2026-12-04T22:01:04Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -344,6 +344,14 @@
       "short_title": "Tenders",
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
+        {
+          "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
+          "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
+          "date": "2026-12-04",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/lng-producers-bet-on-floating-export-plants-in-rush-to-market/",
+          "relevant": false
+        },
         {
           "title": "Saronic Advances Port Alpha Shipyard With $60 Million Automation Contract",
           "summary": "Saronic Technologies has awarded Finnish manufacturing automation specialist Pemamek a $60 million contract to supply automated steel fabrication lines for Port Alpha, its next-generation shipyard under construction in…",
@@ -5417,6 +5425,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
+          "summary": "The International Maritime Organization’s latest attempt to salvage a global shipping emissions agreement has drawn sharp criticism from environmental groups and climate-vulnerable Pacific Island nations, with some…",
+          "date": "2026-12-04",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/climate-advocates-warn-imo-is-watering-down-landmark-shipping-emissions-deal/",
+          "relevant": false
+        },
+        {
           "title": "More Than 20 Nations Agree to Step Up Boardings of Russia’s Shadow Fleet",
           "summary": "France, the United Kingdom and more than 20 partner nations have agreed to intensify vessel boardings, inspections and sanctions enforcement targeting Russia’s shadow fleet. The agreement emerged Friday from a...",
           "date": "2026-12-04",
@@ -5426,7 +5442,7 @@
         },
         {
           "title": "IMO Pushes Global Shipping Emissions Deal Into 2027 as Net-Zero Framework Remains in Limbo",
-          "summary": "The International Maritime Organization (IMO) has once again failed to reach agreement on a global regulatory framework to decarbonize international shipping, extending negotiations into 2027 and raising fresh questions…",
+          "summary": "The International Maritime Organization (IMO) has once again failed to reach agreement on a global regulatory framework to decarbonize international shipping, extending negotiations into 2027 as governments pursue…",
           "date": "2026-12-04",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/imo-pushes-global-shipping-emissions-deal-into-2027-as-net-zero-framework-remains-in-limbo/",
@@ -5513,14 +5529,6 @@
           "relevant": false
         },
         {
-          "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
-          "summary": "More than five months after British forces seized the sanctioned oil tanker Smyrtos in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 metric tons of...",
-          "date": "2026-12-03",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
-          "relevant": false
-        },
-        {
           "title": "Oil Falls as Traders Take Profits",
           "summary": "Crude prices retreated as rising US inventories and thin trading pressured markets.",
           "date": "2026-12-03",
@@ -5542,6 +5550,14 @@
           "date": "2026-12-03",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544767-finder-energy-sanctions-574m-oil-development-offshore-timor-leste",
+          "relevant": false
+        },
+        {
+          "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
+          "summary": "More than five months after British forces seized the sanctioned oil tanker Smyrtos in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 metric tons of...",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
           "relevant": false
         },
         {
