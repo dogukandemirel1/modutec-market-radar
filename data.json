@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T19:01:06Z",
+  "last_updated": "2026-12-04T20:01:09Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -345,6 +345,14 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Saronic Advances Port Alpha Shipyard With $60 Million Automation Contract",
+          "summary": "Saronic Technologies has awarded Finnish manufacturing automation specialist Pemamek a $60 million contract to supply automated steel fabrication lines for Port Alpha, its next-generation shipyard under construction in…",
+          "date": "2026-12-04",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/saronic-advances-port-alpha-shipyard-with-60-million-automation-contract/",
+          "relevant": false
+        },
+        {
           "title": "MARAD Honors Riverboat Captain for Heroism in Mississippi River Disaster",
           "summary": "The U.S. Maritime Administration (MARAD) on Thursday awarded Captain Leonard Stewart the U.S. Merchant Marine Meritorious Service Medal for his extraordinary leadership during the November 13 sinking of the…",
           "date": "2026-12-04",
@@ -449,14 +457,6 @@
           "relevant": false
         },
         {
-          "title": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
-          "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
-          "date": "2026-12-03",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/germany-allows-energy-majors-to-hand-back-costly-wind-leases/",
-          "relevant": false
-        },
-        {
           "title": "Harbour contracts Well-Safe Protector for Calder decommissioning",
           "summary": "Harbour Energy signed Well-Safe Solutions to provide the harsh-environment jackup Well-Safe Protector for decommissioning work on three firm wells at the Calder field in the East Irish Sea. The contract includes an…",
           "date": "2026-12-03",
@@ -470,6 +470,14 @@
           "date": "2026-12-03",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544769-scotland-approves-3-6gw-floating-offshore-wind-farm",
+          "relevant": false
+        },
+        {
+          "title": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
+          "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/germany-allows-energy-majors-to-hand-back-costly-wind-leases/",
           "relevant": false
         },
         {
@@ -5408,6 +5416,14 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "More Than 20 Nations Agree to Step Up Boardings of Russia’s Shadow Fleet",
+          "summary": "France, the United Kingdom and more than 20 partner nations have agreed to intensify vessel boardings, inspections and sanctions enforcement targeting Russia’s shadow fleet. The agreement emerged Friday from a...",
+          "date": "2026-12-04",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/",
+          "relevant": false
+        },
         {
           "title": "IMO Pushes Global Shipping Emissions Deal Into 2027 as Net-Zero Framework Remains in Limbo",
           "summary": "The International Maritime Organization (IMO) has once again failed to reach agreement on a global regulatory framework to decarbonize international shipping, extending negotiations into 2027 and raising fresh questions…",
