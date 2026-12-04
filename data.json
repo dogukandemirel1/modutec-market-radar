@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T16:01:05Z",
+  "last_updated": "2026-12-04T17:01:09Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -382,6 +382,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/shell-fid-teja-pepulut-temu-inai-gas-malaysia/",
+          "relevant": false
+        },
+        {
+          "title": "Textron wins US Navy contracts for Aerosonde drone services",
+          "summary": "Textron Systems has secured two competed Basic Ordering Agreement (BOA) task orders in support of the Navy’s Direct Reporting Portfolio Manager for Robotic and Autonomous Systems. The post Textron wins US Navy contracts…",
+          "date": "2026-12-04",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/textron-us-navy-aerosonde-drone/",
           "relevant": false
         },
         {
@@ -5422,6 +5430,14 @@
           "date": "2026-12-04",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/bp_sets_up_61b_trust_to_settle_deepwater_horizon_payments-04-dec-2026-185238-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Forecasts: Global military simulation and training market (2026-2036)",
+          "summary": "North America will be the largest market region for simualation and training systems throughout the forecast period, followed by Europe. The post Forecasts: Global military simulation and training market (2026-2036)…",
+          "date": "2026-12-04",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/features/forecasts-global-military-simulation-and-training-market-2026-2036/",
           "relevant": false
         },
         {
