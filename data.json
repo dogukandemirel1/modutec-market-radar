@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T08:01:11Z",
+  "last_updated": "2026-12-04T09:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -337,14 +337,6 @@
           "relevant": false
         },
         {
-          "title": "Rio pushes the boat out for Christmas",
-          "summary": "While most people struggle to get their Christmas trees through the front door, in Rio de Janeiro the job requires a flotilla of barges and a team of naval engineers. The Brazilian city’s spectacular floating Christmas…",
-          "date": "2026-12-04",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/rio-pushes-the-boat-out-for-christmas/",
-          "relevant": false
-        },
-        {
           "title": "SLB OneSubsea lands Timor-Leste subsea deal",
           "summary": "Australian oil and gas company Finder Energy has awarded SLB OneSubsea an early works contract for the Kuda Tasi and Jahal (KTJ) offshore oil development in Timor-Leste. The contract will allow engineering and…",
           "date": "2026-12-04",
@@ -366,6 +358,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544787-vattenfall-cip-give-go-ahead-for-1gw-dutch-offshore-wind-farm",
+          "relevant": false
+        },
+        {
+          "title": "Rio pushes the boat out for Christmas",
+          "summary": "While most people struggle to get their Christmas trees through the front door, in Rio de Janeiro the job requires a flotilla of barges and a team of naval engineers. The Brazilian city’s spectacular floating Christmas…",
+          "date": "2026-12-04",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/rio-pushes-the-boat-out-for-christmas/",
           "relevant": false
         },
         {
@@ -8272,6 +8272,14 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "Searah Delivers Early First Oil at Malaysia's Offshore Field",
+          "summary": "Searah, a joint venture between Eni and Petronas, has completed its first drilling campaign at Guntong C offshore Malaysia, bringing first oil onstream 30 days ahead…",
+          "date": "2026-12-04",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544790-searah-delivers-early-first-oil-at-malaysia-s-offshore-field",
+          "relevant": false
+        },
         {
           "title": "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers",
           "summary": "The U.S. Coast Guard plans to launch a competition in 2027 to build 11 new medium domestic icebreakers, adopting a commercial shipbuilding acquisition model similar to that used by the...",
