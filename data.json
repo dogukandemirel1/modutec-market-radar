@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T12:01:02Z",
+  "last_updated": "2026-12-04T13:01:16Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -366,6 +366,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/shell-fid-teja-pepulut-temu-inai-gas-malaysia/",
+          "relevant": false
+        },
+        {
+          "title": "Weatherford Expands Petrobras Subsea Deal with 10,000-Psi Systems",
+          "summary": "Weatherford has expanded its existing subsea intervention contract with Petrobras in Brazil to include simplified 10,000-psi intervention systems, with operations…",
+          "date": "2026-12-04",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544804-weatherford-expands-petrobras-subsea-deal-with-10-000-psi-systems",
           "relevant": false
         },
         {
