@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T09:01:06Z",
+  "last_updated": "2026-12-04T10:01:11Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -329,11 +329,35 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Germany moves to let developers hand back offshore wind sites",
+          "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative…",
+          "date": "2026-12-04",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/germany-moves-to-let-developers-hand-back-offshore-wind-sites/",
+          "relevant": false
+        },
+        {
           "title": "China’s limestone export boom opens new trade for panamaxes",
           "summary": "China’s emergence as a major limestone exporter is creating new employment opportunities for panamaxes and kamsarmaxes as the war in the Middle East redraws the map of another dry bulk trade. China loaded 7.11m tonnes…",
           "date": "2026-12-04",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/chinas-limestone-export-boom-opens-new-trade-for-panamaxes/",
+          "relevant": false
+        },
+        {
+          "title": "Shell takes FID on Teja-Pepulut and Temu-Inai gas fields in Malaysia",
+          "summary": "Sarawak Shell, a part of Shell, has decided to proceed with the development of the Teja-Pepulut and Temu-Inai gas fields, located about 150km northwest of Bintulu, offshore Sarawak, Malaysia.",
+          "date": "2026-12-04",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/shell-fid-teja-pepulut-temu-inai-gas-malaysia/",
+          "relevant": false
+        },
+        {
+          "title": "Vattenfall, CIP Give Go-Ahead for 1GW Dutch Offshore Wind Farm",
+          "summary": "Vattenfall and Copenhagen Infrastructure Partners (CIP) have taken a final investment decision (FID) on the 1 GW Zeevonk Phase I offshore wind farm in the Netherlands…",
+          "date": "2026-12-04",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544787-vattenfall-cip-give-go-ahead-for-1gw-dutch-offshore-wind-farm",
           "relevant": false
         },
         {
@@ -350,14 +374,6 @@
           "date": "2026-12-04",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/vattenfall-and-cip-greenlight-1gw-dutch-offshore-wind-farm/",
-          "relevant": false
-        },
-        {
-          "title": "Vattenfall, CIP Give Go-Ahead for 1GW Dutch Offshore Wind Farm",
-          "summary": "Vattenfall and Copenhagen Infrastructure Partners (CIP) have taken a final investment decision (FID) on the 1 GW Zeevonk Phase I offshore wind farm in the Netherlands…",
-          "date": "2026-12-04",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544787-vattenfall-cip-give-go-ahead-for-1gw-dutch-offshore-wind-farm",
           "relevant": false
         },
         {
@@ -513,19 +529,19 @@
           "relevant": true
         },
         {
-          "title": "Cheniere approves FID for phase 1 of Sabine Pass LNG expansion",
-          "summary": "Cheniere Energy approved a final investment decision (FID) for the first phase of its SPL Expansion Project in Cameron Parish, Louisiana, US.",
-          "date": "2026-12-01",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/cheniere-fid-phase-1-sabine-pass-lng-expansion/",
-          "relevant": false
-        },
-        {
           "title": "Sikorsky wins $1.8bn deal to build 25 MH-60R/CG Coast Guard helicopters",
           "summary": "The US Navy has awarded Sikorsky Aircraft, a Lockheed Martin company, a $1.8bn contract to develop and produce 25 “uniquely configured” MH-60R/CG multi-mission helicopters for the US Coast Guard. The post Sikorsky wins…",
           "date": "2026-12-01",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/sikorsky-coast-guard-mh-60r/",
+          "relevant": false
+        },
+        {
+          "title": "Cheniere approves FID for phase 1 of Sabine Pass LNG expansion",
+          "summary": "Cheniere Energy approved a final investment decision (FID) for the first phase of its SPL Expansion Project in Cameron Parish, Louisiana, US.",
+          "date": "2026-12-01",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/cheniere-fid-phase-1-sabine-pass-lng-expansion/",
           "relevant": false
         },
         {
@@ -9542,6 +9558,15 @@
           "date": "2026-12-04",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Shearwater Starts Multi-Client Seismic Campaign Offshore Indonesia",
+          "summary": "Shearwater Geoservices has started a four-month multi-client seismic survey offshore Indonesia, deploying its SW Bly vessel for a project aimed at supporting growing…",
+          "date": "2026-12-04",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544795-shearwater-starts-multi-client-seismic-campaign-offshore-indonesia",
           "relevant": false,
           "region": "SEA"
         },
