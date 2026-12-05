@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T11:01:14Z",
+  "last_updated": "2026-12-05T12:01:24Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -393,14 +393,6 @@
           "relevant": false
         },
         {
-          "title": "NSTA Offers 5 Awards in 2nd UK Carbon Storage Round",
-          "summary": "The NSTA outlined that the total area of the licenses is 850,000 acres.",
-          "date": "2026-12-04",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/nsta_offers_5_awards_in_2nd_uk_carbon_storage_round-04-dec-2026-185237-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "Shell takes FID on Teja-Pepulut and Temu-Inai gas fields in Malaysia",
           "summary": "Sarawak Shell, a part of Shell, has decided to proceed with the development of the Teja-Pepulut and Temu-Inai gas fields, located about 150km northwest of Bintulu, offshore Sarawak, Malaysia.",
           "date": "2026-12-04",
@@ -438,6 +430,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544787-vattenfall-cip-give-go-ahead-for-1gw-dutch-offshore-wind-farm",
+          "relevant": false
+        },
+        {
+          "title": "NSTA Offers 5 Awards in 2nd UK Carbon Storage Round",
+          "summary": "The NSTA outlined that the total area of the licenses is 850,000 acres.",
+          "date": "2026-12-04",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/nsta_offers_5_awards_in_2nd_uk_carbon_storage_round-04-dec-2026-185237-article/?rss=true",
           "relevant": false
         },
         {
@@ -5377,14 +5377,6 @@
           "relevant": false
         },
         {
-          "title": "BP Sets Up $6.1B Trust to Settle Deepwater Horizon Payments",
-          "summary": "BP has established a $6.1 billion trust, funded using available cash, to pay remaining penalties and settlements over the deadly Deepwater Horizon catastrophe in the Gulf of America in 2010.",
-          "date": "2026-12-04",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/bp_sets_up_61b_trust_to_settle_deepwater_horizon_payments-04-dec-2026-185238-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "Forecasts: Global military simulation and training market (2026-2036)",
           "summary": "North America will be the largest market region for simualation and training systems throughout the forecast period, followed by Europe. The post Forecasts: Global military simulation and training market (2026-2036)…",
           "date": "2026-12-04",
@@ -5417,6 +5409,14 @@
           "relevant": false
         },
         {
+          "title": "BP Sets Up $6.1B Trust to Settle Deepwater Horizon Payments",
+          "summary": "BP has established a $6.1 billion trust, funded using available cash, to pay remaining penalties and settlements over the deadly Deepwater Horizon catastrophe in the Gulf of America in 2010.",
+          "date": "2026-12-04",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/bp_sets_up_61b_trust_to_settle_deepwater_horizon_payments-04-dec-2026-185238-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "FERC Grants Delfin LNG Extension for US FLNG Project's Onshore Infrastructure",
           "summary": "Delfin LNG said on Thursday the US Federal Energy Regulatory Commission has granted it a three-year extension until September 28, 2030, to complete construction…",
           "date": "2026-12-04",
@@ -5433,6 +5433,14 @@
           "relevant": false
         },
         {
+          "title": "Finder Energy Sanctions $574M Oil Development Offshore Timor-Leste",
+          "summary": "Finder Energy and its partner Timor Gap have reached a final investment decision (FID) on the $574 million Kuda Tasi and Jahal (KTJ) oil development offshore Timor-Leste…",
+          "date": "2026-12-03",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544767-finder-energy-sanctions-574m-oil-development-offshore-timor-leste",
+          "relevant": false
+        },
+        {
           "title": "Oil Falls as Traders Take Profits",
           "summary": "Crude prices retreated as rising US inventories and thin trading pressured markets.",
           "date": "2026-12-03",
@@ -5446,14 +5454,6 @@
           "date": "2026-12-03",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/texas_oil_regulator_sounds_alarm_on_ai_cyber_threats-03-dec-2026-185228-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Finder Energy Sanctions $574M Oil Development Offshore Timor-Leste",
-          "summary": "Finder Energy and its partner Timor Gap have reached a final investment decision (FID) on the $574 million Kuda Tasi and Jahal (KTJ) oil development offshore Timor-Leste…",
-          "date": "2026-12-03",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544767-finder-energy-sanctions-574m-oil-development-offshore-timor-leste",
           "relevant": false
         },
         {
@@ -9498,15 +9498,6 @@
           "region": "SEA"
         },
         {
-          "title": "China's Floating Stockpile of Iranian Oil Comes to an End",
-          "summary": "A stockpile of Iranian oil floating in Southeast Asian waters, a vital store for Chinese refiners, has dwindled to nearly zero after months of war in the Persian Gulf.",
-          "date": "2026-12-04",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/chinas_floating_stockpile_of_iranian_oil_comes_to_an_end-04-dec-2026-185245-article/?rss=true",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
           "title": "Shearwater Starts Multi-Client Seismic Campaign Offshore Indonesia",
           "summary": "Shearwater Geoservices has started a four-month multi-client seismic survey offshore Indonesia, deploying its SW Bly vessel for a project aimed at supporting growing…",
           "date": "2026-12-04",
@@ -9521,6 +9512,15 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544786-petronas-finds-more-oil-in-suriname-s-offshore-block",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "China's Floating Stockpile of Iranian Oil Comes to an End",
+          "summary": "A stockpile of Iranian oil floating in Southeast Asian waters, a vital store for Chinese refiners, has dwindled to nearly zero after months of war in the Persian Gulf.",
+          "date": "2026-12-04",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/chinas_floating_stockpile_of_iranian_oil_comes_to_an_end-04-dec-2026-185245-article/?rss=true",
           "relevant": false,
           "region": "SEA"
         },
