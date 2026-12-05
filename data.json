@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T21:01:03Z",
+  "last_updated": "2026-12-05T22:00:59Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5345,14 +5345,6 @@
           "relevant": false
         },
         {
-          "title": "IMO Pushes Global Shipping Emissions Deal Into 2027 as Net-Zero Framework Remains in Limbo",
-          "summary": "The International Maritime Organization (IMO) has once again failed to reach agreement on a global regulatory framework to decarbonize international shipping, extending negotiations into 2027 as governments pursue…",
-          "date": "2026-12-04",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/imo-pushes-global-shipping-emissions-deal-into-2027-as-net-zero-framework-remains-in-limbo/",
-          "relevant": false
-        },
-        {
           "title": "IMO climate talks go backwards as petrostates tighten their grip",
           "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of…",
           "date": "2026-12-04",
@@ -5414,6 +5406,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544783-ferc-grants-delfin-lng-extension-for-us-flng-project-s-onshore-bit",
+          "relevant": false
+        },
+        {
+          "title": "IMO Pushes Global Shipping Emissions Deal Into 2027 as Net-Zero Framework Remains in Limbo",
+          "summary": "The International Maritime Organization (IMO) has once again failed to reach agreement on a global regulatory framework to decarbonize international shipping, extending negotiations into 2027 as governments pursue…",
+          "date": "2026-12-04",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/imo-pushes-global-shipping-emissions-deal-into-2027-as-net-zero-framework-remains-in-limbo/",
           "relevant": false
         },
         {
@@ -9488,6 +9488,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
+          "summary": "By Tassia Sipahutar and Weilun Soon Dec 5, 2026 (Bloomberg) –Heavy netting covers the empty swimming pool, there’s no-one manning the bars and the corridors are starting to smell moldy. Life...",
+          "date": "2026-12-05",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/bored-crew-on-stranded-odyssey-play-waiting-game-off-singapore/",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Tanker Struck By Unidentified Projectile Off UAE",
           "summary": "DUBAI, Dec 5 (Reuters) – An unidentified projectile struck a tanker 18 nautical miles east of Fujairah in the United Arab Emirates, causing a fire that has since been extinguished, the United...",
