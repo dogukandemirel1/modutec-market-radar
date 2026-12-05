@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T19:00:59Z",
+  "last_updated": "2026-12-05T20:01:05Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5425,14 +5425,6 @@
           "relevant": false
         },
         {
-          "title": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
-          "summary": "Plans for a global carbon tax on shipping are looking increasingly fragile, with little sign the industry’s regulator is gearing up to adopt new rules as it meets to discuss greenhouse gas emissions.",
-          "date": "2026-12-03",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/global-shipping-carbon-tax-in-jeopardy-as-london-talks-stall/",
-          "relevant": false
-        },
-        {
           "title": "Oil Falls as Traders Take Profits",
           "summary": "Crude prices retreated as rising US inventories and thin trading pressured markets.",
           "date": "2026-12-03",
@@ -5454,6 +5446,14 @@
           "date": "2026-12-03",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544767-finder-energy-sanctions-574m-oil-development-offshore-timor-leste",
+          "relevant": false
+        },
+        {
+          "title": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
+          "summary": "Plans for a global carbon tax on shipping are looking increasingly fragile, with little sign the industry’s regulator is gearing up to adopt new rules as it meets to discuss greenhouse gas emissions.",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/global-shipping-carbon-tax-in-jeopardy-as-london-talks-stall/",
           "relevant": false
         },
         {
@@ -8249,19 +8249,19 @@
           "relevant": false
         },
         {
-          "title": "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers",
-          "summary": "The U.S. Coast Guard plans to launch a competition in 2027 to build 11 new medium domestic icebreakers, adopting a commercial shipbuilding acquisition model similar to that used by the...",
-          "date": "2026-12-03",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/coast-guard-turns-to-commercial-shipbuilding-model-for-11-new-domestic-icebreakers/",
-          "relevant": false
-        },
-        {
           "title": "EIG-managed MidOcean acquires 13.05% economic interest in Santos",
           "summary": "MidOcean Energy has acquired a 13.05% economic interest in Santos after an offer to increase its holding was substantially oversubscribed.",
           "date": "2026-12-03",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/midocean-acquires-economic-interest-santos/",
+          "relevant": false
+        },
+        {
+          "title": "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers",
+          "summary": "The U.S. Coast Guard plans to launch a competition in 2027 to build 11 new medium domestic icebreakers, adopting a commercial shipbuilding acquisition model similar to that used by the...",
+          "date": "2026-12-03",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/coast-guard-turns-to-commercial-shipbuilding-model-for-11-new-domestic-icebreakers/",
           "relevant": false
         },
         {
@@ -9488,6 +9488,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Tanker Struck By Unidentified Projectile Off UAE",
+          "summary": "DUBAI, Dec 5 (Reuters) – An unidentified projectile struck a tanker 18 nautical miles east of Fujairah in the United Arab Emirates, causing a fire that has since been extinguished, the United...",
+          "date": "2026-12-05",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
+          "relevant": true,
+          "region": "UAE"
+        },
         {
           "title": "Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform",
           "summary": "Turkish shipbuilder Desan has been selected to build a 94.5-meter Multi-Purpose Command Platform (MPCP) for the Royal Malaysian Navy. The post Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform appeared…",
