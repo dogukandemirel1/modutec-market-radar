@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T23:01:06Z",
+  "last_updated": "2026-12-06T00:01:05Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5223,102 +5223,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/aramco-taps-kbr-for-major-field-upgrade-work/",
           "relevant": true
-        },
-        {
-          "title": "Ursa Major wins $137m US contract for CAAM and NMM rocket motors",
-          "summary": "The US Navy has awarded Ursa Major two contracts worth a combined $137m to develop and qualify solid rocket motors for the Compact Air-to-Air Missile (CAAM) and Naval Modular Missile (NMM) programmes. The post Ursa…",
-          "date": "2026-10-06",
-          "source_name": "Naval Technology",
-          "source_url": "https://www.naval-technology.com/news/ursa-major-rocket-motors-contract/",
-          "relevant": false
-        },
-        {
-          "title": "Textron Systems to Provide Two Additional SSC Craft to US Navy",
-          "summary": "Textron Systems Corporation announced it was awarded a $230M contract modification from the U.S. Navy to produce two Ship-to-Shore Connector (SSC) craft. Textron Systems press release The SSCs are designed to deliver…",
-          "date": "2026-10-06",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/textron-systems-to-provide-two-additional-ssc-craft-to-us-navy/",
-          "relevant": false
-        },
-        {
-          "title": "Vistra Gets Conditional $4.2B DOE Loan for PJM Nuclear Fleet",
-          "summary": "The facilities have agreements to power Big Tech.",
-          "date": "2026-10-06",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/vistra_gets_conditional_42b_doe_loan_for_pjm_nuclear_fleet-06-oct-2026-184787-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "JERA Forms Oil Stockpiling Unit",
-          "summary": "JERA Oil Storage will oversee the integrated power utility's four stockpiling facilities in Tomakomai-Tobu, Akita, Fukui and Shibushi under a joint contracting deal with the government's JOGMEC.",
-          "date": "2026-10-06",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/jera_forms_oil_stockpiling_unit-06-oct-2026-184783-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Sumitomo, TFI Marine Introduce Mooring Solutions to Floating Wind",
-          "summary": "Sumitomo Corporation Global Metals Co., Ltd. (SCGM) and TFI Marine Limited have formed a partnership to introduce innovation into mooring solutions for floating…",
-          "date": "2026-10-06",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543507-sumitomo-tfi-marine-introduce-mooring-solutions-to-floating-wind",
-          "relevant": false
-        },
-        {
-          "title": "TWMA Takes Multi-Million-Dollar North Sea Drilling Services Job",
-          "summary": "Drilling waste management specialist TWMA has secured a multi-million-dollar contract from an unnamed North Sea operator to provide offshore drilling waste management…",
-          "date": "2026-10-06",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543492-twma-takes-multi-million-dollar-north-sea-drilling-services-job",
-          "relevant": false
-        },
-        {
-          "title": "KBR to Support Aramco’s Marjan Offshore Field Upgrade",
-          "summary": "KBR has been awarded a contract by Saudi Aramco to provide engineering and project execution services for upgrades to offshore facilities at the Marjan oil and gas field in the Arabian Gulf…",
-          "date": "2026-10-06",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543490-kbr-to-support-aramco-s-marjan-offshore-field-upgrade",
-          "relevant": true
-        },
-        {
-          "title": "Lloyd’s Register Clears GasEntec’s High-Capacity FSRU Concept",
-          "summary": "Lloyd's Register (LR) has awarded Approval in Principle (AiP) to GasEntec for a floating storage and regasification unit (FSRU) concept capable of delivering up to 1 billion cubic feet of gas per day…",
-          "date": "2026-10-06",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543486-lloyd-s-register-clears-gasentec-s-high-capacity-fsru-concept",
-          "relevant": false
-        },
-        {
-          "title": "Sumitomo Corporation Global Metals, TFI Marine Introduce Mooring Solutions to Floating Offshore Wind",
-          "summary": "Sumitomo Corporation Global Metals Co., Ltd. (SCGM) and TFI Marine Limited have formed a partnership to introduce innovation into mooring solutions for floating…",
-          "date": "2026-10-06",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543507-sumitomo-corporation-global-metals-tfi-marine-introduce-mooring-solutions-to-floating-offshore-wind",
-          "relevant": false
-        },
-        {
-          "title": "d’Amico brings last leased tanker back in-house",
-          "summary": "Italian product tanker owner d’Amico International Shipping has exercised a $14m purchase option on the 2014-built MR tanker High Fidelity, paving the way for its entire operating fleet to return to full ownership…",
-          "date": "2026-10-06",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/damico-brings-last-leased-tanker-back-in-house/",
-          "relevant": false
-        },
-        {
-          "title": "Yinson Productions wins topside modification work on Eni FPSO",
-          "summary": "Singapore-based floater owner and operator Yinson Productions has signed a contract with Italian major Eni for a modification project on the FPSO John Agyekum Kufuor operating offshore Ghana. The modification project…",
-          "date": "2026-10-06",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/yinson-productions-wins-topside-modification-work-on-eni-fpso/",
-          "relevant": false
-        },
-        {
-          "title": "Aker Solutions consultancy enters Canadian offshore wind market",
-          "summary": "Aker Solutions’ consultancy arm, Entr, has been awarded a contract by Net Zero Atlantic to deliver an offshore wind transmission routing and technology study in Canada under the Atlantic Canada Offshore Wind Readiness…",
-          "date": "2026-10-06",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/aker-solutions-consultancy-enters-canadian-offshore-wind-market/",
-          "relevant": false
         }
       ]
     },
@@ -8207,30 +8111,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/shipgod-ai-why-every-vessel-needs-its-own-digital-memory/",
           "relevant": false
-        },
-        {
-          "title": "IMO Chief Decries Rising Toll on Seafarers Caught in Conflict",
-          "summary": "Five seafarers were killed during the rescue of a hijacked ship off Somalia last week, prompting International Maritime Organization Secretary-General Arsenio Dominguez to issue yet another statement mourning merchant…",
-          "date": "2026-10-06",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/imo-chief-decries-rising-toll-on-seafarers-caught-in-conflict/",
-          "relevant": false
-        },
-        {
-          "title": "How close is shipping to the top?",
-          "summary": "Shipping markets rarely announce the top with any clarity. More often, the argument about whether the peak has arrived only really starts when freight rates are still climbing, asset values are making less and less…",
-          "date": "2026-10-06",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/how-close-is-shipping-to-the-top/",
-          "relevant": false
-        },
-        {
-          "title": "Brazil expands offshore exploration map with 501 new blocks",
-          "summary": "Brazil has significantly expanded the area available for potential future oil and gas exploration along its Equatorial Margin, with regulator ANP defining 501 new offshore blocks covering around 380,000 sq km. The…",
-          "date": "2026-10-06",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/brazil-expands-offshore-exploration-map-with-501-new-blocks/",
-          "relevant": false
         }
       ]
     },
@@ -9438,46 +9318,6 @@
           "date": "2026-10-07",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/gallagher-bassett-buys-second-london-shipping-law-firm-in-five-months/",
-          "relevant": false
-        },
-        {
-          "title": "Centalion buys Silver Hill’s Haynesville natural gas assets",
-          "summary": "Centalion, formerly known as Gunvor, has acquired a portfolio of upstream and midstream natural gas assets in Texas and Louisiana from US-based private energy company Silver Hill Energy Partners.",
-          "date": "2026-10-06",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/centalion-buys-silver-hills-haynesville-assets/",
-          "relevant": false
-        },
-        {
-          "title": "South Korean Operator Emerges as New Force in Arctic LNG Shipping",
-          "summary": "New company takes on four Arc4 LNG carriers as Seoul looks to expand Busan’s role in Arctic shipping. A newly established South Korean ship manager is emerging as a potential new player in Arctic LNG shipping, taking…",
-          "date": "2026-10-06",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/south-korean-operator-emerges-as-new-force-in-arctic-lng-shipping/",
-          "relevant": false
-        },
-        {
-          "title": "Normand Maximus CSV Set for $125M Ownership Transfer",
-          "summary": "Solstad Offshore has exercised an option to purchase the construction support vessel (CSV) Normand Maximus for $125 million via its subsidiary, with the acquisition…",
-          "date": "2026-10-06",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543494-normand-maximus-csv-set-for-125m-ownership-transfer",
-          "relevant": false
-        },
-        {
-          "title": "Equinor Warns Rosebank, Jackdaw Rejection Could Deter UK Investment",
-          "summary": "Failure to secure approval for the Rosebank and Jackdaw projects would be a major setback for Equinor's Adura joint venture with Shell in the North Sea, Equinor CEO Anders Opedal said on Tuesday…",
-          "date": "2026-10-06",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543493-equinor-warns-rosebank-jackdaw-rejection-could-deter-uk-investment",
-          "relevant": false
-        },
-        {
-          "title": "Lila Global exits VLCC segment in style",
-          "summary": "On April 20, Splash reported that a 20-year-old VLCC had fetched $60.5m in a sale by Mitsui OSK Lines to Lila Global. The vessel, then known as Kasagisan, was renamed Lila Vadinar in March after Lila Global acquired it…",
-          "date": "2026-10-06",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/lila-global-exits-vlcc-segment-in-style/",
           "relevant": false
         }
       ]
@@ -11721,95 +11561,6 @@
           "source_url": "https://splash247.com/petronas-moves-to-appraise-major-oil-find-off-malaysia/",
           "relevant": false,
           "region": "SEA"
-        },
-        {
-          "title": "Aramco hires KBR for work on oil & gas project in Arabian Gulf",
-          "summary": "This offshore engineering contract enables KBR to support Aramco’s field development program off the coast of Saudi Arabia.",
-          "date": "2026-10-06",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/06/aramco-hires-kbr-for-work-on-oil-and-gas-project-in-arabian-gulf",
-          "relevant": true,
-          "region": "KSA"
-        },
-        {
-          "title": "RINA and Thailand's PTT sign two innovation and decarbonization-focused MoUs",
-          "summary": "Certification and engineering company RINA and PTT Public Company Limited (PTT), Thailand’s national energy company, through the PTT Innovation...",
-          "date": "2026-10-06",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/06/rina-and-thailands-ptt-sign-two-innovation-and-decarbonization-focused-mous",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "IADC Drilling Middle East Conference & Exhibition 2026, 29–30 September, Abu Dhabi, UAE",
-          "summary": "Although the Middle East market has remained resilient through the downturn, the region still faces hurdles in workforce development, drilling efficiency, safety and security, and equipment maintenance. The IADC…",
-          "date": "2026-10-06",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/iadc-drilling-middle-east-conference-exhibition-2026-29-30-september-abu-dhabi-uae-80227",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "Oil Steady as Middle East Exports Rise",
-          "summary": "Crude prices stabilized as stronger Gulf exports competed with mounting concerns over attacks on tankers and tight global supplies.",
-          "date": "2026-10-06",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/oil_steady_as_middle_east_exports_rise-06-oct-2026-184788-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "ADNOC agrees LNG supply deal with Thailand’s Gulf Group",
-          "summary": "ADNOC has signed a multi-year SPA to supply Thailand’s Gulf Group with about two million tonnes of liquefied natural gas (LNG) from 2027.",
-          "date": "2026-10-06",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/adnoc-lng-supply-deal-thailands-gulf-group/",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "MBDA Offers SM39 Block 2 Mod 2 for Indonesia’s Scorpène Submarines",
-          "summary": "MBDA confirmed that the company is offering its submarine-launched SM39 Exocet anti-ship missile for Indonesia’s future Scorpène Evolved submarines The post MBDA Offers SM39 Block 2 Mod 2 for Indonesia’s Scorpène…",
-          "date": "2026-10-06",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/event-news/euronaval-2026/2026/10/mbda-offers-sm39-block-2-mod-2-for-indonesias-scorpene-submarines/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "ADNOC to Continue Supplying LNG to Thai Power Developer",
-          "summary": "ADNOC signed a new 'multi-year' agreement to supply about two million metric tons per annum of liquefied natural gas to Thai gas-focused electricity developer Gulf starting 2027.",
-          "date": "2026-10-06",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/adnoc_to_continue_supplying_lng_to_thai_power_developer-06-oct-2026-184780-article/?rss=true",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "Iran’s Offshore Oil Stockpile Nears Exhaustion as Blockade Chokes New Supply",
-          "summary": "Iran’s offshore crude stockpile in Southeast Asia is being rapidly depleted as the U.S. maritime blockade prevents fresh barrels from leaving the Persian Gulf, according to new tracking data from...",
-          "date": "2026-10-06",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/irans-offshore-oil-stockpile-nears-exhaustion-as-blockade-chokes-new-supply/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Gulf Oil Flows Rise to Average 81% of Pre-war Rate in September",
-          "summary": "Gulf oil flows excluding Iran surged to over 81% of pre-war levels in September, data showed, led by a recovery in Saudi exports despite attacks on the kingdom's oil infrastructure and escalating Iranian attacks on…",
-          "date": "2026-10-06",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/gulf-oil-flows-rise-to-average-81-of-pre-war-rate-in-september/",
-          "relevant": false,
-          "region": "KSA"
-        },
-        {
-          "title": "ADNOC L&S lines up three more VLGCs for $324m",
-          "summary": "Abu Dhabi-listed ADNOC Logistics & Services is investing AED1.19bn ($324m) in three 90,000 cu m VLGC newbuildings as it continues one of shipping’s more aggressive fleet expansion programmes. The three ships are…",
-          "date": "2026-10-06",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/adnoc-ls-lines-up-three-more-vlgcs-for-324m/",
-          "relevant": true,
-          "region": "UAE"
         }
       ]
     }
