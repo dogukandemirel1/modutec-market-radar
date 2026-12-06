@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T21:01:05Z",
+  "last_updated": "2026-12-06T22:01:04Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -369,14 +369,6 @@
           "relevant": false
         },
         {
-          "title": "Germany moves to let developers hand back offshore wind sites",
-          "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative…",
-          "date": "2026-12-04",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/germany-moves-to-let-developers-hand-back-offshore-wind-sites/",
-          "relevant": false
-        },
-        {
           "title": "Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel",
           "summary": "Fincantieri has signed a contract with the Ministry of Defense of the Republic of Albania for the design and construction of one new naval vessel for the Albanian Navy. The post Fincantieri signs contract with Albanian…",
           "date": "2026-12-04",
@@ -430,6 +422,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544787-vattenfall-cip-give-go-ahead-for-1gw-dutch-offshore-wind-farm",
+          "relevant": false
+        },
+        {
+          "title": "Germany moves to let developers hand back offshore wind sites",
+          "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative…",
+          "date": "2026-12-04",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/germany-moves-to-let-developers-hand-back-offshore-wind-sites/",
           "relevant": false
         },
         {
@@ -5240,6 +5240,14 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "Anil Sharma sets sights on sanctioned supertankers",
+          "summary": "Dubai-based Lila Global is exploring the acquisition of up to 26 sanctioned VLCCs in a move that could see blacklisted tankers return to mainstream commercial shipping. Anil Sharma, founder of Lila Global and ship…",
+          "date": "2026-12-06",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/anil-sharma-sets-sights-on-sanctioned-supertankers/",
+          "relevant": true
+        },
         {
           "title": "Shadow fleet crackdown turns to Russian oil imports",
           "summary": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on…",
