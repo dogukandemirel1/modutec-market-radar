@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T20:01:00Z",
+  "last_updated": "2026-12-06T21:01:05Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5241,6 +5241,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Shadow fleet crackdown turns to Russian oil imports",
+          "summary": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on…",
+          "date": "2026-12-06",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/shadow-fleet-crackdown-turns-to-russian-oil-imports/",
+          "relevant": false
+        },
+        {
           "title": "Your 2028 newbuilds will start their loan life without a known IMO carbon price",
           "summary": "The IMO’s new timetable pushes compliance to 2030 and reopens the price. For lenders that is not a delay. It changes what a credit committee can know. Argyris Zafeiropoulos from Athens-based Resilience & Compliance…",
           "date": "2026-12-06",
@@ -5254,22 +5262,6 @@
           "date": "2026-12-04",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/climate-advocates-warn-imo-is-watering-down-landmark-shipping-emissions-deal/",
-          "relevant": false
-        },
-        {
-          "title": "IMO climate talks go backwards as petrostates tighten their grip",
-          "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of…",
-          "date": "2026-12-04",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/",
-          "relevant": false
-        },
-        {
-          "title": "Splash Wrap: Another year of uncertainty beckons",
-          "summary": "Shipping looks set to enter 2027 with precious little clarity over either its trading routes or its future fuels. Acrimony at the International Maritime Organization’s (IMO) headquarters in London this week saw…",
-          "date": "2026-12-04",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/splash-wrap-another-year-of-uncertainty-beckons/",
           "relevant": false
         },
         {
@@ -5318,6 +5310,22 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544783-ferc-grants-delfin-lng-extension-for-us-flng-project-s-onshore-bit",
+          "relevant": false
+        },
+        {
+          "title": "IMO climate talks go backwards as petrostates tighten their grip",
+          "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of…",
+          "date": "2026-12-04",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/",
+          "relevant": false
+        },
+        {
+          "title": "Splash Wrap: Another year of uncertainty beckons",
+          "summary": "Shipping looks set to enter 2027 with precious little clarity over either its trading routes or its future fuels. Acrimony at the International Maritime Organization’s (IMO) headquarters in London this week saw…",
+          "date": "2026-12-04",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/splash-wrap-another-year-of-uncertainty-beckons/",
           "relevant": false
         },
         {
@@ -9344,6 +9352,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Purus returns to Samsung for $248m LNG carrier",
+          "summary": "Singapore-headquartered Purus has been linked to another LNG carrier newbuilding at Samsung Heavy Industries (SHI), extending its run of orders at the South Korean shipbuilder. Samsung Heavy disclosed last week a…",
+          "date": "2026-12-06",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/purus-adds-to-samsung-lng-carrier-orderbook/",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
           "summary": "By Tassia Sipahutar and Weilun Soon Dec 5, 2026 (Bloomberg) –Heavy netting covers the empty swimming pool, there’s no-one manning the bars and the corridors are starting to smell moldy. Life...",
