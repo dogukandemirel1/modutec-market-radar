@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T12:01:02Z",
+  "last_updated": "2026-12-06T13:01:04Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5232,6 +5232,14 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "Your 2028 newbuilds will start their loan life without a known IMO carbon price",
+          "summary": "The IMO’s new timetable pushes compliance to 2030 and reopens the price. For lenders that is not a delay. It changes what a credit committee can know. Argyris Zafeiropoulos from Athens-based Resilience & Compliance…",
+          "date": "2026-12-06",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/your-2028-newbuilds-will-start-their-loan-life-without-a-known-imo-carbon-price/",
+          "relevant": false
+        },
         {
           "title": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
           "summary": "The International Maritime Organization’s latest attempt to salvage a global shipping emissions agreement has drawn sharp criticism from environmental groups and climate-vulnerable Pacific Island nations, with some…",
