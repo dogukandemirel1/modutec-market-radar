@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T19:01:02Z",
+  "last_updated": "2026-12-06T20:01:00Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -344,6 +344,14 @@
       "short_title": "Tenders",
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
+        {
+          "title": "Grimaldi firms up massive car carrier order in China",
+          "summary": "Italy’s Grimaldi Group is spending more than $600m on five of the world’s largest car carriers, firming up part of its latest newbuilding programme in China. The Naples-based owner has awarded Guangzhou Shipyard…",
+          "date": "2026-12-06",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/grimaldi-firms-up-massive-car-carrier-order-in-china/",
+          "relevant": false
+        },
         {
           "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
           "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
