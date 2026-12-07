@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T11:01:06Z",
+  "last_updated": "2026-12-07T12:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -345,6 +345,14 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Weatherford expands subsea intervention deal with Petrobras",
+          "summary": "US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/weatherford-expands-subsea-intervention-deal-with-petrobras/",
+          "relevant": false
+        },
+        {
           "title": "Suzhou Port enters boxship ownership with two newbuilds",
           "summary": "China’s Suzhou Port and Shipping Group is expanding into larger-scale containership ownership, contracting two feeder vessels at Jiangsu Haizhongzhou Shipping Industry for a combined RMB400.8m ($60m). The state-backed…",
           "date": "2026-12-07",
@@ -358,14 +366,6 @@
           "date": "2026-12-07",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/grimaldi-firms-up-massive-car-carrier-order-in-china/",
-          "relevant": false
-        },
-        {
-          "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
-          "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
-          "date": "2026-12-04",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/lng-producers-bet-on-floating-export-plants-in-rush-to-market/",
           "relevant": false
         },
         {
@@ -422,6 +422,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544787-vattenfall-cip-give-go-ahead-for-1gw-dutch-offshore-wind-farm",
+          "relevant": false
+        },
+        {
+          "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
+          "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
+          "date": "2026-12-04",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/lng-producers-bet-on-floating-export-plants-in-rush-to-market/",
           "relevant": false
         },
         {
@@ -5121,22 +5129,6 @@
           "relevant": false
         },
         {
-          "title": "Shadow fleet crackdown turns to Russian oil imports",
-          "summary": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on…",
-          "date": "2026-12-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/shadow-fleet-crackdown-turns-to-russian-oil-imports/",
-          "relevant": false
-        },
-        {
-          "title": "Anil Sharma sets sights on sanctioned supertankers",
-          "summary": "Dubai-based Lila Global is exploring the acquisition of up to 26 sanctioned VLCCs in a move that could see blacklisted tankers return to mainstream commercial shipping. Anil Sharma, founder of Lila Global and ship…",
-          "date": "2026-12-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/anil-sharma-sets-sights-on-sanctioned-supertankers/",
-          "relevant": true
-        },
-        {
           "title": "U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime Strike Missile",
           "summary": "U.S. Navy Chief of Naval Operations Adm. Daryl Caudle visited Castelion to review the Blackbeard hypersonic missile for Super Hornets, HIMARS, and USVs. The post U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime…",
           "date": "2026-12-07",
@@ -5151,6 +5143,22 @@
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/baytex-divest-viking-assets-saturn/",
           "relevant": false
+        },
+        {
+          "title": "Shadow fleet crackdown turns to Russian oil imports",
+          "summary": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/shadow-fleet-crackdown-turns-to-russian-oil-imports/",
+          "relevant": false
+        },
+        {
+          "title": "Anil Sharma sets sights on sanctioned supertankers",
+          "summary": "Dubai-based Lila Global is exploring the acquisition of up to 26 sanctioned VLCCs in a move that could see blacklisted tankers return to mainstream commercial shipping. Anil Sharma, founder of Lila Global and ship…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/anil-sharma-sets-sights-on-sanctioned-supertankers/",
+          "relevant": true
         },
         {
           "title": "Your 2028 newbuilds will start their loan life without a known IMO carbon price",
@@ -5174,14 +5182,6 @@
           "date": "2026-12-06",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
-          "relevant": false
-        },
-        {
-          "title": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
-          "summary": "The International Maritime Organization’s latest attempt to salvage a global shipping emissions agreement has drawn sharp criticism from environmental groups and climate-vulnerable Pacific Island nations, with some…",
-          "date": "2026-12-04",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/climate-advocates-warn-imo-is-watering-down-landmark-shipping-emissions-deal/",
           "relevant": false
         },
         {
@@ -5214,6 +5214,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544803-bp-sets-aside-6-1b-for-remaining-deepwater-horizon-payments",
+          "relevant": false
+        },
+        {
+          "title": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
+          "summary": "The International Maritime Organization’s latest attempt to salvage a global shipping emissions agreement has drawn sharp criticism from environmental groups and climate-vulnerable Pacific Island nations, with some…",
+          "date": "2026-12-04",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/climate-advocates-warn-imo-is-watering-down-landmark-shipping-emissions-deal/",
           "relevant": false
         },
         {
@@ -7992,6 +8000,14 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History",
+          "summary": "Mediterranean Shipping Company (MSC) has reportedly acquired the 1,638-TEU container ship Belle Aries, formerly known as Newnew Polar Bear, a vessel with an unusual history that includes multiple voyages along Russia's…",
+          "date": "2026-12-07",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/msc-buys-former-newnew-polar-bear-vessel-with-arctic-and-baltic-sea-incident-history/",
+          "relevant": false
+        },
         {
           "title": "HTK Shipping expands handysize fleet",
           "summary": "Vietnam’s HTK Shipping & Import Export has emerged as an active buyer in the handysize S&P market, snapping up its third 2013-built bulker this year. Its latest acquisition is the HTK Sunflower (ex-Ansac Pride)…",
