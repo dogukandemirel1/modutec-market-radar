@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T10:01:06Z",
+  "last_updated": "2026-12-07T11:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5105,6 +5105,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Stop selling on the IMO timeline",
+          "summary": "Equipment makers who built their pitch around an IMO deadline need a new one, and the costs owners already pay are a better place to start. Anna Soboleva, the founder of Nebula, a marketing consultancy, explains. For…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/stop-selling-on-the-imo-timeline/",
+          "relevant": false
+        },
+        {
           "title": "IMO climate deal faces a fundamental rewrite",
           "summary": "Picking through the wreckage of last week’s climate negotiations at the International Maritime Organization (IMO), a rather different regulatory landscape is emerging for shipowners, with the original Net-Zero Framework…",
           "date": "2026-12-07",
@@ -5127,6 +5135,14 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/anil-sharma-sets-sights-on-sanctioned-supertankers/",
           "relevant": true
+        },
+        {
+          "title": "U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime Strike Missile",
+          "summary": "U.S. Navy Chief of Naval Operations Adm. Daryl Caudle visited Castelion to review the Blackbeard hypersonic missile for Super Hornets, HIMARS, and USVs. The post U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime…",
+          "date": "2026-12-07",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/us-navy-chief-reviews-blackbeard-hypersonic-missile/",
+          "relevant": false
         },
         {
           "title": "Baytex to divest non-core Viking assets for $178m to Saturn",
@@ -7976,6 +7992,14 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "HTK Shipping expands handysize fleet",
+          "summary": "Vietnam’s HTK Shipping & Import Export has emerged as an active buyer in the handysize S&P market, snapping up its third 2013-built bulker this year. Its latest acquisition is the HTK Sunflower (ex-Ansac Pride)…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/htk-shipping-expands-handysize-fleet/",
+          "relevant": false
+        },
         {
           "title": "TGS expands West Africa seismic campaign with new Nigeria survey",
           "summary": "Norwegian seismic specialist TGS has launched a new multi-client 3D survey offshore Nigeria, adding to a string of recent contracts and data acquisition projects across West Africa. The Ifeatu survey will cover…",
