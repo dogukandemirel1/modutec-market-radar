@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T12:01:06Z",
+  "last_updated": "2026-12-07T13:01:18Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -9254,15 +9254,6 @@
           "region": "UAE"
         },
         {
-          "title": "Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform",
-          "summary": "Turkish shipbuilder Desan has been selected to build a 94.5-meter Multi-Purpose Command Platform (MPCP) for the Royal Malaysian Navy. The post Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform appeared…",
-          "date": "2026-12-04",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
           "title": "China's Floating Stockpile of Iranian Oil Comes to an End",
           "summary": "A stockpile of Iranian oil floating in Southeast Asian waters, a vital store for Chinese refiners, has dwindled to nearly zero after months of war in the Persian Gulf.",
           "date": "2026-12-04",
@@ -9277,6 +9268,15 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544795-shearwater-starts-multi-client-seismic-campaign-offshore-indonesia",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform",
+          "summary": "Turkish shipbuilder Desan has been selected to build a 94.5-meter Multi-Purpose Command Platform (MPCP) for the Royal Malaysian Navy. The post Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform appeared…",
+          "date": "2026-12-04",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform/",
           "relevant": false,
           "region": "SEA"
         },
