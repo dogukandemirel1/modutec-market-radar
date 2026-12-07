@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T06:01:07Z",
+  "last_updated": "2026-12-07T07:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -347,7 +347,7 @@
         {
           "title": "Grimaldi firms up massive car carrier order in China",
           "summary": "Italy’s Grimaldi Group is spending more than $600m on five of the world’s largest car carriers, firming up part of its latest newbuilding programme in China. The Naples-based owner has awarded Guangzhou Shipyard…",
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/grimaldi-firms-up-massive-car-carrier-order-in-china/",
           "relevant": false
@@ -5097,35 +5097,43 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
-          "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
-          "summary": "By Se Young Lee Dec 6, 2026 (Bloomberg) –The US military said Sunday that the F-16 fighter jet downed near Iran on Dec. 4 was a friendly-fire incident and not a...",
-          "date": "2026-12-06",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
-          "relevant": false
-        },
-        {
-          "title": "Anil Sharma sets sights on sanctioned supertankers",
-          "summary": "Dubai-based Lila Global is exploring the acquisition of up to 26 sanctioned VLCCs in a move that could see blacklisted tankers return to mainstream commercial shipping. Anil Sharma, founder of Lila Global and ship…",
-          "date": "2026-12-06",
+          "title": "IMO climate deal faces a fundamental rewrite",
+          "summary": "Picking through the wreckage of last week’s climate negotiations at the International Maritime Organization (IMO), a rather different regulatory landscape is emerging for shipowners, with the original Net-Zero Framework…",
+          "date": "2026-12-07",
           "source_name": "Splash247",
-          "source_url": "https://splash247.com/anil-sharma-sets-sights-on-sanctioned-supertankers/",
-          "relevant": true
+          "source_url": "https://splash247.com/imo-climate-deal-faces-a-fundamental-rewrite/",
+          "relevant": false
         },
         {
           "title": "Shadow fleet crackdown turns to Russian oil imports",
           "summary": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on…",
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/shadow-fleet-crackdown-turns-to-russian-oil-imports/",
           "relevant": false
         },
         {
+          "title": "Anil Sharma sets sights on sanctioned supertankers",
+          "summary": "Dubai-based Lila Global is exploring the acquisition of up to 26 sanctioned VLCCs in a move that could see blacklisted tankers return to mainstream commercial shipping. Anil Sharma, founder of Lila Global and ship…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/anil-sharma-sets-sights-on-sanctioned-supertankers/",
+          "relevant": true
+        },
+        {
           "title": "Your 2028 newbuilds will start their loan life without a known IMO carbon price",
           "summary": "The IMO’s new timetable pushes compliance to 2030 and reopens the price. For lenders that is not a delay. It changes what a credit committee can know. Argyris Zafeiropoulos from Athens-based Resilience & Compliance…",
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/your-2028-newbuilds-will-start-their-loan-life-without-a-known-imo-carbon-price/",
+          "relevant": false
+        },
+        {
+          "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
+          "summary": "By Se Young Lee Dec 6, 2026 (Bloomberg) –The US military said Sunday that the F-16 fighter jet downed near Iran on Dec. 4 was a friendly-fire incident and not a...",
+          "date": "2026-12-06",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
           "relevant": false
         },
         {
@@ -9120,6 +9128,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Petronas joins Equinor and Shell in $10bn Canadian offshore project",
+          "summary": "Malaysian state-owned energy giant Petronas has agreed to acquire a 30% interest in Equinor’s Bay du Nord offshore oil development off Newfoundland and Labrador. The deal, signed through the companies’ Canadian…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/petronas-joins-equinor-and-shell-in-10bn-canadian-offshore-project/",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Purus returns to Samsung for $248m LNG carrier",
           "summary": "Singapore-headquartered Purus has been linked to another LNG carrier newbuilding at Samsung Heavy Industries (SHI), extending its run of orders at the South Korean shipbuilder. Samsung Heavy disclosed last week a…",
