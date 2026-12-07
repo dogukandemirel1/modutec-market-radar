@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T09:01:07Z",
+  "last_updated": "2026-12-07T10:01:06Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -344,6 +344,14 @@
       "short_title": "Tenders",
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
+        {
+          "title": "Suzhou Port enters boxship ownership with two newbuilds",
+          "summary": "China’s Suzhou Port and Shipping Group is expanding into larger-scale containership ownership, contracting two feeder vessels at Jiangsu Haizhongzhou Shipping Industry for a combined RMB400.8m ($60m). The state-backed…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/suzhou-port-enters-boxship-ownership-with-two-newbuilds/",
+          "relevant": false
+        },
         {
           "title": "Grimaldi firms up massive car carrier order in China",
           "summary": "Italy’s Grimaldi Group is spending more than $600m on five of the world’s largest car carriers, firming up part of its latest newbuilding programme in China. The Naples-based owner has awarded Guangzhou Shipyard…",
@@ -5121,6 +5129,14 @@
           "relevant": true
         },
         {
+          "title": "Baytex to divest non-core Viking assets for $178m to Saturn",
+          "summary": "Canada-based energy company Baytex Energy has agreed to divest its non-core Viking oil and gas assets in the Western Canadian Sedimentary Basin for C$253m ($177.7m) to Saturn Oil & Gas.",
+          "date": "2026-12-07",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/baytex-divest-viking-assets-saturn/",
+          "relevant": false
+        },
+        {
           "title": "Your 2028 newbuilds will start their loan life without a known IMO carbon price",
           "summary": "The IMO’s new timetable pushes compliance to 2030 and reopens the price. For lenders that is not a delay. It changes what a credit committee can know. Argyris Zafeiropoulos from Athens-based Resilience & Compliance…",
           "date": "2026-12-07",
@@ -7961,6 +7977,14 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "TGS expands West Africa seismic campaign with new Nigeria survey",
+          "summary": "Norwegian seismic specialist TGS has launched a new multi-client 3D survey offshore Nigeria, adding to a string of recent contracts and data acquisition projects across West Africa. The Ifeatu survey will cover…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/tgs-expands-west-africa-seismic-campaign-with-new-nigeria-survey/",
+          "relevant": false
+        },
+        {
           "title": "Searah Delivers Early First Oil at Malaysia's Offshore Field",
           "summary": "Searah, a joint venture between Eni and Petronas, has completed its first drilling campaign at Guntong C offshore Malaysia, bringing first oil onstream 30 days ahead…",
           "date": "2026-12-04",
@@ -9136,6 +9160,23 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+          "summary": "A spate of attacks on tankers in the Middle East is threatening Persian Gulf oil exports as they’ve occurred in a vital trans-shipment hub and also rattled a part of the supply chain dominated by risk-averse shippers.",
+          "date": "2026-12-07",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade/",
+          "relevant": false
+        },
+        {
+          "title": "ADNOC's XRG and MidOcean Eye Joint Santos Bid",
+          "summary": "Abu Dhabi National Oil Co's overseas investment arm XRG and LNG investor MidOcean Energy are in early talks over a potential joint bid for Australia's Santos, Bloomberg News reported on Monday…",
+          "date": "2026-12-07",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544828-adnoc-s-xrg-and-midocean-eye-joint-santos-bid",
+          "relevant": true,
+          "region": "UAE"
+        },
         {
           "title": "Petronas joins Equinor and Shell in $10bn Canadian offshore project",
           "summary": "Malaysian state-owned energy giant Petronas has agreed to acquire a 30% interest in Equinor’s Bay du Nord offshore oil development off Newfoundland and Labrador. The deal, signed through the companies’ Canadian…",
