@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T17:01:07Z",
+  "last_updated": "2026-12-07T18:01:07Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -353,6 +353,14 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Billionaire Bolloré Tried for Bribery Over African Port Deal",
+          "summary": "Billionaire Vincent Bolloré is fighting bribery allegations linked to a Togo port contract at a Paris trial after a deal to plead guilty fell apart.",
+          "date": "2026-12-07",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/billionaire-bollore-tried-for-bribery-over-african-port-deal/",
+          "relevant": false
+        },
+        {
           "title": "Weatherford expands subsea intervention deal with Petrobras",
           "summary": "US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi…",
           "date": "2026-12-07",
@@ -375,6 +383,14 @@
           "source_name": "Drilling Contractor",
           "source_url": "https://drillingcontractor.org/weatherford-receives-two-multi-year-contract-extensions-from-adnoc-81424",
           "relevant": true
+        },
+        {
+          "title": "Fincantieri wins $129m contract to build Albanian Navy vessel",
+          "summary": "Fincantieri has signed a contract worth around €120m ($129m) to build a naval vessel for Albania, with an option covering a second ship. The post Fincantieri wins $129m contract to build Albanian Navy vessel appeared…",
+          "date": "2026-12-07",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/fincantieri-albanian-navy-vessel/",
+          "relevant": false
         },
         {
           "title": "Allseas Taps DEME for Canadian LNG Pipeline Marine Works",
@@ -5137,6 +5153,22 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "U.S. Navy Supply Ship Completes Repairs in India as Maritime Partnership Deepens",
+          "summary": "A U.S. Navy Military Sealift Command vessel has completed maintenance and repair work at an Indian shipyard, marking another milestone in Washington’s efforts to expand its naval maintenance network across...",
+          "date": "2026-12-07",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/u-s-navy-supply-ship-completes-repairs-in-india-as-maritime-partnership-deepens/",
+          "relevant": false
+        },
+        {
+          "title": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review",
+          "summary": "The U.S. Department of the Treasury on Monday removed eight tankers from its sanctions blacklist, including vessels previously targeted for their links to Iranian shipping and oil trading networks, as...",
+          "date": "2026-12-07",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/u-s-removes-eight-tankers-from-sanctions-list-in-latest-ofac-review/",
+          "relevant": false
+        },
+        {
           "title": "Stop selling on the IMO timeline",
           "summary": "Equipment makers who built their pitch around an IMO deadline need a new one, and the costs owners already pay are a better place to start. Anna Soboleva, the founder of Nebula, a marketing consultancy, explains. For…",
           "date": "2026-12-07",
@@ -9232,6 +9264,24 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Ocean Infinity Resumes Search for Missing Malaysia Airlines Flight MH370",
+          "summary": "More than 12 years after Malaysia Airlines Flight MH370 disappeared, marine robotics company Ocean Infinity has resumed its search for the missing aircraft in the southern Indian Ocean, according to...",
+          "date": "2026-12-07",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/ocean-infinity-resumes-search-for-missing-malaysia-airlines-flight-mh370/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
+          "summary": "Maritime security threat level raised in Gulf of Oman following a series of attacks on anchored tankers off the UAE. A fresh tanker attack in the Strait of Hormuz on...",
+          "date": "2026-12-07",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+          "relevant": true,
+          "region": "UAE"
+        },
         {
           "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
           "summary": "A spate of attacks on tankers in the Middle East is threatening Persian Gulf oil exports as they’ve occurred in a vital trans-shipment hub and also rattled a part of the supply chain dominated by risk-averse shippers.",
