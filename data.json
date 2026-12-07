@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T14:01:07Z",
+  "last_updated": "2026-12-07T15:01:19Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -8,6 +8,14 @@
       "short_title": "Day-Rates",
       "description": "Benchmark day-rate trends for jackups, floaters and offshore support vessels across key regions.",
       "items": [
+        {
+          "title": "Amplitude’s Nestor-1 well intersects gas in offshore Otway Basin",
+          "summary": "Amplitude Energy encountered a gas-bearing reservoir at the Nestor-1 exploration well in Australia’s offshore Otway Basin, drilled with the semisubmersible Transocean Equinox. The well penetrated the primary Waarre C…",
+          "date": "2026-12-07",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/amplitudes-nestor-1-well-intersects-gas-in-offshore-otway-basin-81429",
+          "relevant": false
+        },
         {
           "title": "Jindal secures two ONGC jackup deployments",
           "summary": "Jindal Drilling received two Notifications of Award from ONGC to deploy its jackups Jindal Star and Virtue-I, each under a three-year contract. Jindal Star will work at an effective day rate of approximately $55,172.45…",
@@ -359,6 +367,14 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/suzhou-port-enters-boxship-ownership-with-two-newbuilds/",
           "relevant": false
+        },
+        {
+          "title": "Weatherford receives two multi-year contract extensions from ADNOC",
+          "summary": "ADNOC granted Weatherford two multi-year contract extensions covering completions work in the United Arab Emirates. The downhole completions contract was extended for three years, and the liner hanger contract was…",
+          "date": "2026-12-07",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/weatherford-receives-two-multi-year-contract-extensions-from-adnoc-81424",
+          "relevant": true
         },
         {
           "title": "Allseas Taps DEME for Canadian LNG Pipeline Marine Works",
