@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T13:01:18Z",
+  "last_updated": "2026-12-07T14:01:07Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -358,6 +358,14 @@
           "date": "2026-12-07",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/suzhou-port-enters-boxship-ownership-with-two-newbuilds/",
+          "relevant": false
+        },
+        {
+          "title": "Allseas Taps DEME for Canadian LNG Pipeline Marine Works",
+          "summary": "DEME has secured a large contract from Allseas to carry out marine works for the Prince Rupert Gas Transmission (PRGT) Pipeline in British Columbia, Canada, covering…",
+          "date": "2026-12-07",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544840-allseas-taps-deme-for-canadian-lng-pipeline-marine-works",
           "relevant": false
         },
         {
