@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T20:01:02Z",
+  "last_updated": "2026-12-07T21:01:03Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -361,6 +361,14 @@
           "relevant": false
         },
         {
+          "title": "MISC puts pen to paper on 20-year FSRU deal",
+          "summary": "Malaysia’s MISC has finalised a 20-year deal with compatriot Petronas Gas for its first floating storage and regasification unit (FSRU). The Bursa Malaysia-listed shipping group said its wholly owned subsidiary…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/misc-puts-pen-to-paper-on-20-year-fsru-deal/",
+          "relevant": false
+        },
+        {
           "title": "Weatherford expands subsea intervention deal with Petrobras",
           "summary": "US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi…",
           "date": "2026-12-07",
@@ -409,14 +417,6 @@
           "relevant": false
         },
         {
-          "title": "NSTA Offers 5 Awards in 2nd UK Carbon Storage Round",
-          "summary": "The NSTA outlined that the total area of the licenses is 850,000 acres.",
-          "date": "2026-12-04",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/nsta_offers_5_awards_in_2nd_uk_carbon_storage_round-04-dec-2026-185237-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "Shell takes FID on Teja-Pepulut and Temu-Inai gas fields in Malaysia",
           "summary": "Sarawak Shell, a part of Shell, has decided to proceed with the development of the Teja-Pepulut and Temu-Inai gas fields, located about 150km northwest of Bintulu, offshore Sarawak, Malaysia.",
           "date": "2026-12-04",
@@ -446,6 +446,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544799-nextgeo-set-to-survey-mediterranean-subsea-power-route",
+          "relevant": false
+        },
+        {
+          "title": "NSTA Offers 5 Awards in 2nd UK Carbon Storage Round",
+          "summary": "The NSTA outlined that the total area of the licenses is 850,000 acres.",
+          "date": "2026-12-04",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/nsta_offers_5_awards_in_2nd_uk_carbon_storage_round-04-dec-2026-185237-article/?rss=true",
           "relevant": false
         },
         {
@@ -9289,6 +9297,15 @@
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade/",
           "relevant": false
+        },
+        {
+          "title": "Saudi Cuts All Oil Prices to Asia for Jan 2027",
+          "summary": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month.",
+          "date": "2026-12-07",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/saudi_cuts_all_oil_prices_to_asia_for_jan_2027-07-dec-2026-185254-article/?rss=true",
+          "relevant": true,
+          "region": "KSA"
         },
         {
           "title": "ADNOC's XRG and MidOcean Eye Joint Santos Bid",
