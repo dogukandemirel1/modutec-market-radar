@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T23:01:02Z",
+  "last_updated": "2026-12-07T00:01:12Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -361,14 +361,6 @@
           "relevant": false
         },
         {
-          "title": "Saronic Advances Port Alpha Shipyard With $60 Million Automation Contract",
-          "summary": "Saronic Technologies has awarded Finnish manufacturing automation specialist Pemamek a $60 million contract to supply automated steel fabrication lines for Port Alpha, its next-generation shipyard under construction in…",
-          "date": "2026-12-04",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/saronic-advances-port-alpha-shipyard-with-60-million-automation-contract/",
-          "relevant": false
-        },
-        {
           "title": "Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel",
           "summary": "Fincantieri has signed a contract with the Ministry of Defense of the Republic of Albania for the design and construction of one new naval vessel for the Albanian Navy. The post Fincantieri signs contract with Albanian…",
           "date": "2026-12-04",
@@ -422,6 +414,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544787-vattenfall-cip-give-go-ahead-for-1gw-dutch-offshore-wind-farm",
+          "relevant": false
+        },
+        {
+          "title": "Saronic Advances Port Alpha Shipyard With $60 Million Automation Contract",
+          "summary": "Saronic Technologies has awarded Finnish manufacturing automation specialist Pemamek a $60 million contract to supply automated steel fabrication lines for Port Alpha, its next-generation shipyard under construction in…",
+          "date": "2026-12-04",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/saronic-advances-port-alpha-shipyard-with-60-million-automation-contract/",
           "relevant": false
         },
         {
@@ -5087,150 +5087,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/valaris-adds-220m-of-new-contracts-and-extensions/",
           "relevant": false
-        },
-        {
-          "title": "Rockhopper pledges $44 million for oil project’s second Falklands-bound FPSO",
-          "summary": "Rockhopper has committed millions to secure a stake in a floating production, storage, and offloading (FPSO) destined for the Falkland Islands.",
-          "date": "2026-10-07",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/07/rockhopper-pledges-dollar44-million-for-oil-projects-second-falklands-bound-fpso",
-          "relevant": false
-        },
-        {
-          "title": "Valaris rigs find more work in North Sea, Australia, and Suriname",
-          "summary": "Valaris has revealed a total of $220 million secured in new offshore assignments and contract extensions.",
-          "date": "2026-10-07",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/07/valaris-rigs-find-more-work-in-north-sea-australia-and-suriname",
-          "relevant": false
-        },
-        {
-          "title": "$533 million lands on Arabian Drilling’s backlog for rig quartet deal",
-          "summary": "Arabian Drilling's backlog has surged to nearly $5 billion after a four-rig award from the Aramco-Kuwait Petroleum Corporation joint venture (JV).",
-          "date": "2026-10-07",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/07/dollar533-million-lands-on-arabian-drillings-backlog-for-rig-quartet-deal",
-          "relevant": true
-        },
-        {
-          "title": "Petrobras taps TechnipFMC for flexible pipe",
-          "summary": "TechnipFMC has won a subsea contract from Brazil's oil & gas company Petrobras to supply flexible pipe systems for developments in Brazilian...",
-          "date": "2026-10-07",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/07/petrobras-taps-technipfmc-for-flexible-pipe",
-          "relevant": false
-        },
-        {
-          "title": "Photo Gallery: IADC Contracts & Risk Management Conference, 6–7 October, Houston, Texas",
-          "summary": "The biennial IADC Contracts & Risk Management Conference explores pertinent issues affecting contracts and risk management within the drilling industry. Speakers report on market issues, contract provisions, new…",
-          "date": "2026-10-07",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/photo-gallery-iadc-contracts-risk-management-conference-6-7-october-houston-texas-80268",
-          "relevant": false
-        },
-        {
-          "title": "Valaris lands drillship and jackup work across three continents",
-          "summary": "Valaris secured a two-well exploration contract with PETRONAS Suriname Exploration & Production for the drillship VALARIS DS-18. The contract, which follows a previously announced letter of award, is set to start in the…",
-          "date": "2026-10-07",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/valaris-lands-drillship-and-jackup-work-across-three-continents-80266",
-          "relevant": false
-        },
-        {
-          "title": "Kalshi Submits Bid for Perpetual Style Oil Contract to CFTC",
-          "summary": "Kalshi Inc. has filed a proposal for an oil-linked futures contract that only expires every decade with the Commodity Futures Trading Commission.",
-          "date": "2026-10-07",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/kalshi_submits_bid_for_perpetual_style_oil_contract_to_cftc-07-oct-2026-184794-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Petrobras Picks TechnipFMC for Flexible Flowlines Delivery off Brazil",
-          "summary": "TechnipFMC has been awarded a subsea contract worth between $75 million and $250 million by Petrobras to supply flexible pipe systems for multiple pre-salt developments offshore Brazil…",
-          "date": "2026-10-07",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543531-petrobras-picks-technipfmc-for-flexible-flowlines-delivery-off-brazil",
-          "relevant": false
-        },
-        {
-          "title": "Anduril to Build Massive Maryland Shipyard for Virginia-Class Submarine Components",
-          "summary": "Anduril Industries plans to invest $3.7 billion in a new Maryland shipyard to manufacture major components for Virginia-class attack submarines, backed by a U.S. Navy contract worth up to $2.9...",
-          "date": "2026-10-07",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/anduril-to-build-massive-maryland-shipyard-for-virginia-class-submarine-components/",
-          "relevant": false
-        },
-        {
-          "title": "Kalshi Files Proposal for Never-Expiring Oil Contract",
-          "summary": "Kalshi Inc. has filed a proposal for an oil-linked futures contract that never expires with the Commodity Futures Trading Commission.",
-          "date": "2026-10-07",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/kalshi_files_proposal_for_neverexpiring_oil_contract-07-oct-2026-184794-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Framo Signs Record Pump Service Deal for Petrobras FPSO Fleet",
-          "summary": "Framo has signed a four-year agreement with Petrobras to inspect and maintain pumping systems across the Brazilian energy company's fleet of about 30 floating production…",
-          "date": "2026-10-07",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543530-framo-signs-record-pump-service-deal-for-petrobras-fpso-fleet",
-          "relevant": false
-        },
-        {
-          "title": "Yinson Production Raises $1.46B to Refinance Agogo FPSO",
-          "summary": "Yinson Production has priced $1.458 billion of senior secured notes to refinance debt linked to its Agogo floating production, storage and offloading (FPSO) unit operating offshore Angola…",
-          "date": "2026-10-07",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543528-yinson-production-raises-1-46b-to-refinance-agogo-fpso",
-          "relevant": false
-        },
-        {
-          "title": "DNV Certifies Buchan Floating Offshore Wind Foundation Design",
-          "summary": "Buchan Offshore Wind has secured DNV Basic Design Certification for the BW Ideol-designed concrete Damping Pool floating foundation planned for its nearly 1 GW project off Scotland…",
-          "date": "2026-10-07",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543527-dnv-certifies-buchan-floating-offshore-wind-foundation-design",
-          "relevant": false
-        },
-        {
-          "title": "Cadeler Wraps Up Turbine Installation Job at Poland’s First Offshore Wind Farm",
-          "summary": "Danish contractor Cadeler has completed installation of all 76 wind turbines at the 1.2 GW Baltic Power project, Poland's first offshore wind farm, using its jack…",
-          "date": "2026-10-07",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543525-cadeler-wraps-up-turbine-installation-job-at-poland-s-first-offshore-wind-farm",
-          "relevant": false
-        },
-        {
-          "title": "Valaris Adds $220M to Offshore Drilling Backlog",
-          "summary": "Valaris has added about $220 million to its contract backlog through new offshore drilling contracts and extensions since its previous fleet update in August, including work in Suriname…",
-          "date": "2026-10-07",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543524-valaris-adds-220m-to-offshore-drilling-backlog",
-          "relevant": false
-        },
-        {
-          "title": "Eidesvik fixes PSV for 2027 drilling campaign",
-          "summary": "Norwegian offshore vessel owner Eidesvik Offshore has secured fresh work for the platform supply vessel Viking Queen, taking the ship out of the spot market for a drilling campaign starting early next year. The contract…",
-          "date": "2026-10-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/eidesvik-fixes-psv-for-2027-drilling-campaign/",
-          "relevant": false
-        },
-        {
-          "title": "FMC threatens COSCO with $16.7m penalty over delayed payment",
-          "summary": "COSCO is facing a potential civil penalty of up to $16.7m in the US after taking more than seven months to pay a comparatively small reparations award ordered by the Federal Maritime Commission (FMC). The FMC has issued…",
-          "date": "2026-10-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/fmc-threatens-cosco-with-16-7m-penalty-over-delayed-payment/",
-          "relevant": false
-        },
-        {
-          "title": "Aramco taps KBR for major field upgrade work",
-          "summary": "Houston-based engineering and construction services giant KBR has been awarded a project by Aramco to support facility upgrades across the Marjan offshore field in the Arabian Gulf. Under the contract, KBR will provide…",
-          "date": "2026-10-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/aramco-taps-kbr-for-major-field-upgrade-work/",
-          "relevant": true
         }
       ]
     },
@@ -5240,6 +5096,14 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
+          "summary": "By Se Young Lee Dec 6, 2026 (Bloomberg) –The US military said Sunday that the F-16 fighter jet downed near Iran on Dec. 4 was a friendly-fire incident and not a...",
+          "date": "2026-12-06",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
+          "relevant": false
+        },
         {
           "title": "Anil Sharma sets sights on sanctioned supertankers",
           "summary": "Dubai-based Lila Global is exploring the acquisition of up to 26 sanctioned VLCCs in a move that could see blacklisted tankers return to mainstream commercial shipping. Anil Sharma, founder of Lila Global and ship…",
@@ -8071,78 +7935,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/hurricane-isaias-forces-evacuations-and-production-cuts-in-us-gulf/",
           "relevant": false
-        },
-        {
-          "title": "Coastal gridlock: California’s infrastructure ban and Gulf pushbacks trigger an energy tug-of-war",
-          "summary": "Multi-front coastal energy gridlock sparks an offshore showdown, with California's infrastructure ban and lawmakers shielding Gulf military ranges.",
-          "date": "2026-10-07",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/07/coastal-gridlock-californias-infrastructure-ban-and-gulf-pushbacks-trigger-an-energy-tug-of-war",
-          "relevant": false
-        },
-        {
-          "title": "VAALCO closes out Gabon Phase 3 and begins drilling at Baobab",
-          "summary": "VAALCO Energy completed its offshore Gabon Phase 3 drilling program with the ETSEM-3H development well, which was drilled, completed and placed on production in an attic position within the SE Etame field. The well has…",
-          "date": "2026-10-07",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/vaalco-closes-out-gabon-phase-3-and-begins-drilling-at-baobab-80264",
-          "relevant": false
-        },
-        {
-          "title": "Chevron to sell Hess Midstream stake and DJ Basin assets",
-          "summary": "Chevron has agreed to divest its ownership interests in Hess Midstream, along with its crude oil midstream assets in the Denver Julesburg (DJ) Basin in the US, as part of a transaction with Hess Midstream.",
-          "date": "2026-10-07",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/chevron-sell-hess-midstream-dj-basin/",
-          "relevant": false
-        },
-        {
-          "title": "Sanctioned 22-Year-Old Tanker Makes Rare Late-Season Arctic Voyage",
-          "summary": "A 22-year-old product tanker sanctioned by the European Union is making an unusual late-season voyage along Russia's Northern Sea Route, highlighting the growing use of older, lower-specification vessels to move…",
-          "date": "2026-10-07",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/sanctioned-22-year-old-non-ice-class-tanker-makes-rare-late-season-arctic-voyage/",
-          "relevant": false
-        },
-        {
-          "title": "Port of Savannah Sets September Container Record as Imports Rise",
-          "summary": "The Port of Savannah handled a record 504,015 twenty-foot equivalent units in September, up 3.7% from a year earlier as strong imports and a later-than-usual peak season boosted volumes.",
-          "date": "2026-10-07",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/port-of-savannah-sets-september-container-record-as-imports-rise/",
-          "relevant": false
-        },
-        {
-          "title": "New Maryland Defense Shipyard Gets $6.6 Billion Commitment and Trump Visit",
-          "summary": "Defense tech firm Anduril unveiled plans on Tuesday for a $3.7 billion shipyard in Maryland that is expected to generate 3,100 jobs, in a ceremony attended by President Donald Trump.",
-          "date": "2026-10-07",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/new-maryland-defense-shipyard-gets-6-6-billion-commitment-and-trump-visit/",
-          "relevant": false
-        },
-        {
-          "title": "Vaalco Completes Gabon Wells Drilling, Advances Baobab Campaign",
-          "summary": "Vaalco Energy has completed its Phase 3 drilling program offshore Gabon after bringing the ETSEM-3H development well onstream at an initial stabilized rate of about 2…",
-          "date": "2026-10-07",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543511-vaalco-completes-gabon-wells-drilling-advances-baobab-campaign",
-          "relevant": false
-        },
-        {
-          "title": "Shipping rewinds the future",
-          "summary": "Rather than forecasting from today, backcasting starts with possible futures and works backwards — an approach gaining traction as shipping’s long-term bets become harder to call. Splash’s Europe Editor Bojan Lepic…",
-          "date": "2026-10-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/shipping-rewinds-the-future/",
-          "relevant": false
-        },
-        {
-          "title": "ShipGod AI: Why every vessel needs its own digital memory",
-          "summary": "After four decades at sea and ashore, Bing Hou has reached a simple conclusion about shipmanagement: too much of what keeps vessels safe still depends on paper, spreadsheets and what individual seafarers happen to…",
-          "date": "2026-10-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/shipgod-ai-why-every-vessel-needs-its-own-digital-memory/",
-          "relevant": false
         }
       ]
     },
@@ -9318,38 +9110,6 @@
           "date": "2026-10-08",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/monaco-emerges-as-shippings-new-darling/",
-          "relevant": false
-        },
-        {
-          "title": "Singaporean firm buys Argus electric WROV, to mobilize for Persian Gulf",
-          "summary": "Singapore’s offshore marine solutions company PACC Offshore Services Holdings (POSH) has acquired an electric work-class remotely operated...",
-          "date": "2026-10-07",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/07/singaporean-firm-buys-argus-electric-wrov-to-mobilize-for-persian-gulf",
-          "relevant": false
-        },
-        {
-          "title": "ONEOK closes $4.43bn acquisition of Brazos’ Permian assets",
-          "summary": "US midstream operator ONEOK has completed its previously announced acquisition of Brazos Midstream’s natural gas gathering and processing assets in the Permian Midland Basin for approximately $4.425bn in cash.",
-          "date": "2026-10-07",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/oneok-4-4bn-acquisition-brazos-permian-assets/",
-          "relevant": false
-        },
-        {
-          "title": "Golar picks NYK carrier for fourth FLNG conversion",
-          "summary": "Golar LNG has acquired a 2013-built LNG carrier from Japan’s NYK Line for conversion into its fourth floating LNG unit, filling in a key missing piece of its $2.45bn expansion programme. The Nasdaq-listed FLNG…",
-          "date": "2026-10-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/golar-picks-nyk-carrier-for-fourth-flng-conversion/",
-          "relevant": false
-        },
-        {
-          "title": "Gallagher Bassett buys second London shipping law firm in five months",
-          "summary": "Arthur J. Gallagher’s claims and risk management arm, Gallagher Bassett, has acquired London-based maritime law firm Winter & Co Solicitors, continuing a run of deals aimed at expanding its marine business. Financial…",
-          "date": "2026-10-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/gallagher-bassett-buys-second-london-shipping-law-firm-in-five-months/",
           "relevant": false
         }
       ]
@@ -11548,60 +11308,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/tanker-attack-off-qatar-widens-gulf-shipping-conflict/",
           "relevant": false
-        },
-        {
-          "title": "Dutch design ultra-shallow-draft DSV for Gulf Region's oil & gas",
-          "summary": "Saudi Arabia's Zamil Offshore, established in 1977, has contracted Dutch ship design and engineering company Conoship International to design an...",
-          "date": "2026-10-07",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/07/dutch-design-ultra-shallow-draft-dsv-for-gulf-regions-oil-and-gas",
-          "relevant": true,
-          "region": "KSA"
-        },
-        {
-          "title": "KBR to deliver engineering services for Aramco’s Marjan field",
-          "summary": "KBR has received a contract from Aramco to provide engineering and project execution services for upgrades at the Marjan offshore field in the Arabian Gulf.",
-          "date": "2026-10-07",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/kbr-engineering-services-aramcos-marjan-field/",
-          "relevant": true,
-          "region": "KSA"
-        },
-        {
-          "title": "Oil Climbs on US Storm Threat, Saudi Attack Risks",
-          "summary": "Oil prices climbed on Wednesday as the market weighed supply constraints from a storm heading for US oil-producing regions and attacks by Yemen's Iran-backed Houthis…",
-          "date": "2026-10-07",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543509-oil-climbs-on-us-storm-threat-saudi-attack-risks",
-          "relevant": false,
-          "region": "KSA"
-        },
-        {
-          "title": "Houthis Attack Aden Airport as Fighting Intensifies in Yemen",
-          "summary": "Yemen's Houthis attacked Aden's international airport with ballistic missiles and explosive-laden drones on Wednesday, the country's Transport Ministry said, as fighting between the Iran-aligned group and Saudi-backed…",
-          "date": "2026-10-07",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/houthis-attack-aden-airport-as-fighting-intensifies-in-yemen/",
-          "relevant": false,
-          "region": "KSA"
-        },
-        {
-          "title": "Bunker prices jump by three-quarters since Iran war began",
-          "summary": "The cost of fuelling ships has risen by roughly three-quarters since the US-Iran war erupted on February 28. In Singapore, the world’s largest bunkering hub, VLSFO was assessed by ENGINE at $509 per tonne on February…",
-          "date": "2026-10-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/bunker-prices-jump-by-three-quarters-since-iran-war-began/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Petronas moves to appraise major oil find off Malaysia",
-          "summary": "Malaysia’s Petronas is preparing to drill the Megah-2 appraisal well offshore Sabah, with Seadrill’s drillship West Capella reportedly lined up for the campaign. The well will appraise the Megah discovery in Deepwater…",
-          "date": "2026-10-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/petronas-moves-to-appraise-major-oil-find-off-malaysia/",
-          "relevant": false,
-          "region": "SEA"
         }
       ]
     }
