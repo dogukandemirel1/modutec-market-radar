@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T22:01:06Z",
+  "last_updated": "2026-12-07T23:01:10Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5257,14 +5257,6 @@
           "relevant": false
         },
         {
-          "title": "BP Sets Up $6.1B Trust to Settle Deepwater Horizon Payments",
-          "summary": "BP has established a $6.1 billion trust, funded using available cash, to pay remaining penalties and settlements over the deadly Deepwater Horizon catastrophe in the Gulf of America in 2010.",
-          "date": "2026-12-04",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/bp_sets_up_61b_trust_to_settle_deepwater_horizon_payments-04-dec-2026-185238-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "Forecasts: Global military simulation and training market (2026-2036)",
           "summary": "North America will be the largest market region for simualation and training systems throughout the forecast period, followed by Europe. The post Forecasts: Global military simulation and training market (2026-2036)…",
           "date": "2026-12-04",
@@ -5278,6 +5270,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544803-bp-sets-aside-6-1b-for-remaining-deepwater-horizon-payments",
+          "relevant": false
+        },
+        {
+          "title": "BP Sets Up $6.1B Trust to Settle Deepwater Horizon Payments",
+          "summary": "BP has established a $6.1 billion trust, funded using available cash, to pay remaining penalties and settlements over the deadly Deepwater Horizon catastrophe in the Gulf of America in 2010.",
+          "date": "2026-12-04",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/bp_sets_up_61b_trust_to_settle_deepwater_horizon_payments-04-dec-2026-185238-article/?rss=true",
           "relevant": false
         },
         {
