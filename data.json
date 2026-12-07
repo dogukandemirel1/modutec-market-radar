@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T19:01:05Z",
+  "last_updated": "2026-12-07T20:01:02Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -5177,14 +5177,6 @@
           "relevant": false
         },
         {
-          "title": "IMO climate deal faces a fundamental rewrite",
-          "summary": "Picking through the wreckage of last week’s climate negotiations at the International Maritime Organization (IMO), a rather different regulatory landscape is emerging for shipowners, with the original Net-Zero Framework…",
-          "date": "2026-12-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/imo-climate-deal-faces-a-fundamental-rewrite/",
-          "relevant": false
-        },
-        {
           "title": "U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime Strike Missile",
           "summary": "U.S. Navy Chief of Naval Operations Adm. Daryl Caudle visited Castelion to review the Blackbeard hypersonic missile for Super Hornets, HIMARS, and USVs. The post U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime…",
           "date": "2026-12-07",
@@ -5198,6 +5190,14 @@
           "date": "2026-12-07",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/baytex-divest-viking-assets-saturn/",
+          "relevant": false
+        },
+        {
+          "title": "IMO climate deal faces a fundamental rewrite",
+          "summary": "Picking through the wreckage of last week’s climate negotiations at the International Maritime Organization (IMO), a rather different regulatory landscape is emerging for shipowners, with the original Net-Zero Framework…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/imo-climate-deal-faces-a-fundamental-rewrite/",
           "relevant": false
         },
         {
