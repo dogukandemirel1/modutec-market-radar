@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T16:01:10Z",
+  "last_updated": "2026-12-07T17:01:07Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -393,14 +393,6 @@
           "relevant": false
         },
         {
-          "title": "Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel",
-          "summary": "Fincantieri has signed a contract with the Ministry of Defense of the Republic of Albania for the design and construction of one new naval vessel for the Albanian Navy. The post Fincantieri signs contract with Albanian…",
-          "date": "2026-12-04",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel/",
-          "relevant": false
-        },
-        {
           "title": "NSTA Offers 5 Awards in 2nd UK Carbon Storage Round",
           "summary": "The NSTA outlined that the total area of the licenses is 850,000 acres.",
           "date": "2026-12-04",
@@ -438,6 +430,14 @@
           "date": "2026-12-04",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544799-nextgeo-set-to-survey-mediterranean-subsea-power-route",
+          "relevant": false
+        },
+        {
+          "title": "Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel",
+          "summary": "Fincantieri has signed a contract with the Ministry of Defense of the Republic of Albania for the design and construction of one new naval vessel for the Albanian Navy. The post Fincantieri signs contract with Albanian…",
+          "date": "2026-12-04",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel/",
           "relevant": false
         },
         {
