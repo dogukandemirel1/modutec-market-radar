@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T06:01:08Z",
+  "last_updated": "2026-12-08T15:25:15Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -353,35 +353,51 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "DOF seals four-year Petrobras deals for pipelay trio",
+          "summary": "Norwegian offshore vessel owner DOF Group has secured three long-term pipelay vessel contracts with Petrobras, taking its firm backlog to a record $7.9bn. The Oslo-listed company has landed four-year deals for the…",
+          "date": "2026-12-08",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/dof-seals-four-year-petrobras-deals-for-pipelay-trio/",
+          "relevant": false
+        },
+        {
+          "title": "PowerChina wins work on 700MW offshore wind project",
+          "summary": "Chinese engineering giant PowerChina has secured a contract covering preparatory development work for a 700MW offshore wind project off China’s eastern Jiangsu province. A procurement notice issued by China Energy…",
+          "date": "2026-12-08",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/powerchina-wins-work-on-700mw-offshore-wind-project/",
+          "relevant": false
+        },
+        {
+          "title": "ISTEC Services awarded Royal Navy weapon mount support deal",
+          "summary": "ISTEC Services will continue its support of Royal Navy and RFA weapon mounts across multiple surface warfare combatants. The post ISTEC Services awarded Royal Navy weapon mount support deal appeared first on Naval…",
+          "date": "2026-12-08",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/istec-services-awarded-royal-navy-weapon-mount-support-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Petrobras Books Seagems' Jade MPSV for Subsea Campaign",
+          "summary": "Paratus Energy Services' joint venture Seagems has signed a four-year contract with Petrobras for the multi-purpose pipelay support vessel (MPSV) Jade, with the…",
+          "date": "2026-12-08",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544875-petrobras-books-seagems-jade-mpsv-for-subsea-campaign",
+          "relevant": false
+        },
+        {
+          "title": "Papua LNG Secures 15-Year Marubeni Deal Ahead of FID",
+          "summary": "TotalEnergies-backed Lakatoi Marketing has signed a 15-year agreement to supply Japan's Marubeni Corporation with 900,000 tonnes of liquefied natural gas (LNG) annually…",
+          "date": "2026-12-08",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544864-papua-lng-secures-15-year-marubeni-deal-ahead-of-fid",
+          "relevant": false
+        },
+        {
           "title": "Billionaire Bolloré Tried for Bribery Over African Port Deal",
           "summary": "Billionaire Vincent Bolloré is fighting bribery allegations linked to a Togo port contract at a Paris trial after a deal to plead guilty fell apart.",
           "date": "2026-12-07",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/billionaire-bollore-tried-for-bribery-over-african-port-deal/",
-          "relevant": false
-        },
-        {
-          "title": "MISC puts pen to paper on 20-year FSRU deal",
-          "summary": "Malaysia’s MISC has finalised a 20-year deal with compatriot Petronas Gas for its first floating storage and regasification unit (FSRU). The Bursa Malaysia-listed shipping group said its wholly owned subsidiary…",
-          "date": "2026-12-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/misc-puts-pen-to-paper-on-20-year-fsru-deal/",
-          "relevant": false
-        },
-        {
-          "title": "Weatherford expands subsea intervention deal with Petrobras",
-          "summary": "US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi…",
-          "date": "2026-12-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/weatherford-expands-subsea-intervention-deal-with-petrobras/",
-          "relevant": false
-        },
-        {
-          "title": "Suzhou Port enters boxship ownership with two newbuilds",
-          "summary": "China’s Suzhou Port and Shipping Group is expanding into larger-scale containership ownership, contracting two feeder vessels at Jiangsu Haizhongzhou Shipping Industry for a combined RMB400.8m ($60m). The state-backed…",
-          "date": "2026-12-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/suzhou-port-enters-boxship-ownership-with-two-newbuilds/",
           "relevant": false
         },
         {
@@ -409,6 +425,30 @@
           "relevant": false
         },
         {
+          "title": "MISC puts pen to paper on 20-year FSRU deal",
+          "summary": "Malaysia’s MISC has finalised a 20-year deal with compatriot Petronas Gas for its first floating storage and regasification unit (FSRU). The Bursa Malaysia-listed shipping group said its wholly owned subsidiary…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/misc-puts-pen-to-paper-on-20-year-fsru-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Weatherford expands subsea intervention deal with Petrobras",
+          "summary": "US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/weatherford-expands-subsea-intervention-deal-with-petrobras/",
+          "relevant": false
+        },
+        {
+          "title": "Suzhou Port enters boxship ownership with two newbuilds",
+          "summary": "China’s Suzhou Port and Shipping Group is expanding into larger-scale containership ownership, contracting two feeder vessels at Jiangsu Haizhongzhou Shipping Industry for a combined RMB400.8m ($60m). The state-backed…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/suzhou-port-enters-boxship-ownership-with-two-newbuilds/",
+          "relevant": false
+        },
+        {
           "title": "Grimaldi firms up massive car carrier order in China",
           "summary": "Italy’s Grimaldi Group is spending more than $600m on five of the world’s largest car carriers, firming up part of its latest newbuilding programme in China. The Naples-based owner has awarded Guangzhou Shipyard…",
           "date": "2026-12-07",
@@ -417,19 +457,19 @@
           "relevant": false
         },
         {
-          "title": "Shell takes FID on Teja-Pepulut and Temu-Inai gas fields in Malaysia",
-          "summary": "Sarawak Shell, a part of Shell, has decided to proceed with the development of the Teja-Pepulut and Temu-Inai gas fields, located about 150km northwest of Bintulu, offshore Sarawak, Malaysia.",
-          "date": "2026-12-04",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/shell-fid-teja-pepulut-temu-inai-gas-malaysia/",
-          "relevant": false
-        },
-        {
           "title": "Textron wins US Navy contracts for Aerosonde drone services",
           "summary": "Textron Systems has secured two competed Basic Ordering Agreement (BOA) task orders in support of the Navy’s Direct Reporting Portfolio Manager for Robotic and Autonomous Systems. The post Textron wins US Navy contracts…",
           "date": "2026-12-04",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/textron-us-navy-aerosonde-drone/",
+          "relevant": false
+        },
+        {
+          "title": "Shell takes FID on Teja-Pepulut and Temu-Inai gas fields in Malaysia",
+          "summary": "Sarawak Shell, a part of Shell, has decided to proceed with the development of the Teja-Pepulut and Temu-Inai gas fields, located about 150km northwest of Bintulu, offshore Sarawak, Malaysia.",
+          "date": "2026-12-04",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/shell-fid-teja-pepulut-temu-inai-gas-malaysia/",
           "relevant": false
         },
         {
@@ -5017,6 +5057,70 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Tufton locks in bumper rates across tanker and bulker fleet",
+          "summary": "London-listed Tufton Assets has secured a near-95% rate increase on one of its MR product tankers, alongside higher-paying employment for three handysize bulkers. The investment outfit has extended the charter of the…",
+          "date": "2026-12-08",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/tufton-locks-in-bumper-rates-across-tanker-and-bulker-fleet/",
+          "relevant": false
+        },
+        {
+          "title": "CSSC Shipping lands $840m financing package",
+          "summary": "Hong Kong-listed CSSC Shipping has secured up to $840m in bank financing to fund vessel acquisitions and refinance existing shipping assets. The ship leasing arm of state-owned China State Shipbuilding Corporation said…",
+          "date": "2026-12-08",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/cssc-shipping-lands-840m-financing-package/",
+          "relevant": false
+        },
+        {
+          "title": "2026 Dubbed 'Devilish' for Oil Markets",
+          "summary": "2026 has proved 'devilish' for oil markets and 'especially challenging for the humble prognosticators thereof', Macquarie strategists said.",
+          "date": "2026-12-08",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/2026_dubbed_devilish_for_oil_markets-08-dec-2026-185262-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Iran-Linked Gas Tankers Hit in Gulf of Oman",
+          "summary": "Two U.S.-sanctioned tankers linked to Iranian liquefied petroleum gas shipments were attacked in the Gulf of Oman over the weekend.",
+          "date": "2026-12-08",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/iranlinked_gas_tankers_hit_in_gulf_of_oman-08-dec-2026-185259-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Iron Horse completes $1.5bn Anadarko asset sale to Howard Energy",
+          "summary": "Iron Horse Midstream, a portfolio company of Sixth Street, has completed the sale of its Anadarko natural gas gathering and processing assets to midstream energy company Howard Energy Partners (HEP) for $1.54bn.",
+          "date": "2026-12-08",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/iron-horse-anadarko-asset-sale-howard/",
+          "relevant": false
+        },
+        {
+          "title": "SM Energy to sell South Texas assets to BKV for $2bn",
+          "summary": "SM Energy has agreed to sell its remaining South Texas oil and gas assets in the US to a subsidiary of natural gas producer BKV for $2bn in cash.",
+          "date": "2026-12-08",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/sm-energy-sell-south-texas-assets-bkv-2bn/",
+          "relevant": false
+        },
+        {
+          "title": "TotalEnergies May Freeze Three German Offshore Wind Licenses",
+          "summary": "French oil major TotalEnergies might freeze three of its German offshore wind licences and sue the German state over planned regulatory changes, CEO Patrick Pouyanne…",
+          "date": "2026-12-08",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544867-totalenergies-may-freeze-three-german-offshore-wind-licenses",
+          "relevant": false
+        },
+        {
+          "title": "ExxonMobil Weighs Exit from Indonesia's Cepu Oil Block",
+          "summary": "ExxonMobil will divest from Indonesia's Cepu oil and gas block, the chief of the country's upstream regulator, Djoko Siswanto, said on Tuesday.The Cepu block, one…",
+          "date": "2026-12-08",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544862-exxonmobil-weighs-exit-from-indonesia-s-cepu-oil-block",
+          "relevant": false
+        },
+        {
           "title": "Congress Votes to Roll Back California’s Controversial Ship and Harbor Craft Emissions Rules",
           "summary": "The U.S. Congress has voted to overturn federal approvals underpinning two of California’s controversial maritime emissions regulations, handing a major victory to maritime industry groups that have fought the…",
           "date": "2026-12-07",
@@ -5041,14 +5145,6 @@
           "relevant": false
         },
         {
-          "title": "Stop selling on the IMO timeline",
-          "summary": "Equipment makers who built their pitch around an IMO deadline need a new one, and the costs owners already pay are a better place to start. Anna Soboleva, the founder of Nebula, a marketing consultancy, explains. For…",
-          "date": "2026-12-07",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/stop-selling-on-the-imo-timeline/",
-          "relevant": false
-        },
-        {
           "title": "U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime Strike Missile",
           "summary": "U.S. Navy Chief of Naval Operations Adm. Daryl Caudle visited Castelion to review the Blackbeard hypersonic missile for Super Hornets, HIMARS, and USVs. The post U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime…",
           "date": "2026-12-07",
@@ -5062,6 +5158,14 @@
           "date": "2026-12-07",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/baytex-divest-viking-assets-saturn/",
+          "relevant": false
+        },
+        {
+          "title": "Stop selling on the IMO timeline",
+          "summary": "Equipment makers who built their pitch around an IMO deadline need a new one, and the costs owners already pay are a better place to start. Anna Soboleva, the founder of Nebula, a marketing consultancy, explains. For…",
+          "date": "2026-12-07",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/stop-selling-on-the-imo-timeline/",
           "relevant": false
         },
         {
@@ -7857,6 +7961,14 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "Trio Petroleum starts Marlin re-entries, Croverro lines up rig for Rivercourse",
+          "summary": "Trio Petroleum began re-entry operations on the heavy-oil wells it acquired from Marlin Resources in Canada’s Lloydminster region, while partner Croverro Energy prepares to start drilling at Rivercourse in Alberta. The…",
+          "date": "2026-12-07",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/trio-petroleum-starts-marlin-re-entries-croverro-lines-up-rig-for-rivercourse-81432",
+          "relevant": false
+        },
+        {
           "title": "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History",
           "summary": "Mediterranean Shipping Company (MSC) has reportedly acquired the 1,638-TEU container ship Belle Aries, formerly known as Newnew Polar Bear, a vessel with an unusual history that includes multiple voyages along Russia's…",
           "date": "2026-12-07",
@@ -7878,14 +7990,6 @@
           "date": "2026-12-07",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/tgs-expands-west-africa-seismic-campaign-with-new-nigeria-survey/",
-          "relevant": false
-        },
-        {
-          "title": "Trio Petroleum starts Marlin re-entries, Croverro lines up rig for Rivercourse",
-          "summary": "Trio Petroleum began re-entry operations on the heavy-oil wells it acquired from Marlin Resources in Canada’s Lloydminster region, while partner Croverro Energy prepares to start drilling at Rivercourse in Alberta. The…",
-          "date": "2026-12-07",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/trio-petroleum-starts-marlin-re-entries-croverro-lines-up-rig-for-rivercourse-81432",
           "relevant": false
         },
         {
@@ -9009,6 +9113,24 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
+          "title": "DHT swoops on 10 VLCCs in $1.38bn deal with Eastern Pacific",
+          "summary": "New York-listed tanker owner DHT Holdings has struck a blockbuster deal for 10 VLCC newbuilding resales from Idan Ofer’s Eastern Pacific Shipping (EPS), bringing the Singapore-based shipping heavyweight on board as a…",
+          "date": "2026-12-08",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/dht-swoops-on-10-vlccs-in-1-38bn-deal-with-eastern-pacific/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Precious Shipping deepens tanker exposure with $46m deal",
+          "summary": "Thailand’s Precious Shipping is stepping up its diversification into the tanker market with a $45.6m deal for a modern MR product carrier. The Khalid Hashim-led dry bulk owner disclosed in a stock exchange filing that…",
+          "date": "2026-12-08",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/precious-shipping-deepens-tanker-exposure-with-46m-deal/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
           "title": "Ocean Infinity Resumes Search for Missing Malaysia Airlines Flight MH370",
           "summary": "More than 12 years after Malaysia Airlines Flight MH370 disappeared, marine robotics company Ocean Infinity has resumed its search for the missing aircraft in the southern Indian Ocean, according to...",
           "date": "2026-12-07",
@@ -9027,14 +9149,6 @@
           "region": "UAE"
         },
         {
-          "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
-          "summary": "A spate of attacks on tankers in the Middle East is threatening Persian Gulf oil exports as they’ve occurred in a vital trans-shipment hub and also rattled a part of the supply chain dominated by risk-averse shippers.",
-          "date": "2026-12-07",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade/",
-          "relevant": false
-        },
-        {
           "title": "Saudi Cuts All Oil Prices to Asia for Jan 2027",
           "summary": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month.",
           "date": "2026-12-07",
@@ -9042,6 +9156,14 @@
           "source_url": "https://www.rigzone.com/news/wire/saudi_cuts_all_oil_prices_to_asia_for_jan_2027-07-dec-2026-185254-article/?rss=true",
           "relevant": true,
           "region": "KSA"
+        },
+        {
+          "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+          "summary": "A spate of attacks on tankers in the Middle East is threatening Persian Gulf oil exports as they’ve occurred in a vital trans-shipment hub and also rattled a part of the supply chain dominated by risk-averse shippers.",
+          "date": "2026-12-07",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade/",
+          "relevant": false
         },
         {
           "title": "ADNOC's XRG and MidOcean Eye Joint Santos Bid",
