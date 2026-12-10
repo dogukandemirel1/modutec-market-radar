@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T17:50:24Z",
+  "last_updated": "2026-12-10T19:31:50Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -361,19 +361,83 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
-          "title": "COSCO clears out older tanker tonnage",
-          "summary": "Chinese tanker heavyweight COSCO Shipping Energy Transportation (CSET) is moving to offload three smaller tankers as it pushes ahead with a wider overhaul of its fleet. The Shanghai- and Hong Kong-listed owner’s board…",
-          "date": "2026-12-09",
+          "title": "Contships firms up major Chinese feeder order",
+          "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led…",
+          "date": "2026-12-10",
           "source_name": "Splash247",
-          "source_url": "https://splash247.com/cosco-clears-out-older-tanker-tonnage/",
+          "source_url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
           "relevant": false
         },
         {
-          "title": "DryDel breaks into boxships with Hengli newbuild deal",
-          "summary": "Greek dry bulk owner DryDel Shipping is branching out into container shipping, turning to China’s Hengli Shipbuilding for its maiden boxship order. The Costas Delaportas-led company has signed contracts for two 3,200…",
-          "date": "2026-12-09",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/drydel-breaks-into-boxships-with-hengli-newbuild-deal/",
+          "title": "Europe’s MMPC Patrol Corvette Enters Stage 2 Development",
+          "summary": "OCCAR signs Stage 2 contracts with Navantia, Fincantieri, Naval Group, and Hydrus to advance detailed design for Europe’s MMPC patrol corvette. The post Europe’s MMPC Patrol Corvette Enters Stage 2 Development appeared…",
+          "date": "2026-12-10",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/mmpc-patrol-corvette-stage-2-development/",
+          "relevant": false
+        },
+        {
+          "title": "Chevron Awards Contract for New Drilling Campaign in Venezuela",
+          "summary": "SLB announced new contracts from Chevron in Venezuela including a three-year contract supporting the restart of drilling in western Venezuela under the joint venture that operates the Boscan field.",
+          "date": "2026-12-10",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/chevron_awards_contract_for_new_drilling_campaign_in_venezuela-10-dec-2026-185284-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Shell Approves Development of Malaysian Gas Fields",
+          "summary": "Shell and its partners took a positive Final Investment Decision on a cluster of four natural gas fields off the coast of Bintulu, Sarawak on Malaysia's side of Borneo island.",
+          "date": "2026-12-10",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/shell_approves_development_of_malaysian_gas_fields-10-dec-2026-185281-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Offshore drillers Constellation and Foresea agree to merge",
+          "summary": "Constellation Oil Services has agreed to merge with Foresea in an all-share deal set to create what the companies describe as the world’s third-largest floating rig contractor.",
+          "date": "2026-12-10",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/offshore-drillers-constellation-foresea/",
+          "relevant": false
+        },
+        {
+          "title": "Cambodia approves Angkor Resources’ Block VIII drilling tender",
+          "summary": "Angkor Resources has received approval from Cambodia’s Ministry of Mines and Energy for its drilling contractor tender for the Block VIII onshore oil and gas concession in southwest Cambodia.",
+          "date": "2026-12-10",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/cambodia-approves-angkor-block-viii-drilling/",
+          "relevant": false
+        },
+        {
+          "title": "Dutch Government Receives Multiple Offshore Wind Farms Bids",
+          "summary": "The Dutch government said on Thursday it had received 'multiple' bids for permits to develop offshore wind farms in the North Sea.Tenders for two sites with a combined…",
+          "date": "2026-12-10",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544973-dutch-government-receives-multiple-offshore-wind-farms-bids",
+          "relevant": false
+        },
+        {
+          "title": "Wison Secures Lloyd's Register Nod for 100MW Floating Data Centre",
+          "summary": "Wison New Energies has received Approval in Principle (AiP) from Lloyd's Register for its floating power data center concept, designed to support approximately 100…",
+          "date": "2026-12-10",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544954-wison-secures-lloyd-s-register-nod-for-100mw-floating-data-centre",
+          "relevant": false
+        },
+        {
+          "title": "Petrobras' Giant FPSO Reaches Búzios Ahead of 2027 Start-Up (Video)",
+          "summary": "Petrobras' new P-80 floating production, storage and offloading (FPSO) vessel has arrived at the Búzios field in Brazil's Santos Basin pre-salt, ahead of its planned production start in 2027…",
+          "date": "2026-12-10",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544951-petrobras-giant-fpso-reaches-b-zios-ahead-of-2027-start-up-video",
+          "relevant": false
+        },
+        {
+          "title": "Constellation, Foresea to Combine in Major Offshore Drilling Merger",
+          "summary": "Constellation Oil Services and Foresea have agreed to an all-share merger that would create what the companies describe as the world's third-largest offshore floater drilling contractor…",
+          "date": "2026-12-10",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544948-constellation-foresea-to-combine-in-major-offshore-drilling-merger",
           "relevant": false
         },
         {
@@ -414,6 +478,22 @@
           "date": "2026-12-09",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544918-abpmer-to-support-erebus-floating-wind-project-s-next-phase",
+          "relevant": false
+        },
+        {
+          "title": "COSCO clears out older tanker tonnage",
+          "summary": "Chinese tanker heavyweight COSCO Shipping Energy Transportation (CSET) is moving to offload three smaller tankers as it pushes ahead with a wider overhaul of its fleet. The Shanghai- and Hong Kong-listed owner’s board…",
+          "date": "2026-12-09",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/cosco-clears-out-older-tanker-tonnage/",
+          "relevant": false
+        },
+        {
+          "title": "DryDel breaks into boxships with Hengli newbuild deal",
+          "summary": "Greek dry bulk owner DryDel Shipping is branching out into container shipping, turning to China’s Hengli Shipbuilding for its maiden boxship order. The Costas Delaportas-led company has signed contracts for two 3,200…",
+          "date": "2026-12-09",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/drydel-breaks-into-boxships-with-hengli-newbuild-deal/",
           "relevant": false
         },
         {
@@ -5089,6 +5169,30 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+          "summary": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people…",
+          "date": "2026-12-10",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
+          "relevant": false
+        },
+        {
+          "title": "What Does Fed Hike Mean for Energy Markets?",
+          "summary": "Rystad Energy Chief Economist Claudio Galimberti described the implications of the Fed's decision on energy markets as 'nuanced'.",
+          "date": "2026-12-10",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/what_does_fed_hike_mean_for_energy_markets-10-dec-2026-185282-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
+          "summary": "U.S.-based terminal operator SSA Marine has surpassed 3 million twenty-foot equivalent units (TEUs) in annual container throughput at its Manzanillo International Terminal (MIT) in Colón, Panama, setting a new record...",
+          "date": "2026-12-09",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/u-s-terminal-operator-sets-container-throughput-record-at-strategic-panama-port/",
+          "relevant": false
+        },
+        {
           "title": "EnQuest and Ithaca under fire over North Sea well decom failures",
           "summary": "The UK’s North Sea Transition Authority (NSTA) has singled out EnQuest and Ithaca Energy for deteriorating compliance with offshore well decommissioning requirements, with more than 100 wells across the UK sector…",
           "date": "2026-12-09",
@@ -7945,6 +8049,70 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "Navigator and Milaha line up world-first ammonia shipping pool",
+          "summary": "New York-listed Navigator Gas and Qatar’s Milaha are joining forces to build up a fleet of ammonia carriers through secondhand acquisitions and newbuilding orders. The two shipowners have signed a non-binding term sheet…",
+          "date": "2026-12-10",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/navigator-and-milaha-line-up-world-first-ammonia-shipping-pool/",
+          "relevant": false
+        },
+        {
+          "title": "BGP seismic vessel back at work offshore Uruguay",
+          "summary": "US energy major Chevron has kicked off the second season of its 3D seismic acquisition campaign offshore Uruguay, according to its licence partner Sintana Energy. The survey is being carried out by French geoscience…",
+          "date": "2026-12-10",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/bgp-seismic-vessel-back-at-work-offshore-uruguay/",
+          "relevant": false
+        },
+        {
+          "title": "TGS expands Namibia exploration push with new seismic campaign",
+          "summary": "Norwegian seismic specialist TGS has launched a new multi-client 3D seismic survey offshore Namibia in partnership with the country’s national oil company NAMCOR, targeting approximately 10,500 sq km in the Walvis…",
+          "date": "2026-12-10",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/tgs-expands-namibia-exploration-push-with-new-seismic-campaign/",
+          "relevant": false
+        },
+        {
+          "title": "Foresea merging into Constellation to create 12-rig offshore fleet",
+          "summary": "Constellation Oil Services Holding and Foresea Holding agreed to combine in an all-share merger that will create the world’s third-largest offshore floater drilling company, with Foresea merging into Constellation under…",
+          "date": "2026-12-10",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/foresea-merging-into-constellation-to-create-12-rig-offshore-fleet-81460",
+          "relevant": false
+        },
+        {
+          "title": "TGS Launches Seismic Survey Offshore Namibia",
+          "summary": "TGS has launched a new 3D seismic survey covering approximately 10,500 square kilometres in the Walvis Basin offshore Namibia, in partnership with the National Petroleum…",
+          "date": "2026-12-10",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544949-tgs-launches-seismic-survey-offshore-namibia",
+          "relevant": false
+        },
+        {
+          "title": "Valero Completes Houston Refinery Acquisition, Targets 2027 Restart",
+          "summary": "Valero consummated the acquisition of a former refining site on the Houston Ship Channel in Texas from LyondellBasell for $320.5 million.",
+          "date": "2026-12-09",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/valero_completes_houston_refinery_acquisition_targets_2027_restart-09-dec-2026-185275-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "AltaGas and Vopak commit $347.5m to expand LPG exports",
+          "summary": "Vopak and its joint venture partner AltaGas have approved the second optimisation phase of Canada's REEF LPG terminal, known as Opti II.",
+          "date": "2026-12-09",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/altagas-vopak-347m-lpg-exports/",
+          "relevant": false
+        },
+        {
+          "title": "DHT acquires contracts for ten new VLCCs from QCT",
+          "summary": "Crude oil tanker provider DHT has acquired ten companies, each holding contracts to build a very large crude carrier (VLCC), from Quantum Crude Tankers (QCT), an affiliate of Eastern Pacific Shipping (EPS).",
+          "date": "2026-12-09",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/dht-acquires-contracts-ten-new-vlccs-qct/",
+          "relevant": false
+        },
+        {
           "title": "China Merchants plots $750m boxship expansion",
           "summary": "China Merchants Energy Shipping (CMES) is stepping up its container shipping ambitions with plans to invest up to RMB5bn ($749m) in nine newbuildings through its recently acquired subsidiary Antong Holdings. The…",
           "date": "2026-12-09",
@@ -7977,27 +8145,11 @@
           "relevant": false
         },
         {
-          "title": "Valero Completes Houston Refinery Acquisition, Targets 2027 Restart",
-          "summary": "Valero consummated the acquisition of a former refining site on the Houston Ship Channel in Texas from LyondellBasell for $320.5 million.",
-          "date": "2026-12-09",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/valero_completes_houston_refinery_acquisition_targets_2027_restart-09-dec-2026-185275-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "AltaGas and Vopak commit $347.5m to expand LPG exports",
-          "summary": "Vopak and its joint venture partner AltaGas have approved the second optimisation phase of Canada's REEF LPG terminal, known as Opti II.",
-          "date": "2026-12-09",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/altagas-vopak-347m-lpg-exports/",
-          "relevant": false
-        },
-        {
-          "title": "DHT acquires contracts for ten new VLCCs from QCT",
-          "summary": "Crude oil tanker provider DHT has acquired ten companies, each holding contracts to build a very large crude carrier (VLCC), from Quantum Crude Tankers (QCT), an affiliate of Eastern Pacific Shipping (EPS).",
-          "date": "2026-12-09",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/dht-acquires-contracts-ten-new-vlccs-qct/",
+          "title": "Nestor-1 cleared for completion after logs prove 75-m gas column",
+          "summary": "Amplitude Energy and joint venture partner O.G. Energy approved the completion of the Nestor-1 exploration well in Australia’s offshore Otway Basin after wireline logging proved a 75-m gross gas column. The well was…",
+          "date": "2026-12-08",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/nestor-1-cleared-for-completion-after-logs-prove-75-m-gas-column-81437",
           "relevant": false
         },
         {
@@ -8006,14 +8158,6 @@
           "date": "2026-12-08",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/dht-bets-big-on-supertankers-with-10-vlcc-newbuilds/",
-          "relevant": false
-        },
-        {
-          "title": "Nestor-1 cleared for completion after logs prove 75-m gas column",
-          "summary": "Amplitude Energy and joint venture partner O.G. Energy approved the completion of the Nestor-1 exploration well in Australia’s offshore Otway Basin after wireline logging proved a 75-m gross gas column. The well was…",
-          "date": "2026-12-08",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/nestor-1-cleared-for-completion-after-logs-prove-75-m-gas-column-81437",
           "relevant": false
         },
         {
@@ -9145,6 +9289,14 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
+          "title": "USA Invites Oil Traders to Talk Boosting Mideast Flows",
+          "summary": "The U.S. called oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East.",
+          "date": "2026-12-09",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/usa_invites_oil_traders_to_talk_boosting_mideast_flows-09-dec-2026-185270-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "Eastern Pacific moves for $156m LPG carrier double",
           "summary": "Idan Ofer’s Eastern Pacific Shipping (EPS) is moving to renew its midsize gas carrier fleet with a reported $156m newbuilding deal in South Korea. Xclusiv Shipbrokers has identified the Singapore-based shipping…",
           "date": "2026-12-09",
@@ -9152,14 +9304,6 @@
           "source_url": "https://splash247.com/eastern-pacific-moves-for-156m-lpg-carrier-double/",
           "relevant": false,
           "region": "SEA"
-        },
-        {
-          "title": "USA Invites Oil Traders to Talk Boosting Mideast Flows",
-          "summary": "The U.S. is inviting oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East.",
-          "date": "2026-12-09",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/usa_invites_oil_traders_to_talk_boosting_mideast_flows-09-dec-2026-185270-article/?rss=true",
-          "relevant": false
         },
         {
           "title": "Singapore Eyes U.S. Ethanol as Next Alternative Marine Fuel",
@@ -11337,15 +11481,6 @@
           "date": "2026-10-11",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/tanker-war-spreads-across-gulf/",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "UAE Rescues 22 Crew Members After Oil Tanker Catches Fire In Gulf",
-          "summary": "Oct 10 (Reuters) – The United Arab Emirates National Guard said on Saturday it had rescued 22 Asian crew members after a fire broke out aboard an oil tanker in Gulf waters....",
-          "date": "2026-10-10",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/uae-rescues-22-crew-members-after-oil-tanker-catches-fire-in-gulf/",
           "relevant": true,
           "region": "UAE"
         }
