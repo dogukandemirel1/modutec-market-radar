@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T19:31:50Z",
+  "last_updated": "2026-12-11T20:45:02Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -361,11 +361,75 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
+          "summary": "Oil tankers resumed loading crude at Egypt’s Sidi Kerir oil terminal on the Mediterranean, a key port for shipments of Saudi crude to Europe and the Americas that’s been idle since the end of November.",
+          "date": "2026-12-11",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
+          "relevant": false
+        },
+        {
+          "title": "Norway Maps Huge Seabed Copper Resources, But Mining Questions Remain",
+          "summary": "Norway’s continental shelf could hold an estimated 141.5 million metric tons of copper in seabed sulfide deposits, according to a new government assessment that strengthens the geological case for deep-sea...",
+          "date": "2026-12-11",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/norway-maps-huge-seabed-copper-resources-but-mining-questions-remain/",
+          "relevant": false
+        },
+        {
           "title": "Contships firms up major Chinese feeder order",
           "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led…",
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
+          "relevant": false
+        },
+        {
+          "title": "Cambodia approves tender for five-well onshore exploration campaign",
+          "summary": "Cambodia’s Ministry of Mines and Energy approved a drilling contractor tender for EnerCam Resources’ multi-well onshore exploration campaign in southwest Cambodia. EnerCam, a wholly owned subsidiary of Angkor Resources…",
+          "date": "2026-12-11",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/cambodia-approves-tender-for-five-well-onshore-exploration-campaign-81462",
+          "relevant": false
+        },
+        {
+          "title": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
+          "summary": "MBDA and France's DGA signed a contract to develop and produce the NCM Mk2 (MdCN Mk2) naval cruise missile, with deliveries starting in 2030. The post France Launches NCM Mk2 Naval Cruise Missile Program with MBDA…",
+          "date": "2026-12-11",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/",
+          "relevant": false
+        },
+        {
+          "title": "TotalEnergies, Kumul Bag 15-Year LNG Deal to Supply Marubeni",
+          "summary": "The deal brings Papua LNG closer to a Final Investment Decision 'in the coming weeks', TotalEnergies' Mansur Zhakupov said.",
+          "date": "2026-12-11",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/totalenergies_kumul_bag_15year_lng_deal_to_supply_marubeni-11-dec-2026-185299-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Loading Resumes at Key Med Port for Saudi Crude",
+          "summary": "Oil tankers resumed loading crude at Egypt's Sidi Kerir oil terminal on the Mediterranean.",
+          "date": "2026-12-11",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/loading_resumes_at_key_med_port_for_saudi_crude-11-dec-2026-185296-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "North Sea Ministers Move to Align Offshore Wind Plans Amid Delivery Concerns",
+          "summary": "North Sea energy ministers have backed closer coordination of offshore wind tenders and project commissioning schedules, as a new monitoring report found that almost…",
+          "date": "2026-12-11",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544990-north-sea-ministers-move-to-align-offshore-wind-plans-amid-delivery-concerns",
+          "relevant": false
+        },
+        {
+          "title": "Aker Solutions Inks Five-Year Offshore Services Deal with Shell off Brunei",
+          "summary": "Aker Solutions has signed a five-year contract with Brunei Shell Petroleum (BSP) for maintenance, turnaround and construction services on the company's offshore assets in Brunei…",
+          "date": "2026-12-11",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544988-aker-solutions-inks-five-year-offshore-services-deal-with-shell-off-brunei",
           "relevant": false
         },
         {
@@ -406,6 +470,14 @@
           "date": "2026-12-10",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/cambodia-approves-angkor-block-viii-drilling/",
+          "relevant": false
+        },
+        {
+          "title": "Leidos to supply over 40 Sea Dart underwater drones to US Navy",
+          "summary": "Leidos has secured contracts to supply over 40 Sea Dart uncrewed undersea vehicles (UUVs) to the US Navy, including a $22m order from the Defense Logistics Agency. The post Leidos to supply over 40 Sea Dart underwater…",
+          "date": "2026-12-10",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/leidos-us-navy-sea-dart/",
           "relevant": false
         },
         {
@@ -521,22 +593,6 @@
           "relevant": false
         },
         {
-          "title": "Petrobras expands Weatherford’s subsea intervention contract in Brazil",
-          "summary": "Weatherford secured an amendment to its existing contract with Petrobras that expands the company’s subsea intervention work in Brazil. The amendment adds simplified 10,000-psi intervention systems to Weatherford’s…",
-          "date": "2026-12-08",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/petrobras-expands-weatherfords-subsea-intervention-contract-in-brazil-81439",
-          "relevant": false
-        },
-        {
-          "title": "SLB to support planned drilling restart at Petroboscán in Venezuela",
-          "summary": "SLB secured new and extended well construction contracts covering planned drilling by Chevron’s joint ventures at three assets in Venezuela. The awards include a new three-year contract for the planned restart of…",
-          "date": "2026-12-08",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/slb-to-support-planned-drilling-restart-at-petroboscan-in-venezuela-81434",
-          "relevant": false
-        },
-        {
           "title": "Saab wins $292m contract to sustain US Marine Corps training systems",
           "summary": "DoW has awarded Saab a contract valued at $291.65m for lifecycle sustainment of the US Marine Corps' FoFTS-Next programme. The post Saab wins $292m contract to sustain US Marine Corps training systems appeared first on…",
           "date": "2026-12-08",
@@ -550,6 +606,22 @@
           "date": "2026-12-08",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/istec-services-awarded-royal-navy-weapon-mount-support-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Petrobras expands Weatherford’s subsea intervention contract in Brazil",
+          "summary": "Weatherford secured an amendment to its existing contract with Petrobras that expands the company’s subsea intervention work in Brazil. The amendment adds simplified 10,000-psi intervention systems to Weatherford’s…",
+          "date": "2026-12-08",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/petrobras-expands-weatherfords-subsea-intervention-contract-in-brazil-81439",
+          "relevant": false
+        },
+        {
+          "title": "SLB to support planned drilling restart at Petroboscán in Venezuela",
+          "summary": "SLB secured new and extended well construction contracts covering planned drilling by Chevron’s joint ventures at three assets in Venezuela. The awards include a new three-year contract for the planned restart of…",
+          "date": "2026-12-08",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/slb-to-support-planned-drilling-restart-at-petroboscan-in-venezuela-81434",
           "relevant": false
         },
         {
@@ -5169,11 +5241,19 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
-          "title": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
-          "summary": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people…",
-          "date": "2026-12-10",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
+          "title": "Splash Ports latest: Europe prepares for military mobilisation",
+          "summary": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by…",
+          "date": "2026-12-11",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/",
+          "relevant": false
+        },
+        {
+          "title": "Reach Subsea Secures Dutch, Danish Approvals for Uncrewed Offshore Vessel",
+          "summary": "Reach Subsea has secured regulatory approvals from maritime authorities in the Netherlands and Denmark for its uncrewed vessel Reach Remote 1, expanding the countries…",
+          "date": "2026-12-11",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544995-reach-subsea-secures-dutch-danish-approvals-for-uncrewed-offshore-vessel",
           "relevant": false
         },
         {
@@ -5182,6 +5262,22 @@
           "date": "2026-12-10",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/what_does_fed_hike_mean_for_energy_markets-10-dec-2026-185282-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Kongsberg teams with Vard and Fincantieri on Norwegian, export vessels",
+          "summary": "Kongsberg has announced two new partnership agreements aimed at expanding its role in the production and integration of naval vessels for both national and international markets. The post Kongsberg teams with Vard and…",
+          "date": "2026-12-10",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/kongsberg-vard-fincantieri-norway/",
+          "relevant": false
+        },
+        {
+          "title": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+          "summary": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people…",
+          "date": "2026-12-10",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
           "relevant": false
         },
         {
@@ -8031,14 +8127,6 @@
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/sweden-releases-sanctioned-russian-shadow-fleet-tanker-after-seven-month-detention/",
           "relevant": false
-        },
-        {
-          "title": "US Says It Disabled Cargo Vessel Trying To Run Iran Blockade",
-          "summary": "Oct 10 (Reuters) – The US military said on Saturday it had disabled a commercial cargo vessel in the Gulf of Oman after the ship’s crew ignored warnings and attempted to run...",
-          "date": "2026-10-11",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/us-says-it-disabled-cargo-vessel-trying-to-run-iran-blockade/",
-          "relevant": false
         }
       ]
     },
@@ -8048,6 +8136,22 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "TGS Adds Offshore Wind Survey for Ramform Vanguard Seismic Vessel",
+          "summary": "TGS secured an offshore wind site characterization contract in Europe for its Ramform Vanguard seismic vessel, with an acquisition campaign scheduled to begin in early August 2026…",
+          "date": "2026-12-11",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/544985-tgs-adds-offshore-wind-survey-for-ramform-vanguard-seismic-vessel",
+          "relevant": false
+        },
+        {
+          "title": "Foresea merging into Constellation to create 12-rig offshore fleet",
+          "summary": "Constellation Oil Services Holding and Foresea Holding agreed to combine in an all-share merger that will create the world’s third-largest offshore floater drilling company, with Foresea merging into Constellation under…",
+          "date": "2026-12-10",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/foresea-merging-into-constellation-to-create-12-rig-offshore-fleet-81460",
+          "relevant": false
+        },
         {
           "title": "Navigator and Milaha line up world-first ammonia shipping pool",
           "summary": "New York-listed Navigator Gas and Qatar’s Milaha are joining forces to build up a fleet of ammonia carriers through secondhand acquisitions and newbuilding orders. The two shipowners have signed a non-binding term sheet…",
@@ -8073,14 +8177,6 @@
           "relevant": false
         },
         {
-          "title": "Foresea merging into Constellation to create 12-rig offshore fleet",
-          "summary": "Constellation Oil Services Holding and Foresea Holding agreed to combine in an all-share merger that will create the world’s third-largest offshore floater drilling company, with Foresea merging into Constellation under…",
-          "date": "2026-12-10",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/foresea-merging-into-constellation-to-create-12-rig-offshore-fleet-81460",
-          "relevant": false
-        },
-        {
           "title": "TGS Launches Seismic Survey Offshore Namibia",
           "summary": "TGS has launched a new 3D seismic survey covering approximately 10,500 square kilometres in the Walvis Basin offshore Namibia, in partnership with the National Petroleum…",
           "date": "2026-12-10",
@@ -8089,19 +8185,19 @@
           "relevant": false
         },
         {
-          "title": "Valero Completes Houston Refinery Acquisition, Targets 2027 Restart",
-          "summary": "Valero consummated the acquisition of a former refining site on the Houston Ship Channel in Texas from LyondellBasell for $320.5 million.",
-          "date": "2026-12-09",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/valero_completes_houston_refinery_acquisition_targets_2027_restart-09-dec-2026-185275-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "AltaGas and Vopak commit $347.5m to expand LPG exports",
           "summary": "Vopak and its joint venture partner AltaGas have approved the second optimisation phase of Canada's REEF LPG terminal, known as Opti II.",
           "date": "2026-12-09",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/altagas-vopak-347m-lpg-exports/",
+          "relevant": false
+        },
+        {
+          "title": "Valero Completes Houston Refinery Acquisition, Targets 2027 Restart",
+          "summary": "Valero consummated the acquisition of a former refining site on the Houston Ship Channel in Texas from LyondellBasell for $320.5 million.",
+          "date": "2026-12-09",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/valero_completes_houston_refinery_acquisition_targets_2027_restart-09-dec-2026-185275-article/?rss=true",
           "relevant": false
         },
         {
@@ -9288,6 +9384,23 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Japanese consortium strikes deal to buy BW Epic Kosan",
+          "summary": "Japanese trading house Itochu is leading a four-company consortium taking over Singapore-based gas carrier giant BW Epic Kosan from shareholders including Andreas Sohmen-Pao’s BW Group and Denmark’s J. Lauritzen. Itochu…",
+          "date": "2026-12-11",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/japanese-consortium-strikes-deal-to-buy-bw-epic-kosan/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
+          "summary": "The global oil and gas industry gained an estimated $1 trillion cash-flow windfall in 2026 as the Middle East conflict drove up prices, while disruptions to Gulf exports exposed the...",
+          "date": "2026-12-10",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/oil-and-gas-reaps-1-trillion-windfall-as-gulf-disruption-forces-supply-route-rethink/",
+          "relevant": false
+        },
         {
           "title": "USA Invites Oil Traders to Talk Boosting Mideast Flows",
           "summary": "The U.S. called oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East.",
@@ -11465,24 +11578,6 @@
           "source_url": "https://splash247.com/yangzijiang-maritime-adds-kamsarmax-bulkers-to-newbuild-spree/",
           "relevant": false,
           "region": "SEA"
-        },
-        {
-          "title": "Iran Says US Response To Its Proposal To Reopen Hormuz Was ‘Insufficient’",
-          "summary": "DUBAI, Oct 11 (Reuters) – The United States’ response to Iran’s seven conditions in a proposal to reopen the strategic Strait of Hormuz was “insufficient”, Iran’s security chief, Mohsen Rezaei, was quoted by state...",
-          "date": "2026-10-11",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/iran-says-us-response-to-its-proposal-to-reopen-hormuz-was-insufficient/",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "Tanker war spreads across Gulf",
-          "summary": "Attacks on commercial shipping are spreading deeper into the Gulf as Iran widens its campaign beyond Hormuz, with a fully laden VLCC struck off the UAE and another tanker hit in the strait over the weekend. The…",
-          "date": "2026-10-11",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/tanker-war-spreads-across-gulf/",
-          "relevant": true,
-          "region": "UAE"
         }
       ]
     }
