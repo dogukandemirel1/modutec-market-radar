@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T19:30:20Z",
+  "last_updated": "2026-12-13T18:59:10Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -361,6 +361,14 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Hawaiian Electric Gets Up To $3B DOE Infrastructure Loan",
+          "summary": "The U.S. DOE announced a conditional loan of up to $3 billion for Hawaiian Electric to repower the Waiau plant and pursue other infrastructure projects.",
+          "date": "2026-12-13",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/hawaiian_electric_gets_up_to_3b_doe_infrastructure_loan-13-dec-2026-185294-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
           "summary": "Oil tankers resumed loading crude at Egypt’s Sidi Kerir oil terminal on the Mediterranean, a key port for shipments of Saudi crude to Europe and the Americas that’s been idle since the end of November.",
           "date": "2026-12-11",
@@ -374,14 +382,6 @@
           "date": "2026-12-11",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/norway-maps-huge-seabed-copper-resources-but-mining-questions-remain/",
-          "relevant": false
-        },
-        {
-          "title": "Contships firms up major Chinese feeder order",
-          "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led…",
-          "date": "2026-12-11",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
           "relevant": false
         },
         {
@@ -430,6 +430,14 @@
           "date": "2026-12-11",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544988-aker-solutions-inks-five-year-offshore-services-deal-with-shell-off-brunei",
+          "relevant": false
+        },
+        {
+          "title": "Contships firms up major Chinese feeder order",
+          "summary": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led…",
+          "date": "2026-12-11",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
           "relevant": false
         },
         {
@@ -4999,126 +5007,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/the-floating-container-platform-turning-heads/",
           "relevant": false
-        },
-        {
-          "title": "TotalEnergies orders French tubular solutions for gas field in Azerbaijan",
-          "summary": "France’s energy giant TotalEnergies has awarded compatriot Vallourec a contract to deliver over 16,000 tons of tubular products for a gas field...",
-          "date": "2026-10-13",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/13/totalenergies-orders-french-tubular-solutions-for-gas-field-in-azerbaijan",
-          "relevant": false
-        },
-        {
-          "title": "North Sea operator appoints DOF for subsea decommissioning",
-          "summary": "Norway's DOF Group has been awarded a contract it describes as significant to deliver a subsea decommissioning campaign for a North Sea operator....",
-          "date": "2026-10-13",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/13/north-sea-operator-appoints-dof-for-subsea-decommissioning",
-          "relevant": false
-        },
-        {
-          "title": "Seadrill scores big with new rig awards in Asia, Africa, and US Gulf",
-          "summary": "Seadrill has secured a sweeping slate of rig deals and extensions, pushing its contracted 2027 drillship capacity past the 85% mark.",
-          "date": "2026-10-13",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/13/seadrill-scores-big-with-new-rig-awards-in-asia-africa-and-us-gulf",
-          "relevant": false
-        },
-        {
-          "title": "Sweden Formalizes Interim Submarine Training and Södermanland Lease for Poland",
-          "summary": "Poland and Sweden have finalized formal contracts for Polish submarine crew training and the lease of the interim A17-class boat HMS Södermanland, paving the way for the future delivery of Saab A26 submarines. The post…",
-          "date": "2026-10-13",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/sweden-formalizes-interim-submarine-training-and-sodermanland-lease-for-poland/",
-          "relevant": false
-        },
-        {
-          "title": "TotalEnergies taps Vallourec for 16,000 tons of tubulars in the Caspian Sea",
-          "summary": "TotalEnergies awarded Vallourec a contract to supply oil country tubular goods (OCTG) and line pipe for the Absheron gas field in the Azerbaijani sector of the Caspian Sea. The package totals more than 16,000 tons of…",
-          "date": "2026-10-13",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/totalenergies-taps-vallourec-for-16000-tons-of-tubulars-in-the-caspian-sea-80323",
-          "relevant": false
-        },
-        {
-          "title": "Equinor Bags New Contract to Supply Dutch with Norwegian Gas",
-          "summary": "Equinor and Eneco have now signed three agreements this year for gas supply to the Netherlands and Germany.",
-          "date": "2026-10-13",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/equinor_bags_new_contract_to_supply_dutch_with_norwegian_gas-13-oct-2026-184840-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Technip Energies wins EPC contract for HPCL Mumbai refinery upgrade",
-          "summary": "Technip Energies has secured an engineering, procurement and construction (EPC) contract from Hindustan Petroleum Corporation Limited (HPCL) for a refinery upgrade programme at its Mumbai facility in the Indian state of…",
-          "date": "2026-10-13",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/technip-epc-contract-hpcl-refinery/",
-          "relevant": false
-        },
-        {
-          "title": "IWS Fleet Hires Kongsberg Maritime to Equip Four CSOV Newbuilds",
-          "summary": "Kongsberg Maritime has secured a contract with IWS Fleet, a subsidiary of Integrated Wind Solutions (IWS), to provide vessel design and integrated technology systems…",
-          "date": "2026-10-13",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543636-iws-fleet-hires-kongsberg-maritime-to-equip-four-csov-newbuilds",
-          "relevant": false
-        },
-        {
-          "title": "TotalEnergies Picks Vallourec’s Tubular Solutions for Caspian Gas Field",
-          "summary": "Vallourec has been awarded a contract by TotalEnergies to supply more than 16,000 tonnes of tubular products for the development of the Absheron gas field in Azerbaijan's sector of the Caspian Sea…",
-          "date": "2026-10-13",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543632-totalenergies-picks-vallourec-s-tubular-solutions-for-caspian-gas-field",
-          "relevant": false
-        },
-        {
-          "title": "Pertamina and Medco take slices of Eni’s Indonesia offshore assets",
-          "summary": "Italian giant Eni has agreed to sell 10% interests in seven offshore production sharing contracts in Indonesia to Pertamina and MedcoEnergi as it reshapes its portfolio after creating its Searah joint venture with…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/pertamina-and-medco-take-slices-of-enis-indonesia-offshore-assets/",
-          "relevant": false
-        },
-        {
-          "title": "Bluecore takes nuclear barge plan beyond the drawing board",
-          "summary": "US maritime nuclear startup Bluecore Energy has secured low-enriched uranium for its first floating power system as it moves ahead simultaneously with fuel, regulatory and class work. The Long Beach-based company has…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/bluecore-takes-nuclear-barge-plan-beyond-the-drawing-board/",
-          "relevant": false
-        },
-        {
-          "title": "Global Ship Lease locks in $1bn loan for boxship spree",
-          "summary": "New York-listed containership owner Global Ship Lease (GSL) has secured a $1bn syndicated loan facility to finance its expanding newbuilding programme. The George Youroukos-led company said the seven-year facility…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/global-ship-lease-locks-in-1bn-loan-for-boxship-spree/",
-          "relevant": false
-        },
-        {
-          "title": "Washington teams up with ABS to accelerate nuclear shipping",
-          "summary": "The US Department of Energy (DOE) has joined forces with classification society ABS to accelerate the development of commercial nuclear-powered shipping and floating power plants. The agreement with DOE’s Office of…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/washington-teams-up-with-abs-to-accelerate-nuclear-shipping/",
-          "relevant": false
-        },
-        {
-          "title": "Indonesia award leads new batch of Seadrill contracts",
-          "summary": "Offshore rig owner Seadrill announced contract awards and extensions for three drillships and one semisubmersible unit. The New York-listed rig owner said its 2015-built drillship, West Carina, was awarded a contract in…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/indonesia-award-leads-new-batch-of-seadrill-contracts/",
-          "relevant": false
-        },
-        {
-          "title": "DOF lands North Sea decom contract",
-          "summary": "Norwegian offshore vessel owner DOF has won a contract with a North Sea operator to carry out a subsea decommissioning campaign. The contract scope includes project management, engineering, offshore execution, and…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/dof-lands-north-sea-decom-contract/",
-          "relevant": false
         }
       ]
     },
@@ -5129,11 +5017,11 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
-          "title": "Splash Ports latest: Europe prepares for military mobilisation",
-          "summary": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by…",
-          "date": "2026-12-11",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/",
+          "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
+          "summary": "By Ruth Liao Dec 13, 2026 (Bloomberg) –America’s fast-growing space industry has a new fuel — and will need an entirely new supply chain to make it work. Rockets from SpaceX and...",
+          "date": "2026-12-13",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
           "relevant": false
         },
         {
@@ -5142,6 +5030,14 @@
           "date": "2026-12-11",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544995-reach-subsea-secures-dutch-danish-approvals-for-uncrewed-offshore-vessel",
+          "relevant": false
+        },
+        {
+          "title": "Splash Ports latest: Europe prepares for military mobilisation",
+          "summary": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by…",
+          "date": "2026-12-11",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/",
           "relevant": false
         },
         {
@@ -7935,54 +7831,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/hormuz-shock-briefly-makes-biofuel-the-cheapest-bunker-option/",
           "relevant": false
-        },
-        {
-          "title": "Port of Los Angeles Sets All-Time Cargo Record as Imports Surge",
-          "summary": "The Port of Los Angeles handled a record 1,042,652 twenty-foot equivalent units (TEUs) in September, marking the busiest month in its 118-year history as strong consumer demand and shifting global...",
-          "date": "2026-10-13",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/port-of-los-angeles-sets-all-time-cargo-record-as-imports-surge/",
-          "relevant": false
-        },
-        {
-          "title": "Saudi Arabia Strikes Houthi Targets as Red Sea War Escalates",
-          "summary": "Yemen's Iran-allied Houthis said Saudi Arabia was attacking the Yemeni capital Sanaa on Tuesday after a Saudi-led coalition warned civilians to stay away from an oil depot on the city's outskirts, part of a rapidly…",
-          "date": "2026-10-13",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/saudi-arabia-strikes-houthi-targets-as-red-sea-war-escalates/",
-          "relevant": true
-        },
-        {
-          "title": "France Seizes Another ‘Shadow Fleet’ Tanker; Russia Decries ‘Piracy’",
-          "summary": "France's military was taking a tanker suspected to be part of Russia's \"shadow fleet\" skirting Western sanctions to Reunion island on Tuesday in what Moscow called another act of \"piracy.\"",
-          "date": "2026-10-13",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/france-seizes-another-shadow-fleet-tanker-russia-decries-piracy/",
-          "relevant": false
-        },
-        {
-          "title": "South Korean President Hails Arctic Container Shipping Trial, but Commercial and Sanctions Questions Remain",
-          "summary": "South Korean President Lee Jae Myung welcomed the PanStar Acro and its crew home on Tuesday after the container ship completed the country’s first round-trip commercial trial through the Arctic to Europe, hailing the…",
-          "date": "2026-10-13",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/south-korean-president-hails-arctic-container-shipping-trial-but-commercial-and-sanctions-questions-remain/",
-          "relevant": false
-        },
-        {
-          "title": "Sweden frees sanctioned tanker after seven months",
-          "summary": "Swedish authorities have cleared an EU-sanctioned product tanker to leave the country after nearly seven months at anchor following an investigation into its registration and seaworthiness. The Swedish Transport Agency…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/sweden-frees-sanctioned-tanker-after-seven-months/",
-          "relevant": false
-        },
-        {
-          "title": "Europe’s shore power deadline is racing ahead of the grid",
-          "summary": "Two EU regulations will require ports to provide shore power and ships to use it from 2030. But with grid upgrades taking up to a decade, the infrastructure needed to meet the deadline is struggling to keep pace. Alex…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/europes-shore-power-deadline-is-racing-ahead-of-the-grid/",
-          "relevant": false
         }
       ]
     },
@@ -9183,30 +9031,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/cbed-expands-fleet-with-seaway-7-csov/",
           "relevant": false
-        },
-        {
-          "title": "Afentra partners send Borr Grid rig to Impala-2 ahead of Pacassa SW sidetrack",
-          "summary": "The Block 3/05 joint venture offshore Angola agreed to send the Borr Grid jackup straight to the Impala-2 development well, with the rig returning to the Pacassa SW sidetrack once Impala-2 is complete. The revised…",
-          "date": "2026-10-13",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/afentra-partners-send-borr-grid-rig-to-impala-2-ahead-of-pacassa-sw-sidetrack-80327",
-          "relevant": false
-        },
-        {
-          "title": "CIP Joins EDF-Led Five Estuaries Offshore Wind Development",
-          "summary": "Copenhagen Infrastructure Partners (CIP) has acquired a 25% stake in the 1.1 GW Five Estuaries offshore wind farm project in the UK from a Macquarie-led consortium…",
-          "date": "2026-10-13",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543640-cip-joins-edf-led-five-estuaries-offshore-wind-development",
-          "relevant": false
-        },
-        {
-          "title": "TGS expands frontier basin data coverage offshore Brazil",
-          "summary": "Oslo-listed seismic specialist TGS, in joint venture with SLB, has announced the Pelotas Sul Phase 2 multi-client 3D survey offshore southern Brazil. The survey will cover about 11,200 sq km, and a Ramform Titan-class…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/tgs-expands-frontier-basin-data-coverage-offshore-brazil/",
-          "relevant": false
         }
       ]
     },
@@ -9216,6 +9040,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz",
+          "summary": "DUBAI, Dec 13 (Reuters) – Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran’s Revolutionary Guards navy said in two separate statements,...",
+          "date": "2026-12-13",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+          "relevant": true,
+          "region": "UAE"
+        },
         {
           "title": "Japanese consortium strikes deal to buy BW Epic Kosan",
           "summary": "Japanese trading house Itochu is leading a four-company consortium taking over Singapore-based gas carrier giant BW Epic Kosan from shareholders including Andreas Sohmen-Pao’s BW Group and Denmark’s J. Lauritzen. Itochu…",
@@ -11230,123 +11063,6 @@
           "source_url": "https://splash247.com/indias-aegis-takes-over-dubai-tanker-and-logistics-group-tristar/",
           "relevant": true,
           "region": "UAE"
-        },
-        {
-          "title": "Murphy Oil notches dual exploration wins in West Africa and Asia alongside Vietnam and US Gulf start-ups",
-          "summary": "Murphy Oil has paired exploration and appraisal successes with new projects being put into production mode.",
-          "date": "2026-10-13",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/13/murphy-oil-notches-dual-exploration-wins-in-west-africa-and-asia-alongside-vietnam-and-us-gulf-start-ups",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "2002-built jack-up comes to Asian yard for MOPU conversion ahead of gas field deployment",
-          "summary": "A 24-year-old jack-up will undergo a rig-to-MOPU conversion before it embarks on its upcoming job at a gas development in Southeast Asia.",
-          "date": "2026-10-13",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/13/2002-built-jack-up-comes-to-asian-yard-for-mopu-conversion-ahead-of-gas-field-deployment",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Saudis Tell OPEC That Oil Output Recovered from 3 Decade Low",
-          "summary": "Saudi Arabia reported to OPEC that its crude production jumped by a third last month.",
-          "date": "2026-10-13",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/saudis_tell_opec_that_oil_output_recovered_from_3_decade_low-13-oct-2026-184837-article/?rss=true",
-          "relevant": true,
-          "region": "KSA"
-        },
-        {
-          "title": "Seadrill adds work for four rigs across Indonesia, Malaysia, Angola, US Gulf",
-          "summary": "Seadrill secured a contract in Indonesia for its West Carina drillship with an undisclosed operator. The firm term is estimated at 880 days, with priced options for up to 880 more. The program is expected to start in…",
-          "date": "2026-10-13",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/seadrill-adds-work-for-four-rigs-across-indonesia-malaysia-angola-us-gulf-80329",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Murphy Announces New Startups, Exploration Success",
-          "summary": "Murphy Oil began production at two projects in the United States Gulf of America and Vietnam, as well as made another discovery in the Southeast Asian country and successfully appraised an Ivorian discovery.",
-          "date": "2026-10-13",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/murphy_announces_new_startups_exploration_success-13-oct-2026-184835-article/?rss=true",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Murphy Oil confirms oil pay in Côte d’Ivoire and Vietnam wells",
-          "summary": "US-based energy company Murphy Oil has disclosed a series of operational advances spanning offshore Côte d'Ivoire, Vietnam and the US Gulf of Mexico.",
-          "date": "2026-10-13",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/murphy-oil-pay-cote-divoire-vietnam-wells/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Seadrill Secures Offshore Drilling Deals Across Four Countries",
-          "summary": "Offshore drilling contractor Seadrill has secured new drilling contracts and extensions covering four rigs offshore Indonesia, Malaysia, Angola and in the U.S. Gulf…",
-          "date": "2026-10-13",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543633-seadrill-secures-offshore-drilling-deals-across-four-countries",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Seadrill secures deepwater rig awards across four markets",
-          "summary": "Offshore drilling contractor Seadrill has secured a series of contract awards and extensions for its deepwater fleet in Indonesia, Malaysia, Angola, and the US Gulf of Mexico.",
-          "date": "2026-10-13",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/seadrill-deepwater-rig-awards-four-markets/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Jack-Up Rig Arrives in Indonesia for Conrad Asia Energy's MOPU Conversion",
-          "summary": "Conrad Asia Energy has confirmed the arrival of the Valaris 104 jack-up rig at PaxOcean's shipyard in Batam in Indonesia, where it will be converted into a mobile…",
-          "date": "2026-10-13",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543630-jack-up-rig-arrives-in-indonesia-for-conrad-asia-energy-s-mopu-conversion",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Murphy Oil Finds More Oil Offshore Vietnam, Côte d'Ivoire",
-          "summary": "Murphy Oil Corporation has reported a successful appraisal well offshore Côte d'Ivoire and an oil discovery offshore Vietnam, alongside the start of production from…",
-          "date": "2026-10-13",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543628-murphy-oil-finds-more-oil-offshore-vietnam-c-te-d-ivoire",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Emarat Maritime piles six more tankers onto China orderbook",
-          "summary": "Dubai-based Emarat Maritime has added another six tanker newbuildings to its rapidly expanding fleet, lining up a series of 74,000 dwt LR1 product carriers in China. The company’s own fleet register now lists six LR1…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/emarat-maritime-piles-six-more-tankers-onto-china-orderbook/",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "Lianson Fleet snaps up third ultramax",
-          "summary": "Malaysia’s Lianson Fleet Group (LFG) has added a third ultramax bulker, paying $23m (RM93.9m) for a 2013-built Japanese vessel as it continues to expand beyond its traditional offshore support vessel business. The Bursa…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/lianson-fleet-snaps-up-third-ultramax/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Splash Cruise launches with a fresh take on the global cruise business",
-          "summary": "SINGAPORE, 14 October 2026 – Splash Maritime Group has officially launched Splash Cruise, a new international news platform dedicated to the business of cruise shipping, bringing the editorial approach that has made…",
-          "date": "2026-10-13",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/splash-cruise-launches-with-a-fresh-take-on-the-global-cruise-business/",
-          "relevant": false,
-          "region": "SEA"
         }
       ]
     }
