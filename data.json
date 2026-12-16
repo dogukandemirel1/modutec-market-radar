@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T00:15:07Z",
+  "last_updated": "2026-12-16T15:18:22Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -361,11 +361,35 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
-          "title": "Eidesvik lands triple vessel deal with Aker BP",
-          "summary": "Norwegian offshore vessel owner Eidesvik Offshore has strengthened its contract backlog with a trio of deals with compatriot oil and gas player Aker BP, covering two platform supply vessels (PSVs) and a vessel currently…",
-          "date": "2026-12-15",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/eidesvik-bolsters-offshore-wind-backlog/",
+          "title": "Norway Awards Contract for Two New Naval Training Vessels",
+          "summary": "Norway awards Finnish shipbuilder Kewatec a NOK 120 million contract for two new naval training vessels, with options for two more. The post Norway Awards Contract for Two New Naval Training Vessels appeared first on…",
+          "date": "2026-12-16",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/norway-navy-training-vessels-contract/",
+          "relevant": false
+        },
+        {
+          "title": "McDermott wins early activities scope for Argentina LNG NGL plant",
+          "summary": "McDermott has won a contract covering initial work on an NGL facility in Argentina's Río Negro Province, linked to the wider Argentina LNG Project.",
+          "date": "2026-12-16",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/mcdermott-argentina-lng-ngl-plant/",
+          "relevant": false
+        },
+        {
+          "title": "ExxonMobil awards Longtail umbilical contract to SLB OneSubsea",
+          "summary": "ExxonMobil Guyana Limited (EMGL) has selected SLB OneSubsea to supply umbilical systems for the Longtail development offshore Guyana.",
+          "date": "2026-12-16",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/exxonmobil-longtail-umbilical-contract-slb-onesubsea/",
+          "relevant": false
+        },
+        {
+          "title": "McDermott Lands Early Works Deal for Argentina LNG Project",
+          "summary": "McDermott has secured a contract for early engineering and procurement activities on a natural gas liquids (NGL) plant in Argentina's Río Negro Province, part of…",
+          "date": "2026-12-16",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545122-mcdermott-lands-early-works-deal-for-argentina-lng-project",
           "relevant": false
         },
         {
@@ -401,11 +425,27 @@
           "relevant": false
         },
         {
+          "title": "Rolls-Royce nets $771m contract to expand Derby nuclear reactor site",
+          "summary": "Rolls-Royce Submarines has been awarded a £600m ($771m) contract to develop four new manufacturing facilities at its Raynesway site in Derby, supporting reactor production for future UK and Australian submarines. The…",
+          "date": "2026-12-15",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/rolls-royce-uk-submarine-contracts/",
+          "relevant": false
+        },
+        {
           "title": "Eidesvik Puts Viking Wind Power on Course for New Aker BP Job",
           "summary": "Norwegian offshore vessel owner Eidesvik Offshore has secured a contract with Aker BP for its Viking Wind Power vessel, with an expected minimum duration of 30 months and options for extension…",
           "date": "2026-12-15",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/545086-eidesvik-puts-viking-wind-power-on-course-for-new-aker-bp-job",
+          "relevant": false
+        },
+        {
+          "title": "Eidesvik lands triple vessel deal with Aker BP",
+          "summary": "Norwegian offshore vessel owner Eidesvik Offshore has strengthened its contract backlog with a trio of deals with compatriot oil and gas player Aker BP, covering two platform supply vessels (PSVs) and a vessel currently…",
+          "date": "2026-12-15",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/eidesvik-bolsters-offshore-wind-backlog/",
           "relevant": false
         },
         {
@@ -433,22 +473,6 @@
           "relevant": false
         },
         {
-          "title": "AGR to manage Kuda Tasi and Jahal development drilling offshore Timor-Leste",
-          "summary": "Finder Energy awarded AGR a contract to provide well engineering management services for the Kuda Tasi and Jahal development drilling and completion campaign offshore Timor-Leste. AGR will deliver integrated well…",
-          "date": "2026-12-14",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/agr-to-manage-kuda-tasi-and-jahal-development-drilling-offshore-timor-leste-81473",
-          "relevant": false
-        },
-        {
-          "title": "Aker Solutions wins five-year Brunei brownfield contract",
-          "summary": "Aker Solutions has won a five-year maintenance, turnaround and construction services contract from Brunei Shell Petroleum (BSP) in Brunei.",
-          "date": "2026-12-14",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/aker-solutions-five-year-brunei-brownfield-contract/",
-          "relevant": false
-        },
-        {
           "title": "Oshkosh wins $152m US Marine Corps contract for JLTV A1.1 production",
           "summary": "Oshkosh Defense has secured a $152m contract to serve as a second production source of Joint Light Tactical Vehicle A1.1s for the US Marine Corps (USMC). The post Oshkosh wins $152m US Marine Corps contract for JLTV…",
           "date": "2026-12-14",
@@ -462,6 +486,22 @@
           "date": "2026-12-14",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/northrop-grumman-columbia-dreadnought/",
+          "relevant": false
+        },
+        {
+          "title": "AGR to manage Kuda Tasi and Jahal development drilling offshore Timor-Leste",
+          "summary": "Finder Energy awarded AGR a contract to provide well engineering management services for the Kuda Tasi and Jahal development drilling and completion campaign offshore Timor-Leste. AGR will deliver integrated well…",
+          "date": "2026-12-14",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/agr-to-manage-kuda-tasi-and-jahal-development-drilling-offshore-timor-leste-81473",
+          "relevant": false
+        },
+        {
+          "title": "Aker Solutions wins five-year Brunei brownfield contract",
+          "summary": "Aker Solutions has won a five-year maintenance, turnaround and construction services contract from Brunei Shell Petroleum (BSP) in Brunei.",
+          "date": "2026-12-14",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/aker-solutions-five-year-brunei-brownfield-contract/",
           "relevant": false
         },
         {
@@ -4945,19 +4985,35 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+          "summary": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers, nearly two months after it outlined plans to boost crude…",
+          "date": "2026-12-16",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/",
+          "relevant": false
+        },
+        {
+          "title": "EU’s Starlink Rival Will Offer Alternative to Starshield, Eutelsat CEO Says",
+          "summary": "The EU's planned rival to Elon Musk's Starlink satellite internet service will have military-grade security capabilities that could eventually offer an alternative to SpaceX's Starshield, the CEO of satellite operator…",
+          "date": "2026-12-16",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/eus-starlink-rival-will-offer-alternative-to-starshield-eutelsat-ceo-says/",
+          "relevant": false
+        },
+        {
+          "title": "Once World's Largest Offshore Wind Farm Gets New 10-Year Lease on Life",
+          "summary": "Ørsted and its partners have decided to extend the operating life of Denmark's 161 MW Nysted offshore wind farm by up to 10 years, allowing one of the world's earliest…",
+          "date": "2026-12-16",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545117-once-world-s-largest-offshore-wind-farm-gets-new-10-year-lease-on-life",
+          "relevant": false
+        },
+        {
           "title": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
           "summary": "Hundreds of tankers have broadcast false positions to conceal their movements, according to a new SkyTruth investigation that also identified a sanctioned crude carrier apparently assuming the identity of a...",
           "date": "2026-12-15",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/satellite-images-expose-hundreds-of-tankers-hiding-their-true-locations/",
-          "relevant": false
-        },
-        {
-          "title": "Japan to Delay Replacing Aegis Destroyers as Budget Pressures Bite, Sources Say",
-          "summary": "Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending priorities, three people familiar with the discussions said.",
-          "date": "2026-12-15",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say/",
           "relevant": false
         },
         {
@@ -4990,6 +5046,14 @@
           "date": "2026-12-15",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/features/uk-military-weaknesses-exposed-at-cds-rusi-speech/",
+          "relevant": false
+        },
+        {
+          "title": "Japan to Delay Replacing Aegis Destroyers as Budget Pressures Bite, Sources Say",
+          "summary": "Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending priorities, three people familiar with the discussions said.",
+          "date": "2026-12-15",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say/",
           "relevant": false
         },
         {
@@ -7681,19 +7745,59 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
-          "title": "Klaveness Combination Carriers lines up $53m double ship deal",
-          "summary": "Norwegian shipowner Klaveness Combination Carriers (KCC) has tapped the equity market to raise up to $60m to finance the acquisition of two combination carriers backed by long-term cargo commitments. The Oslo-listed…",
-          "date": "2026-12-15",
+          "title": "TotalEnergies and Sembcorp launch Singapore LNG bunkering venture",
+          "summary": "French energy major TotalEnergies and Singapore’s Sembcorp Fuels have agreed to establish a 50:50 joint venture to supply liquefied natural gas (LNG) as a marine fuel in Singapore. The new company, Sembcorp…",
+          "date": "2026-12-16",
           "source_name": "Splash247",
-          "source_url": "https://splash247.com/klaveness-combination-carriers-lines-up-53m-double-ship-deal/",
+          "source_url": "https://splash247.com/totalenergies-and-sembcorp-launch-singapore-lng-bunkering-venture/",
           "relevant": false
         },
         {
-          "title": "Hafnia and Cargill bunker venture reshuffles leadership",
-          "summary": "Seascale Energy, the marine fuel procurement joint venture between commodities trading giant Cargill and product tanker heavyweight Hafnia, has reshuffled its senior management following the retirement of founding…",
-          "date": "2026-12-15",
+          "title": "Bourbon expands offshore fleet with four PSV acquisitions",
+          "summary": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The…",
+          "date": "2026-12-16",
           "source_name": "Splash247",
-          "source_url": "https://splash247.com/hafnia-and-cargill-bunker-venture-reshuffles-leadership/",
+          "source_url": "https://splash247.com/bourbon-expands-offshore-fleet-with-four-psv-acquisitions/",
+          "relevant": false
+        },
+        {
+          "title": "TGS lands North Sea seismic contract for 2027 season",
+          "summary": "Norwegian seismic specialist TGS has secured a new 4D streamer acquisition contract in the North Sea, adding to its offshore survey backlog for the 2027 summer season. The campaign is scheduled to begin in May 2027 and…",
+          "date": "2026-12-16",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/tgs-lands-north-sea-seismic-contract-for-2027-season/",
+          "relevant": false
+        },
+        {
+          "title": "Borr Drilling names Rafael Andrade CFO",
+          "summary": "Borr Drilling appointed Rafael Andrade as CFO, effective 1 January 2027. Mr Andrade, most recently CEO of Perfomex, Borr’s former Mexican joint venture, succeeds Magnus Vaaler, who will become Senior Vice President…",
+          "date": "2026-12-16",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/borr-drilling-names-rafael-andrade-cfo-81517",
+          "relevant": false
+        },
+        {
+          "title": "Ember Completes $800M Takeover of Ashtead Technology",
+          "summary": "Subsea technology and services provider Ashtead Technology has completed its $801 million (£625 million) acquisition by funds managed by Ember Infrastructure Management…",
+          "date": "2026-12-16",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545126-ember-completes-800m-takeover-of-ashtead-technology",
+          "relevant": false
+        },
+        {
+          "title": "C-Kore Names New Managing Director to Drive Global Growth",
+          "summary": "C-Kore, a subsea testing technology company acquired by Motive Offshore Group in June 2026, has appointed long-serving technology specialist Greg Smith as its Managing Director…",
+          "date": "2026-12-16",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545124-c-kore-names-new-managing-director-to-drive-global-growth",
+          "relevant": false
+        },
+        {
+          "title": "Bourbon Expands Fleet with Four PSVs, Reactivates Six More Vessels",
+          "summary": "French offshore marine services company Bourbon has acquired four platform supply vessels (PSVs), including two modern deepwater units, and is completing the reactivation…",
+          "date": "2026-12-16",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545121-bourbon-expands-fleet-with-four-psvs-reactivates-six-more-vessels",
           "relevant": false
         },
         {
@@ -7710,6 +7814,22 @@
           "date": "2026-12-15",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/britoil-502m-acquisition-seacor-marine/",
+          "relevant": false
+        },
+        {
+          "title": "Klaveness Combination Carriers lines up $53m double ship deal",
+          "summary": "Norwegian shipowner Klaveness Combination Carriers (KCC) has tapped the equity market to raise up to $60m to finance the acquisition of two combination carriers backed by long-term cargo commitments. The Oslo-listed…",
+          "date": "2026-12-15",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/klaveness-combination-carriers-lines-up-53m-double-ship-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Hafnia and Cargill bunker venture reshuffles leadership",
+          "summary": "Seascale Energy, the marine fuel procurement joint venture between commodities trading giant Cargill and product tanker heavyweight Hafnia, has reshuffled its senior management following the retirement of founding…",
+          "date": "2026-12-15",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/hafnia-and-cargill-bunker-venture-reshuffles-leadership/",
           "relevant": false
         },
         {
@@ -8880,6 +9000,60 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Valeura brings three Nong Yao A wells online with Shelf Drilling Enterprise",
+          "summary": "Valeura Energy drilled three horizontal production wells from new slots on the Nong Yao A platform in the Gulf of Thailand using the newly contracted jackup Shelf Drilling Enterprise. The NYA-46H, NYA-47H and NYA-48H…",
+          "date": "2026-12-16",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/valeura-brings-three-nong-yao-a-wells-online-with-shelf-drilling-enterprise-81511",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Thor jackup well strikes oil at Su Tu Do structure in Cuu Long Basin",
+          "summary": "PVEP Cuu Long discovered oil in three reservoir intervals at the STDo-1X exploration well on the Su Tu Do (Red Lion) structure in Block 15-1 of the Cuu Long Basin, offshore southern Vietnam. Well log analysis, fluid…",
+          "date": "2026-12-16",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/thor-jackup-well-strikes-oil-at-su-tu-do-structure-in-cuu-long-basin-81509",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "TotalEnergies, Sembcorp Fuels agree on Singapore LNG venture",
+          "summary": "TotalEnergies and Sembcorp Fuels have agreed to establish a 50:50 LNG bunkering venture in Singapore, subject to applicable customary conditions precedent.",
+          "date": "2026-12-16",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/totalenergies-sembcorp-singapore-lng-venture/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Valeura Brings Three New Oil Wells Online Offshore Thailand",
+          "summary": "Valeura Energy has brought three new oil wells into production at its Nong Yao field in the Gulf of Thailand, adding approximately 1,000 barrels per day (bpd) of…",
+          "date": "2026-12-16",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545120-valeura-brings-three-new-oil-wells-online-offshore-thailand",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "East Anglia THREE Offshore Wind Farm Delivers First Power to UK Grid",
+          "summary": "Abu Dhabi Future Energy Company - Masdar and ScottishPower Renewables have delivered first electricity from their 1.4 GW East Anglia THREE offshore wind farm to the UK grid…",
+          "date": "2026-12-16",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545116-east-anglia-three-offshore-wind-farm-delivers-first-power-to-uk-grid",
+          "relevant": true,
+          "region": "UAE"
+        },
+        {
+          "title": "Petrovietnam Strikes Oil at Red Lion Exploration Well off Vietnam",
+          "summary": "Vietnam's state-owned energy group Petrovietnam has reported an oil discovery at the Su Tu Do (Red Lion) structure in Block 15-1 of the Cuu Long Basin offshore southern Vietnam…",
+          "date": "2026-12-16",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545112-petrovietnam-strikes-oil-at-red-lion-exploration-well-off-vietnam",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "SEACOR Marine to Go Private in $502MM Britoil Takeover",
           "summary": "Singapore-based Britoil Offshore Services agreed to acquire SEACOR Marine in an all-cash transaction with an enterprise value of $501.9 million, taking the Houston-based provider of support services for offshore energy…",
