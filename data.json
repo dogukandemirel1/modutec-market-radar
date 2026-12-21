@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T10:02:32Z",
+  "last_updated": "2026-12-21T11:42:30Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -377,19 +377,27 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
-          "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
-          "summary": "Fincantieri Marine Group has won a contract worth approximately $1.2 billion to build four landing ships for the U.S. Navy, securing the lead shipyard role in a program that could...",
-          "date": "2026-12-18",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/fincantieri-wins-1-2-billion-contract-to-build-four-u-s-navy-landing-ships/",
+          "title": "Mubadala Energy Takes FID on Indonesia’s Gas Development, Eyes 2029 Start",
+          "summary": "Mubadala Energy has taken a final investment decision (FID) on the Tangkulo deepwater gas development offshore Indonesia, advancing a discovery with an estimated…",
+          "date": "2026-12-21",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545235-mubadala-energy-takes-fid-on-indonesia-s-gas-development-eyes-2029-start",
           "relevant": false
         },
         {
-          "title": "DOF adds subsea installation job to 2027 backlog",
-          "summary": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March…",
-          "date": "2026-12-18",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/dof-adds-subsea-installation-job-to-2027-backlog/",
+          "title": "Hanwha Power Taps Nord Gas Solutions for FSRU Regasification Plant",
+          "summary": "Nord Gas Solutions (NGS) has secured a contract from Hanwha Power to supply a regasification plant for the conversion of a liquefied natural gas (LNG) carrier into…",
+          "date": "2026-12-21",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545234-hanwha-power-taps-nord-gas-solutions-for-fsru-regasification-plant",
+          "relevant": false
+        },
+        {
+          "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+          "summary": "Dec 20 (Reuters) – Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq’s Basra ports, security and port sources said on Sunday. An unidentified drone hit the SHT2, a Marshall…",
+          "date": "2026-12-20",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
           "relevant": false
         },
         {
@@ -425,6 +433,14 @@
           "relevant": false
         },
         {
+          "title": "BAE Systems to supply naval guns for Sweden’s Luleå-class frigates",
+          "summary": "BAE Systems has secured a contract from Naval Group to supply eight naval gun systems for Sweden’s planned Luleå-class frigates. The post BAE Systems to supply naval guns for Sweden’s Luleå-class frigates appeared first…",
+          "date": "2026-12-18",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/bae-systems-naval-group-sweden/",
+          "relevant": false
+        },
+        {
           "title": "Wisting Development Moves Forward with FPSO Concept Selection",
           "summary": "The Wisting partnership has selected a development concept based on a floating production, storage and offloading (FPSO) vessel and a new gas export pipeline connecting…",
           "date": "2026-12-18",
@@ -457,6 +473,22 @@
           "relevant": false
         },
         {
+          "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
+          "summary": "Fincantieri Marine Group has won a contract worth approximately $1.2 billion to build four landing ships for the U.S. Navy, securing the lead shipyard role in a program that could...",
+          "date": "2026-12-18",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/fincantieri-wins-1-2-billion-contract-to-build-four-u-s-navy-landing-ships/",
+          "relevant": false
+        },
+        {
+          "title": "DOF adds subsea installation job to 2027 backlog",
+          "summary": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March…",
+          "date": "2026-12-18",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/dof-adds-subsea-installation-job-to-2027-backlog/",
+          "relevant": false
+        },
+        {
           "title": "Papua LNG FID covers 11 wells at Elk and Antelope fields",
           "summary": "ExxonMobil and its partners took FID on the Papua LNG project in Papua New Guinea, which will develop the onshore Elk and Antelope gas fields in Gulf Province with 11 wells, including nine producers. The upstream…",
           "date": "2026-12-17",
@@ -473,27 +505,11 @@
           "relevant": false
         },
         {
-          "title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
-          "summary": "On December 17, 2026, BAE Systems was awarded a contract for eight naval gun systems for Sweden’s new Luleå-class frigates. BAE Systems press release Supporting one of Sweden’s most significant naval capability…",
-          "date": "2026-12-17",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
-          "relevant": false
-        },
-        {
           "title": "OneSubsea to Supply Umbilicals for Longtail",
           "summary": "The OneSubsea joint venture won a sixth consecutive contract to deliver umbilical systems for the ExxonMobil-led Stabroek block offshore Guyana.",
           "date": "2026-12-17",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/onesubsea_to_supply_umbilicals_for_longtail-17-dec-2026-185339-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Papua LNG Reaches FID",
-          "summary": "ExxonMobil and its partners made a Final Investment Decision to proceed with the development of Papua LNG, with a capacity of six million metric tons per annum.",
-          "date": "2026-12-17",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/papua_lng_reaches_fid-17-dec-2026-185338-article/?rss=true",
           "relevant": false
         },
         {
@@ -513,19 +529,35 @@
           "relevant": false
         },
         {
-          "title": "Reliance joins ONGC and Repsol in deal to boost Venezuelan oil output",
-          "summary": "Reliance Industries, through a wholly owned subsidiary, has entered into a productive participation contract for hydrocarbons (CPPH) with Petróleos de Venezuela (PDVSA), in partnership with ONGC Videsh and Repsol.",
-          "date": "2026-12-17",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/reliance-ongc-repsol-venezuelan-oil/",
-          "relevant": false
-        },
-        {
           "title": "Kongsberg to supply sonar for Canada’s uncrewed mine-hunting vessel",
           "summary": "Kongsberg has been selected to provide the sonar payload for an autonomous mine countermeasures system being developed by Canadian defence company Dominion Dynamics for the Royal Canadian Navy. The post Kongsberg to…",
           "date": "2026-12-17",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/kongsberg-canada-autonomous-mine-vessel/",
+          "relevant": false
+        },
+        {
+          "title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
+          "summary": "On December 17, 2026, BAE Systems was awarded a contract for eight naval gun systems for Sweden’s new Luleå-class frigates. BAE Systems press release Supporting one of Sweden’s most significant naval capability…",
+          "date": "2026-12-17",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
+          "relevant": false
+        },
+        {
+          "title": "Papua LNG Reaches FID",
+          "summary": "ExxonMobil and its partners made a Final Investment Decision to proceed with the development of Papua LNG, with a capacity of six million metric tons per annum.",
+          "date": "2026-12-17",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/papua_lng_reaches_fid-17-dec-2026-185338-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Reliance joins ONGC and Repsol in deal to boost Venezuelan oil output",
+          "summary": "Reliance Industries, through a wholly owned subsidiary, has entered into a productive participation contract for hydrocarbons (CPPH) with Petróleos de Venezuela (PDVSA), in partnership with ONGC Videsh and Repsol.",
+          "date": "2026-12-17",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/reliance-ongc-repsol-venezuelan-oil/",
           "relevant": false
         },
         {
@@ -4911,70 +4943,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/dof-secures-deepwater-installation-job-in-africa/",
           "relevant": false
-        },
-        {
-          "title": "Over 500 piles lay the foundation for Poland’s floating LNG terminal (Gallery)",
-          "summary": "Poland has hit a new milestone in its energy independence journey, completing the foundational piling for the new FSRU terminal in Gdańsk.",
-          "date": "2026-10-21",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/21/over-500-piles-lay-the-foundation-for-polands-floating-lng-terminal-gallery",
-          "relevant": false
-        },
-        {
-          "title": "HII receives US Navy contract for Lyndon B Johnson sea trials",
-          "summary": "HII’s Ingalls Shipbuilding division has received a $99m contract modification from the US Navy to conduct sea trials for the destroyer Lyndon B Johnson (DDG 1002), the third and final vessel in the Zumwalt class. The…",
-          "date": "2026-10-21",
-          "source_name": "Naval Technology",
-          "source_url": "https://www.naval-technology.com/news/hii-uss-lundon-b-johnson/",
-          "relevant": false
-        },
-        {
-          "title": "SSE taps Seaway7 for Scotland-bound inter-array cables, foundations",
-          "summary": "SSE Renewables has named Seaway7 as the preferred supplier for the engineering, procurement, construction and installation (EPCI) of wind turbine...",
-          "date": "2026-10-21",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/21/sse-taps-seaway7-for-scotland-bound-inter-array-cables-foundations",
-          "relevant": false
-        },
-        {
-          "title": "T-200 unloading returns no formation oil at Badr field in Egypt",
-          "summary": "No formation oil reached surface during 48 hours of unloading at TAG Oil’s T-200 well at the Badr oil field (BED-1) in Egypt’s Western Desert, pointing to restricted flow. The vertical well was drilled and completed on…",
-          "date": "2026-10-21",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/t-200-unloading-returns-no-formation-oil-at-badr-field-in-egypt-80408",
-          "relevant": false
-        },
-        {
-          "title": "Leading Navy Selects Exail Navigation Systems for USV Fleet",
-          "summary": "Exail secures a major contract to equip a leading navy's fleet of uncrewed surface vessels (USVs) with its resilient Marins inertial navigation systems. The post Leading Navy Selects Exail Navigation Systems for USV…",
-          "date": "2026-10-21",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/leading-navy-selects-exail-navigation-systems-for-usv-fleet/",
-          "relevant": false
-        },
-        {
-          "title": "AIM-174B, AIM-260A seen together on Super Hornet for the first time",
-          "summary": "A U.S. Navy F/A-18 Super Hornet was spotted carrying the AIM-174B and AIM-260A JATM, marking the first documented dual-loadout of these secretive weapons. The post AIM-174B, AIM-260A seen together on Super Hornet for…",
-          "date": "2026-10-21",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/aim-174b-aim-260a-super-hornet/",
-          "relevant": false
-        },
-        {
-          "title": "Russia Sees First Diesel Cargo Sailing for US on Thursday",
-          "summary": "A tanker loaded with Russian diesel will sail for the US on Thursday as Moscow starts to implement a fuel supply deal struck by Vladimir Putin and Donald Trump, according to Deputy Prime Minister Alexander Novak.",
-          "date": "2026-10-21",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/russia-sees-first-diesel-cargo-sailing-for-us-on-thursday/",
-          "relevant": false
-        },
-        {
-          "title": "BW LPG India offloads 18-year-old VLGC for over $80m",
-          "summary": "New York- and Oslo-listed gas carrier giant BW LPG is cashing in again on strong secondhand values, agreeing to sell an 18-year-old VLGC for more than $80m as it presses ahead with a major fleet renewal programme. The…",
-          "date": "2026-10-21",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/bw-lpg-india-offloads-18-year-old-vlgc-for-over-80m/",
-          "relevant": false
         }
       ]
     },
@@ -4984,6 +4952,22 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control",
+          "summary": "A fleet’s ability to act on information at sea is shaped long before deployment, by how its ships, shore systems and unmanned assets are integrated. Sponsored by The first article examined how HAVELSAN brings submarine…",
+          "date": "2026-12-21",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control/",
+          "relevant": false
+        },
+        {
+          "title": "Nexus Energy completes sale of legacy Anadarko Basin assets",
+          "summary": "Nexus Energy Partners has sold part of its legacy non-operated assets in the Anadarko Basin in the US for $55.1m to an undisclosed buyer.",
+          "date": "2026-12-21",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/nexus-energy-sale-legacy-anadarko-basin-assets/",
+          "relevant": false
+        },
         {
           "title": "Three People Survive US Strike On Suspected Drug-Smuggling Boat",
           "summary": "By Judy Lagrou Dec 19, 2026 (Bloomberg) –Three people were rescued alive after a US military strike on a suspected drug-smuggling boat in the eastern Pacific on Friday, an unusual outcome...",
@@ -7679,54 +7663,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/tufton-rides-stronger-markets-with-fresh-tanker-and-bulker-deals/",
           "relevant": false
-        },
-        {
-          "title": "South Korea's Taihan targets expansion in US and Europe under new CEO",
-          "summary": "South Korea's Taihan Cable & Solution has named its new Chief Executive Officer (CEO), revealing plans for the expansion of the company's...",
-          "date": "2026-10-21",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/21/south-koreas-taihan-targets-expansion-in-us-and-europe-under-new-ceo",
-          "relevant": false
-        },
-        {
-          "title": "North Sea gas field cleared for take-off: UK greenlights Jackdaw after legal storms",
-          "summary": "The UK regulator has given Shell-backed Adura the go-ahead for a North Sea gas field following a courtroom showdown with environmental campaigners.",
-          "date": "2026-10-21",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/21/north-sea-gas-field-cleared-for-take-off-uk-greenlights-jackdaw-after-legal-storms",
-          "relevant": false
-        },
-        {
-          "title": "UK Government approves Jackdaw gas field in North Sea",
-          "summary": "The UK government has approved plans for gas production at the Jackdaw field in the North Sea, with Energy Secretary Miatta Fahnbulleh authorising the regulator to grant consent for the project.",
-          "date": "2026-10-21",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/uk-approves-jackdaw-gas-field/",
-          "relevant": false
-        },
-        {
-          "title": "North Sea Subsea Decom Campaign Wraps Up with Two Wells Abandoned",
-          "summary": "Perenco UK has completed the decommissioning of the Leman South and Durango subsea assets in the UK Southern North Sea, using Petrodec's HAEVA jack-up vessel to…",
-          "date": "2026-10-21",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543817-north-sea-subsea-decom-campaign-wraps-up-with-two-wells-abandoned",
-          "relevant": false
-        },
-        {
-          "title": "U.S. Sanctions Law Firm, Shipping Agents and Nine Vessels in Iran Shadow Fleet Crackdown",
-          "summary": "The United States has imposed a new round of sanctions targeting a law firm, shipping agents and nine vessels accused of helping Iran move oil and other commodities through international...",
-          "date": "2026-10-21",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/u-s-sanctions-law-firm-shipping-agents-and-nine-vessels-in-iran-shadow-fleet-crackdown/",
-          "relevant": false
-        },
-        {
-          "title": "Shell-Equinor Joint Venture Gets UK Approval for Jackdaw Gas Field",
-          "summary": "The U.K. government has approved the Jackdaw offshore gas field operated by Adura, a joint venture between Shell and Equinor, clearing the way for the project to begin supplying gas within weeks…",
-          "date": "2026-10-21",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543810-shell-equinor-joint-venture-gets-uk-approval-for-jackdaw-gas-field",
-          "relevant": false
         }
       ]
     },
@@ -7736,6 +7672,14 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "BW LPG acquires Gas Gabriela VLGC for $74m",
+          "summary": "BW LPG has agreed to acquire the Gas Gabriela, an 84,000m3 Panamax very large gas carrier (VLGC), for $74m.",
+          "date": "2026-12-21",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/bw-lpg-acquires-gas-gabriela-vlgc-74m/",
+          "relevant": false
+        },
         {
           "title": "Maurel & Prom Seals $1.3B Acquisition of Gran Tierra Assets",
           "summary": "Paris-based M&P, majority-owned by Indonesia's Pertamina, completed the acquisition of Gran Tierra's business in Colombia and Ecuador for $1.33 billion including assumed debt.",
@@ -9007,22 +8951,6 @@
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/543842-techouse-expands-offshore-water-treatment-business-with-ambio-acquisition",
           "relevant": false
-        },
-        {
-          "title": "Ocean Oilfield completes purchase of former Noble Resolve jackup",
-          "summary": "Abu Dhabi-based Ocean Oilfield Integrated Solutions closed its acquisition of the jackup Ocean MVM, formerly the Noble Resolve, and has taken ownership of the rig. The GustoMSC CJ50-X100 MC unit arrived in Malta on 13…",
-          "date": "2026-10-21",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/ocean-oilfield-completes-purchase-of-former-noble-resolve-jackup-80406",
-          "relevant": true
-        },
-        {
-          "title": "Gulf Keystone and ShaMaran agree to $601m all-share merger",
-          "summary": "Gulf Keystone Petroleum and ShaMaran Petroleum signed agreements to merge in an all-share transaction that values the latter at around $601m.",
-          "date": "2026-10-21",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/gulf-keystone-shamaran-601m-all-share-merger/",
-          "relevant": false
         }
       ]
     },
@@ -9042,6 +8970,14 @@
           "region": "KSA"
         },
         {
+          "title": "Global Oil Imports at Record High on Gulf Flows",
+          "summary": "Global imports of crude by sea surged to a record last month as flows from the Middle East continued a resurgence and other major exporting regions maintained heightened shipments, according to leading oil-and-shipping…",
+          "date": "2026-12-18",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/global_oil_imports_at_record_high_on_gulf_flows-18-dec-2026-185346-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "PTTEP targets 2028 start for first of five Malaysian gas fields",
           "summary": "Thailand’s PTTEP expects to start producing gas from five fields off Malaysia by the end of 2029, with Babadon due onstream first in 2028. The Bangkok-listed company said on Thursday that all five discoveries had…",
           "date": "2026-12-18",
@@ -9049,14 +8985,6 @@
           "source_url": "https://splash247.com/pttep-targets-2028-start-for-first-of-five-malaysian-gas-fields/",
           "relevant": false,
           "region": "SEA"
-        },
-        {
-          "title": "Global Oil Imports at Record High on Gulf Flows",
-          "summary": "Global imports of crude by sea surged to a record last month as flows from the Middle East continued a resurgence and other major exporting regions maintained heightened shipments, according to leading oil-and-shipping…",
-          "date": "2026-12-18",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/global_oil_imports_at_record_high_on_gulf_flows-18-dec-2026-185346-article/?rss=true",
-          "relevant": false
         },
         {
           "title": "ADNOC Announces Sponsorship of Emirati Racing Driver",
@@ -10956,50 +10884,6 @@
           "source_url": "https://www.oedigital.com/news/543835-oil-prices-surge-as-attacks-on-saudi-arabia-fuel-supply-concerns",
           "relevant": true,
           "region": "KSA"
-        },
-        {
-          "title": "Minesto joins Swedish govt-backed initiative to work on tidal energy in Indonesia",
-          "summary": "Swedish ocean energy developer Minesto has been selected to participate in the Swedish government-backed initiative Sweden-Indonesia...",
-          "date": "2026-10-21",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/21/minesto-joins-swedish-govt-backed-initiative-to-work-on-tidal-energy-in-indonesia",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Oil Gains After Saudi Oil Field Attack",
-          "summary": "A deadly Saudi oil field attack and Gulf embassy concerns pushed crude prices higher.",
-          "date": "2026-10-21",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/oil_gains_after_saudi_oil_field_attack-21-oct-2026-184901-article/?rss=true",
-          "relevant": false,
-          "region": "KSA"
-        },
-        {
-          "title": "EDGE Leads Integration of Sovereign Autonomous Systems in UAE Navy Demonstration with Allied Forces",
-          "summary": "EDGE has led the integration of sovereign autonomous systems for a UAE Navy demonstration of national and allied unmanned maritime capabilities, conducted with the participation of the United States Navy. The Group…",
-          "date": "2026-10-21",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/edge-leads-integration-of-sovereign-autonomous-systems-in-uae-navy-demonstration-with-allied-forces/",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "ST Engineering Lays Keel for Kuwait’s Third Al Dorra-Class Vessel",
-          "summary": "ST Engineering laid the keel for the third Al Dorra-class vessel and cut steel for the fourth and fifth vessels at its Benoi Yard in Singapore on October 20, 2026. The three missile boats form part of an eight-vessel…",
-          "date": "2026-10-21",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/st-engineering-lays-keel-for-kuwaits-third-al-dorra-class-vessel/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "IEA: Gulf Oil Shipping Costs Top $37 Per Barrel, Five Times Pre-War Levels",
-          "summary": "The cost of shipping crude oil from the Middle East Gulf to Asia has surged to more than $37 per barrel, over five times prewar levels, as an increasingly complex...",
-          "date": "2026-10-21",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/iea-gulf-oil-shipping-costs-top-37-per-barrel-five-times-pre-war-levels/",
-          "relevant": false
         }
       ]
     }
