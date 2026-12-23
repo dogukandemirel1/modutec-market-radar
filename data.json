@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T11:26:25Z",
+  "last_updated": "2026-12-23T11:23:27Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -385,27 +385,115 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
-          "title": "Pistiolis hands Chinese shipyard venture its first tanker order",
-          "summary": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract…",
-          "date": "2026-12-22",
+          "title": "Hanwha Ocean denies receiving Samsung FLNG designs after raids",
+          "summary": "South Korean shipbuilder Hanwha Ocean has denied receiving confidential floating LNG designs from rival Samsung Heavy Industries after investigators searched its offices on Tuesday. Investigators from Seoul searched the…",
+          "date": "2026-12-23",
           "source_name": "Splash247",
-          "source_url": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order/",
+          "source_url": "https://splash247.com/hanwha-ocean-denies-receiving-samsung-flng-designs-after-raids/",
           "relevant": false
         },
         {
-          "title": "Great Eastern offloads ageing MR in tanker fleet reshuffle",
-          "summary": "India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the…",
-          "date": "2026-12-22",
+          "title": "Nigeria gives go-ahead for $2.5bn FLNG project",
+          "summary": "Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State…",
+          "date": "2026-12-23",
           "source_name": "Splash247",
-          "source_url": "https://splash247.com/great-eastern-offloads-ageing-mr-in-tanker-fleet-reshuffle/",
+          "source_url": "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/",
           "relevant": false
         },
         {
-          "title": "DOF lands major North Sea decommissioning deal with TAQA",
-          "summary": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s…",
+          "title": "DeepOcean bags US Gulf installation job",
+          "summary": "Norwegian subsea contractor DeepOcean has lined up Østensjø Rederi’s Edda Freya for a new installation campaign at a platform in the US Gulf of Mexico. An unnamed oil major has hired DeepOcean to install two dynamic…",
+          "date": "2026-12-23",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/deepocean-bags-for-us-gulf-installation-job/",
+          "relevant": false
+        },
+        {
+          "title": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
+          "summary": "DESAN and ECR signed an MoU to pursue a US Navy frigate contract, proposing to build the first two ships in Türkiye before moving work to the US. The post Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy…",
+          "date": "2026-12-23",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
+          "relevant": false
+        },
+        {
+          "title": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
+          "summary": "Intermarine and Leonardo signed an addendum for a sixth Italian Navy Next-Generation Coastal Minehunter (CNG-C), leaving two options under the 2024 deal. The post Italy Signs Contract Addendum for Sixth Next-Generation…",
+          "date": "2026-12-23",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
+          "relevant": false
+        },
+        {
+          "title": "Nigeria Goes Ahead with $2.5B, 1.5MMtpa Floating LNG Project",
+          "summary": "The country's first floating LNG facility will produce 1.5 million tons of the fuel annually and 300,000 tons of natural gas liquids.",
+          "date": "2026-12-23",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/nigeria_goes_ahead_with_25b_15mmtpa_floating_lng_project-23-dec-2026-185380-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "UTM Offshore reaches FID on $2.5bn Nigeria FLNG project",
+          "summary": "UTM Offshore, together with the Nigerian National Petroleum Company (NNPC) and the Delta State Government, has reached a final investment decision (FID) on the UTM floating liquefied natural gas (FLNG) project.",
+          "date": "2026-12-23",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/utm-offshore-fid-2-5bn-nigeria-flng-project/",
+          "relevant": false
+        },
+        {
+          "title": "Nigeria's First Floating LNG Project Gets $2.5B Green Light",
+          "summary": "Nigeria's state-owned NNPC, UTM FLNG and the Delta State Government have reached a final investment decision (FID) on a $2.5 billion floating liquefied natural gas (FLNG) project offshore Nigeria…",
+          "date": "2026-12-23",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545300-nigeria-s-first-floating-lng-project-gets-2-5b-green-light",
+          "relevant": false
+        },
+        {
+          "title": "Eni Nears Investment Decision on Nigerian Offshore Oil Project",
+          "summary": "A final investment decision by Italian energy group Eni ENI.MI on the Zabazaba oilfield off Nigeria is expected by the end of March, two people with knowledge of the matter said on Tuesday…",
+          "date": "2026-12-23",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545299-eni-nears-investment-decision-on-nigerian-offshore-oil-project",
+          "relevant": false
+        },
+        {
+          "title": "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters",
+          "summary": "The U.S. Coast Guard is upgrading Kodiak's waterfront infrastructure to accommodate its next generation of Arctic cutters, with a new $60 million contract modification adding berthing capacity for two major vessels…",
+          "date": "2026-12-22",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/coast-guard-adds-60-million-to-kodiak-pier-upgrade-for-arctic-security-cutters/",
+          "relevant": false
+        },
+        {
+          "title": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
+          "summary": "Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed…",
           "date": "2026-12-22",
           "source_name": "Splash247",
-          "source_url": "https://splash247.com/dof-lands-major-north-sea-decommissioning-deal-with-taqa/",
+          "source_url": "https://splash247.com/yang-mings-dry-bulk-arm-seals-32m-coal-shipping-deal/",
+          "relevant": false
+        },
+        {
+          "title": "NESR to expand well intervention work in Kuwait and North Africa",
+          "summary": "National Energy Services Reunited (NESR) secured multiple contracts to provide coiled tubing and stimulation services in Kuwait and North Africa. The awards total approximately $350 million over five years. The…",
+          "date": "2026-12-22",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/nesr-to-expand-well-intervention-work-in-kuwait-and-north-africa-81557",
+          "relevant": false
+        },
+        {
+          "title": "Shell taps SLB for well intervention at Carito and Pirital in Venezuela",
+          "summary": "SLB began work under an integrated contract with Shell covering well intervention, well testing and production equipment at the Carito and Pirital fields in Venezuela’s North Monagas region. The scope includes coiled…",
+          "date": "2026-12-22",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/shell-taps-slb-for-well-intervention-at-carito-and-pirital-in-venezuela-81552",
+          "relevant": false
+        },
+        {
+          "title": "Delek US, PBF Energy Refineries Bag $26MM in Defense Production Funding",
+          "summary": "The U.S. DOE drew from the Defense Production Act to award over $26 million in funding to optimize production from seven existing refineries in five states.",
+          "date": "2026-12-22",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/delek_us_pbf_energy_refineries_bag_26mm_in_defense_production_funding-22-dec-2026-185378-article/?rss=true",
           "relevant": false
         },
         {
@@ -441,19 +529,27 @@
           "relevant": false
         },
         {
-          "title": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
-          "summary": "A U.S. federal appeals court has upheld a $17.6 million award against Maersk’s Hamburg Süd, rejecting a constitutional challenge to the Federal Maritime Commission’s authority to adjudicate complaints against ocean...",
-          "date": "2026-12-21",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/court-upholds-fmc-enforcement-powers-in-18-million-shipping-retaliation-case/",
+          "title": "Pistiolis hands Chinese shipyard venture its first tanker order",
+          "summary": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract…",
+          "date": "2026-12-22",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order/",
           "relevant": false
         },
         {
-          "title": "MSC Cruises Finalizes Mega-Order for Four Cruise Ships at Meyer Werft, Eyes Potential Stake in Shipyard",
-          "summary": "MSC Cruises has finalized a major order for four next-generation cruise ships from Germany’s Meyer Werft, securing the shipyard’s workload well into the 2030s while opening the door to a...",
-          "date": "2026-12-21",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/msc-cruises-finalizes-mega-order-for-four-cruise-ships-at-meyer-werft-eyes-potential-stake-in-shipyard/",
+          "title": "Great Eastern offloads ageing MR in tanker fleet reshuffle",
+          "summary": "India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the…",
+          "date": "2026-12-22",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/great-eastern-offloads-ageing-mr-in-tanker-fleet-reshuffle/",
+          "relevant": false
+        },
+        {
+          "title": "DOF lands major North Sea decommissioning deal with TAQA",
+          "summary": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s…",
+          "date": "2026-12-22",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/dof-lands-major-north-sea-decommissioning-deal-with-taqa/",
           "relevant": false
         },
         {
@@ -505,6 +601,22 @@
           "relevant": false
         },
         {
+          "title": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
+          "summary": "A U.S. federal appeals court has upheld a $17.6 million award against Maersk’s Hamburg Süd, rejecting a constitutional challenge to the Federal Maritime Commission’s authority to adjudicate complaints against ocean...",
+          "date": "2026-12-21",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/court-upholds-fmc-enforcement-powers-in-18-million-shipping-retaliation-case/",
+          "relevant": false
+        },
+        {
+          "title": "MSC Cruises Finalizes Mega-Order for Four Cruise Ships at Meyer Werft, Eyes Potential Stake in Shipyard",
+          "summary": "MSC Cruises has finalized a major order for four next-generation cruise ships from Germany’s Meyer Werft, securing the shipyard’s workload well into the 2030s while opening the door to a...",
+          "date": "2026-12-21",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/msc-cruises-finalizes-mega-order-for-four-cruise-ships-at-meyer-werft-eyes-potential-stake-in-shipyard/",
+          "relevant": false
+        },
+        {
           "title": "TAQA Awards DOF Decommissioning Contract in the UK North Sea",
           "summary": "DOF Group ASA announced that it has, through its wholly owned subsidiary DOF Subsea UK Limited, been awarded a major contract by TAQA BRATANI LIMITED for its Subsea Infrastructure Removal…",
           "date": "2026-12-21",
@@ -553,6 +665,14 @@
           "relevant": false
         },
         {
+          "title": "BAE Systems to supply naval guns for Sweden’s Luleå-class frigates",
+          "summary": "BAE Systems has secured a contract from Naval Group to supply eight naval gun systems for Sweden’s planned Luleå-class frigates. The post BAE Systems to supply naval guns for Sweden’s Luleå-class frigates appeared first…",
+          "date": "2026-12-18",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/bae-systems-naval-group-sweden/",
+          "relevant": false
+        },
+        {
           "title": "Energy Drilling lines up two rig campaigns for 2027",
           "summary": "Energy Drilling received a letter of award and a letter of intent covering two drilling campaigns set to start in 2027. Energy Drilling is a wholly owned subsidiary of SED Energy Holdings Plc. An Energy Drilling rig…",
           "date": "2026-12-18",
@@ -574,14 +694,6 @@
           "date": "2026-12-18",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/black-bayou-1-4bn-financing-louisiana-gas-storage/",
-          "relevant": false
-        },
-        {
-          "title": "BAE Systems to supply naval guns for Sweden’s Luleå-class frigates",
-          "summary": "BAE Systems has secured a contract from Naval Group to supply eight naval gun systems for Sweden’s planned Luleå-class frigates. The post BAE Systems to supply naval guns for Sweden’s Luleå-class frigates appeared first…",
-          "date": "2026-12-18",
-          "source_name": "Naval Technology",
-          "source_url": "https://www.naval-technology.com/news/bae-systems-naval-group-sweden/",
           "relevant": false
         },
         {
@@ -641,6 +753,14 @@
           "relevant": false
         },
         {
+          "title": "Kongsberg to supply sonar for Canada’s uncrewed mine-hunting vessel",
+          "summary": "Kongsberg has been selected to provide the sonar payload for an autonomous mine countermeasures system being developed by Canadian defence company Dominion Dynamics for the Royal Canadian Navy. The post Kongsberg to…",
+          "date": "2026-12-17",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/kongsberg-canada-autonomous-mine-vessel/",
+          "relevant": false
+        },
+        {
           "title": "Papua LNG FID covers 11 wells at Elk and Antelope fields",
           "summary": "ExxonMobil and its partners took FID on the Papua LNG project in Papua New Guinea, which will develop the onshore Elk and Antelope gas fields in Gulf Province with 11 wells, including nine producers. The upstream…",
           "date": "2026-12-17",
@@ -662,14 +782,6 @@
           "date": "2026-12-17",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/exxonmobil-14bn-papua-lng-project/",
-          "relevant": false
-        },
-        {
-          "title": "Kongsberg to supply sonar for Canada’s uncrewed mine-hunting vessel",
-          "summary": "Kongsberg has been selected to provide the sonar payload for an autonomous mine countermeasures system being developed by Canadian defence company Dominion Dynamics for the Royal Canadian Navy. The post Kongsberg to…",
-          "date": "2026-12-17",
-          "source_name": "Naval Technology",
-          "source_url": "https://www.naval-technology.com/news/kongsberg-canada-autonomous-mine-vessel/",
           "relevant": false
         },
         {
@@ -4975,62 +5087,6 @@
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/10/navantia-launches-seventh-avante-corvette-for-saudi-arabia/",
           "relevant": true
-        },
-        {
-          "title": "Equinor and partners award Wisting FEED contract to Aibel",
-          "summary": "Equinor and its partners have awarded Aibel a contract to carry out front-end engineering and design (FEED) for the topsides of the production vessel at the Wisting oil discovery in the Barents Sea.",
-          "date": "2026-10-23",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/equinor-wisting-feed-contract-aibel/",
-          "relevant": false
-        },
-        {
-          "title": "MARAD’s Training Ship Success Offers a Blueprint for U.S. Shipbuilding",
-          "summary": "The Maritime Administration (MARAD) recently embraced VCM when procuring a new generation of training ships for five of the six state maritime academies. To date, MARAD contractor TOTE Services has delivered four of the…",
-          "date": "2026-10-23",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/marads-training-ship-success-offers-a-blueprint-for-u-s-shipbuilding/",
-          "relevant": false
-        },
-        {
-          "title": "Equinor Picks Aibel for Barens Sea FPSO Topsides FEED Job",
-          "summary": "Norwegian engineering company Aibel has been awarded a front-end engineering and design (FEED) contract for the topsides of the planned Wisting production vessel…",
-          "date": "2026-10-23",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543867-equinor-picks-aibel-for-barens-sea-fpso-topsides-feed-job",
-          "relevant": false
-        },
-        {
-          "title": "Indonesia's Jangkrik FPU Set for Major Gas Output Boost",
-          "summary": "Indonesia boosted gas supplies to the Jangkrik Floating Production Unit (FPU) in the Kutai Basin on Thursday, with production expected to increase to 750 million…",
-          "date": "2026-10-23",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543865-indonesia-s-jangkrik-fpu-set-for-major-gas-output-boost",
-          "relevant": false
-        },
-        {
-          "title": "Seatrium bags five-vessel Karpowership conversion deal",
-          "summary": "Singapore-based offshore and marine engineering group Seatrium has secured a contract from Turkey’s Karpowership to convert and integrate five hydrogen-ready floating power plants. The deal covers Karpowership’s…",
-          "date": "2026-10-23",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/seatrium-bags-five-vessel-karpowership-conversion-deal/",
-          "relevant": false
-        },
-        {
-          "title": "Aibel lands Wisting FPSO topsides contract",
-          "summary": "Norwegian engineering and construction specialist Aibel has secured a front-end engineering and design (FEED) contract for the topsides of the planned Wisting FPSO vessel in the Barents Sea. Equinor and its partners…",
-          "date": "2026-10-23",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/aibel-lands-wisting-fpso-topsides-contract/",
-          "relevant": false
-        },
-        {
-          "title": "Saipem and MDC join forces in Egyptian offshore drilling push",
-          "summary": "Italian offshore engineering and drilling contractor Saipem has teamed up with Egypt’s Modern Drilling Company (MDC) to pursue offshore drilling opportunities in Egypt and potentially elsewhere across the Middle East…",
-          "date": "2026-10-23",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/saipem-and-mdc-join-forces-in-egyptian-offshore-drilling-push/",
-          "relevant": false
         }
       ]
     },
@@ -5040,6 +5096,62 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "Oil Prices Slide as Trump Signals No Immediate Action Against Iran",
+          "summary": "Oil fell over $1 on Wednesday after US President Donald Trump said there were no immediate plans regarding military action against Iran, while a stronger dollar…",
+          "date": "2026-12-23",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545298-oil-prices-slide-as-trump-signals-no-immediate-action-against-iran",
+          "relevant": false
+        },
+        {
+          "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+          "summary": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
+          "date": "2026-12-22",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
+          "relevant": false
+        },
+        {
+          "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+          "summary": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on the Persian Gulf.",
+          "date": "2026-12-22",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
+          "relevant": false
+        },
+        {
+          "title": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup",
+          "summary": "Greenland wants to turn a growing Danish and US military presence into a new pillar for its economy, which relies on fishing and grants from Denmark, as local firms find ways to scale up to cope with rising demand.",
+          "date": "2026-12-22",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+          "relevant": false
+        },
+        {
+          "title": "Nigeria to Start Building Refined Oil Stocks as Buffers Thin Out",
+          "summary": "Nigeria's state oil company and the Nigerian Midstream and Downstream Petroleum Regulatory Authority signed a memorandum of understanding to build national reserves of refined products, as recent official figures show…",
+          "date": "2026-12-22",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/nigeria_to_start_building_refined_oil_stocks_as_buffers_thin_out-22-dec-2026-185373-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "KNOP gets sweetened buyout bid from Knutsen NYK Offshore Tankers",
+          "summary": "UK-based KNOT Offshore Partners (KNOP) has received a fresh proposal from Knutsen NYK Offshore Tankers to acquire all of the partnership’s publicly held common units for $12.50 each in cash.",
+          "date": "2026-12-22",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/knop-buyout-bid-knutsen-nyk-offshore-tankers/",
+          "relevant": false
+        },
+        {
+          "title": "Nexus Energy completes sale of legacy Anadarko Basin assets",
+          "summary": "Nexus Energy Partners has sold part of its legacy non-operated assets in the Anadarko Basin in the US for $55.1m to an undisclosed buyer.",
+          "date": "2026-12-21",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/nexus-energy-sale-legacy-anadarko-basin-assets/",
+          "relevant": false
+        },
         {
           "title": "IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032",
           "summary": "The International Maritime Organization (IMO) has taken another step toward establishing mandatory international safety regulations for autonomous and remotely operated commercial ships, with binding rules targeted to…",
@@ -5070,14 +5182,6 @@
           "date": "2026-12-21",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control/",
-          "relevant": false
-        },
-        {
-          "title": "Nexus Energy completes sale of legacy Anadarko Basin assets",
-          "summary": "Nexus Energy Partners has sold part of its legacy non-operated assets in the Anadarko Basin in the US for $55.1m to an undisclosed buyer.",
-          "date": "2026-12-21",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/nexus-energy-sale-legacy-anadarko-basin-assets/",
           "relevant": false
         },
         {
@@ -7711,30 +7815,6 @@
           "source_name": "Drilling Contractor",
           "source_url": "https://drillingcontractor.org/westgate-energy-launches-fall-drilling-program-with-killam-multilateral-and-beaverdam-sidetrack-80456",
           "relevant": false
-        },
-        {
-          "title": "Trump Administration Unveils Seafood Strategy to Boost U.S. Fishing Fleet and Domestic Production",
-          "summary": "The Trump administration on Friday unveiled its America First Seafood Strategy, outlining plans to strengthen the U.S. commercial fishing industry through regulatory reform, investment in fishing vessels and shoreside…",
-          "date": "2026-10-23",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/trump-administration-unveils-seafood-strategy-to-boost-u-s-fishing-fleet-and-domestic-production/",
-          "relevant": false
-        },
-        {
-          "title": "Rio Tinto targets larger capesizes in $1.9bn Australian bauxite push",
-          "summary": "Mining giant Rio Tinto has approved a $1.9bn investment in a major bauxite expansion in Australia’s Queensland state, including an upgrade of its export facilities to accommodate larger capesize bulk carriers. The…",
-          "date": "2026-10-23",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/rio-tinto-targets-larger-capesizes-in-1-9bn-australian-bauxite-push/",
-          "relevant": false
-        },
-        {
-          "title": "Splash Wrap: Sanctions, spreadsheets and shipyards",
-          "summary": "The Trump administration has begun authorising the sale of sanctioned oil tankers to approved investors who must then refurbish the vessels before returning them to legitimate crude trades, US energy secretary Chris…",
-          "date": "2026-10-23",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/splash-wrap-sanctions-spreadsheets-and-shipyards/",
-          "relevant": false
         }
       ]
     },
@@ -7745,11 +7825,43 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "Subsea7 Strikes $260M Deal to Sell Seven Borealis Pipelayer to Allseas",
+          "summary": "Subsea7 has agreed to sell its Seven Borealis pipelay vessel to Allseas for $260 million as part of efforts to address competition concerns related to its proposed merger with Saipem…",
+          "date": "2026-12-23",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545301-subsea7-strikes-260m-deal-to-sell-seven-borealis-pipelayer-to-allseas",
+          "relevant": false
+        },
+        {
+          "title": "Allseas lands $260m pipelayer in Saipem merger fallout",
+          "summary": "Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis, striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with…",
+          "date": "2026-12-22",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/allseas-lands-260m-pipelayer-in-saipem-merger-fallout/",
+          "relevant": false
+        },
+        {
+          "title": "Searah spuds Redha-1 deepwater exploration well offshore West Papua",
+          "summary": "Searah, the 50/50 joint venture between Eni and PETRONAS, began drilling the Redha-1 exploration well in the Bobara block offshore West Papua, Indonesia, on 16 December 2026. The well is in the frontier Aru Basin. The…",
+          "date": "2026-12-22",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/searah-spuds-redha-1-deepwater-exploration-well-offshore-west-papua-81550",
+          "relevant": false
+        },
+        {
           "title": "CIP Buys Half of SSE's 1.4GW Scottish Offshore Wind Project",
           "summary": "Copenhagen Infrastructure Partners (CIP) has acquired a 50% stake in the 1.4 GW Berwick Bank B offshore wind project in Scotland from SSE, as the partners target…",
           "date": "2026-12-22",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/545266-cip-buys-half-of-sse-s-1-4gw-scottish-offshore-wind-project",
+          "relevant": false
+        },
+        {
+          "title": "BW LPG acquires Gas Gabriela VLGC for $74m",
+          "summary": "BW LPG has agreed to acquire the Gas Gabriela, an 84,000m3 Panamax very large gas carrier (VLGC), for $74m.",
+          "date": "2026-12-21",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/bw-lpg-acquires-gas-gabriela-vlgc-74m/",
           "relevant": false
         },
         {
@@ -7766,14 +7878,6 @@
           "date": "2026-12-21",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private/",
-          "relevant": false
-        },
-        {
-          "title": "BW LPG acquires Gas Gabriela VLGC for $74m",
-          "summary": "BW LPG has agreed to acquire the Gas Gabriela, an 84,000m3 Panamax very large gas carrier (VLGC), for $74m.",
-          "date": "2026-12-21",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/bw-lpg-acquires-gas-gabriela-vlgc-74m/",
           "relevant": false
         },
         {
@@ -8975,30 +9079,6 @@
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/latvia-emerges-as-top-five-country-used-to-ship-russian-grain/",
           "relevant": false
-        },
-        {
-          "title": "DOF opts to sell 2018-built subsea vessel as attractive offer emerges",
-          "summary": "Norway's DOF Group is selling its 2018-built subsea construction vessel (CSV) Skandi Implementer to an undisclosed buyer. Mons S. Aase , CEO of...",
-          "date": "2026-10-23",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/23/dof-opts-to-sell-2018-built-subsea-vessel-as-attractive-offer-emerges",
-          "relevant": false
-        },
-        {
-          "title": "Prima Energy widens Southeast Asian footprint with stake in Jadestone",
-          "summary": "Prima Energy has expanded its regional footprint with the strategic acquisition of an interest in Jadestone Energy.",
-          "date": "2026-10-23",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/23/prima-energy-widens-southeast-asian-footprint-with-stake-in-jadestone",
-          "relevant": false
-        },
-        {
-          "title": "HD Hyundai and Kiewit to build new US shipyard",
-          "summary": "South Korea’s HD Hyundai has agreed to establish a joint venture with US engineering and construction giant Kiewit to build a new American shipyard, targeting operations from 2029. The venture, HD Kiewit Shipbuilding…",
-          "date": "2026-10-23",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/hd-hyundai-and-kiewit-to-build-new-us-shipyard/",
-          "relevant": false
         }
       ]
     },
@@ -9009,6 +9089,24 @@
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
         {
+          "title": "Harbour Energy to Exit Southeast Asia in $120M Andaman Deal",
+          "summary": "Harbour Energy has agreed to sell its interests in three offshore exploration licenses in Indonesia's Andaman Sea to South Korea's POSCO International for $120 million in cash…",
+          "date": "2026-12-23",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545297-harbour-energy-to-exit-southeast-asia-in-120m-andaman-deal",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
+          "summary": "Two tankers carrying Venezuelan oil are heading toward Southeast Asia, after previously signaling they would deliver the first cargoes from the country to China since the ouster of Nicolás Maduro.",
+          "date": "2026-12-22",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
           "title": "Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026",
           "summary": "At VIDEX 2026 in Hanoi, Vietnam displayed a 104.8 m ASW corvette, the PT-176 naval gun, the 240 km VSM-02 missile, and its revived BPS-500 class. The post Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026…",
           "date": "2026-12-22",
@@ -9016,6 +9114,15 @@
           "source_url": "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026/",
           "relevant": false,
           "region": "SEA"
+        },
+        {
+          "title": "Saudi Port Attacked as Houthis Step Up Strikes",
+          "summary": "The Houthis struck the Jazan port on Saudi Arabia's Red Sea coast.",
+          "date": "2026-12-22",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article/?rss=true",
+          "relevant": true,
+          "region": "KSA"
         },
         {
           "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
@@ -10805,77 +10912,6 @@
           "date": "2026-10-24",
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/uae-shuts-all-beaches-as-neighbors-grapple-with-oil-spill/",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "Yinson Production, PTSC cheer FSO’s first oil at Southeast Asian project",
-          "summary": "Yinson Production and PTSC have achieved first oil ahead of schedule at a floating storage and offloading (FSO) vessel deployed offshore Vietnam.",
-          "date": "2026-10-23",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/23/yinson-production-ptsc-cheer-fsos-first-oil-at-southeast-asian-project",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Petronas, TotalEnergies and Mitsui to develop CO2 storage area off Peninsular Malaysia",
-          "summary": "PETRONAS CCS Ventures (PCCSV), a wholly-owned subsidiary of Malaysia’s state-owned oil & gas firm Petronas, TotalEnergies EP CCS Malaysia and...",
-          "date": "2026-10-23",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/23/petronas-totalenergies-and-mitsui-to-develop-co2-storage-area-off-peninsular-malaysia",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Eni, PTTEP forge JV to consolidate stakes in ADNOC’s giant offshore sour gas asset",
-          "summary": "PTTEP and Eni have created Seela Energies to streamline operations and combine their stakes in an ADNOC-operated concession off the coast of the UAE.",
-          "date": "2026-10-23",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/23/eni-pttep-forge-jv-to-consolidate-stakes-in-adnocs-giant-offshore-sour-gas-asset",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "Malaysian survey services firm enters collaboration in Indonesia and Timor-Leste",
-          "summary": "Malaysian offshore soil investigation and geotechnical engineering services company Helms Geomarine has signed a memorandum of understanding...",
-          "date": "2026-10-23",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/23/malaysian-survey-services-firm-enters-collaboration-in-indonesia-and-timor-leste",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "Brent Tops $116 as Middle East Risks Grow",
-          "summary": "Oil prices climbed as escalating attacks on Saudi Arabia heightened fears of Middle East supply disruptions.",
-          "date": "2026-10-23",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/brent_tops_116_as_middle_east_risks_grow-23-oct-2026-184925-article/?rss=true",
-          "relevant": true,
-          "region": "KSA"
-        },
-        {
-          "title": "Physical Oil Prices Drop in Mideast",
-          "summary": "The physical prices of some Middle East crudes sold outside the Persian Gulf have dropped.",
-          "date": "2026-10-23",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/physical_oil_prices_drop_in_mideast-23-oct-2026-184922-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "PTTEP, Eni Launch Joint Venture for ADNOC-Operated Ghasha Offshore Project",
-          "summary": "Thailand's PTT Exploration and Production (PTTEP) and Eni have established an equally owned joint venture to hold their interests in the Ghasha gas development offshore Abu Dhabi…",
-          "date": "2026-10-23",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543863-pttep-eni-launch-joint-venture-for-adnoc-operated-ghasha-offshore-project",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "ADNOC's XRG Eyes Stake in Eni's Libya Oil and Gas Business",
-          "summary": "XRG, the international investment arm of Abu Dhabi National Oil Company (ADNOC), is in talks with Eni about potentially buying a stake in the Italian company's oil and gas business in Libya…",
-          "date": "2026-10-23",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543860-adnoc-s-xrg-eyes-stake-in-eni-s-libya-oil-and-gas-business",
           "relevant": true,
           "region": "UAE"
         }
