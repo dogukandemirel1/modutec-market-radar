@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T11:23:27Z",
+  "last_updated": "2026-12-24T11:23:22Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -385,6 +385,30 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "XRG to Acquire Stake in Browse Gas Project",
+          "summary": "XRG will acquire a 10.67 percent interest for $225 million, plus a further $175 million if the venture makes a final investment decision by June 30, 2032, Woodside said.",
+          "date": "2026-12-24",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/xrg_to_acquire_stake_in_browse_gas_project-24-dec-2026-185395-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Finder Energy Picks OneSubsea, Trident Oceanus for Timor-Leste Oil Project",
+          "summary": "Finder Energy has signed an engineering, procurement and construction (EPC) contract with OneSubsea and a separate conditional agreement with Trident Oceanus for…",
+          "date": "2026-12-24",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545335-finder-energy-picks-onesubsea-trident-oceanus-for-timor-leste-oil-project",
+          "relevant": false
+        },
+        {
+          "title": "Great Eastern steps up tanker expansion with MR newbuild pair",
+          "summary": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted…",
+          "date": "2026-12-23",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair/",
+          "relevant": false
+        },
+        {
           "title": "Hanwha Ocean denies receiving Samsung FLNG designs after raids",
           "summary": "South Korean shipbuilder Hanwha Ocean has denied receiving confidential floating LNG designs from rival Samsung Heavy Industries after investigators searched its offices on Tuesday. Investigators from Seoul searched the…",
           "date": "2026-12-23",
@@ -401,11 +425,27 @@
           "relevant": false
         },
         {
-          "title": "DeepOcean bags US Gulf installation job",
-          "summary": "Norwegian subsea contractor DeepOcean has lined up Østensjø Rederi’s Edda Freya for a new installation campaign at a platform in the US Gulf of Mexico. An unnamed oil major has hired DeepOcean to install two dynamic…",
+          "title": "ADNOC Drilling wins first Drill-to-Operate contract",
+          "summary": "ADNOC Drilling secured a four-year award from ADNOC Onshore to connect wells to production facilities at five fields in Abu Dhabi. It is the company’s first tie-in contract under Drill-to-Operate, a strategy that makes…",
           "date": "2026-12-23",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/deepocean-bags-for-us-gulf-installation-job/",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/adnoc-drilling-wins-first-drill-to-operate-contract-81570",
+          "relevant": true
+        },
+        {
+          "title": "Australis contracts Patterson-UTI rig for Tuscaloosa Marine Shale well",
+          "summary": "Australis Oil & Gas contracted Patterson-UTI Rig 585 to drill the Willson 1H horizontal well in the Tuscaloosa Marine Shale, which extends across central Louisiana and southwest Mississippi. The APEX PK rig is currently…",
+          "date": "2026-12-23",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/australis-contracts-patterson-uti-rig-for-tuscaloosa-marine-shale-well-81563",
+          "relevant": false
+        },
+        {
+          "title": "Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation",
+          "summary": "The European Investment Bank (EIB) and Fincantieri announce the signing of a €40 million financing agreement to accelerate digital transformation and technological innovation in the shipbuilding sector through the…",
+          "date": "2026-12-23",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing/",
           "relevant": false
         },
         {
@@ -441,6 +481,38 @@
           "relevant": false
         },
         {
+          "title": "Lockheed Martin receives $271m in F-35 and Aegis contract modifications",
+          "summary": "Lockheed Martin has received three contract modifications valued at a combined $271.3m, covering F-35 aircraft upgrades and continued support for the Aegis combat system. The post Lockheed Martin receives $271m in F-35…",
+          "date": "2026-12-23",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/lockheed-martin-contracts-f35-aegis/",
+          "relevant": false
+        },
+        {
+          "title": "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2",
+          "summary": "Dutch marine contractor Van Oord has completed its offshore installation scope for the 1.5 GW Baltica 2 offshore wind farm in Poland, including the installation of 111 monopile foundations…",
+          "date": "2026-12-23",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545316-van-oord-completes-111-monopile-installation-campaign-at-baltica-2",
+          "relevant": false
+        },
+        {
+          "title": "Petrobras Taps Yinson for New FPSO to Revive Albacora Field",
+          "summary": "Brazil's Petrobras has signed a contract with Yinson for the construction of the P-88 floating production, storage and offloading (FPSO) vessel for the revitalization…",
+          "date": "2026-12-23",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545315-petrobras-taps-yinson-for-new-fpso-to-revive-albacora-field",
+          "relevant": false
+        },
+        {
+          "title": "DeepOcean bags US Gulf installation job",
+          "summary": "Norwegian subsea contractor DeepOcean has lined up Østensjø Rederi’s Edda Freya for a new installation campaign at a platform in the US Gulf of Mexico. An unnamed oil major has hired DeepOcean to install two dynamic…",
+          "date": "2026-12-23",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/deepocean-bags-for-us-gulf-installation-job/",
+          "relevant": false
+        },
+        {
           "title": "Nigeria's First Floating LNG Project Gets $2.5B Green Light",
           "summary": "Nigeria's state-owned NNPC, UTM FLNG and the Delta State Government have reached a final investment decision (FID) on a $2.5 billion floating liquefied natural gas (FLNG) project offshore Nigeria…",
           "date": "2026-12-23",
@@ -454,22 +526,6 @@
           "date": "2026-12-23",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/545299-eni-nears-investment-decision-on-nigerian-offshore-oil-project",
-          "relevant": false
-        },
-        {
-          "title": "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters",
-          "summary": "The U.S. Coast Guard is upgrading Kodiak's waterfront infrastructure to accommodate its next generation of Arctic cutters, with a new $60 million contract modification adding berthing capacity for two major vessels…",
-          "date": "2026-12-22",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/coast-guard-adds-60-million-to-kodiak-pier-upgrade-for-arctic-security-cutters/",
-          "relevant": false
-        },
-        {
-          "title": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
-          "summary": "Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed…",
-          "date": "2026-12-22",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/yang-mings-dry-bulk-arm-seals-32m-coal-shipping-deal/",
           "relevant": false
         },
         {
@@ -494,6 +550,30 @@
           "date": "2026-12-22",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/delek_us_pbf_energy_refineries_bag_26mm_in_defense_production_funding-22-dec-2026-185378-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Desan and East Coast Repair team up for US Navy frigate bid",
+          "summary": "Turkish shipbuilder Desan Shipyard and US-based East Coast Repair & Fabrication have signed a memorandum of understanding to pursue a potential US Navy frigate contract. The post Desan and East Coast Repair team up for…",
+          "date": "2026-12-22",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/desan-east-coast-repair/",
+          "relevant": false
+        },
+        {
+          "title": "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters",
+          "summary": "The U.S. Coast Guard is upgrading Kodiak's waterfront infrastructure to accommodate its next generation of Arctic cutters, with a new $60 million contract modification adding berthing capacity for two major vessels…",
+          "date": "2026-12-22",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/coast-guard-adds-60-million-to-kodiak-pier-upgrade-for-arctic-security-cutters/",
+          "relevant": false
+        },
+        {
+          "title": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
+          "summary": "Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed…",
+          "date": "2026-12-22",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/yang-mings-dry-bulk-arm-seals-32m-coal-shipping-deal/",
           "relevant": false
         },
         {
@@ -553,6 +633,22 @@
           "relevant": false
         },
         {
+          "title": "Mubadala reaches FID on Indonesia’s Tangkulo deepwater gas project",
+          "summary": "Mubadala has taken a FID on the Tangkulo gas development offshore northern Sumatra, Indonesia, where first gas is targeted for early 2029.",
+          "date": "2026-12-21",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/mubadala-fid-indonesias-tangkulo-project/",
+          "relevant": false
+        },
+        {
+          "title": "Fincantieri wins $1.2bn contract to build four McClung-class vessels",
+          "summary": "Fincantieri, through its unit Fincantieri Marine Group, has been named as primary shipbuilder for the US Navy’s Landing Ship Medium (LSM) programme and awarded a contract worth about $1.2bn to build four McClung-class…",
+          "date": "2026-12-21",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/fincantieri-contract-mcclung-class-vessels/",
+          "relevant": false
+        },
+        {
           "title": "Indonesia Energy resumes WK-5 drilling after mud pump repair",
           "summary": "Indonesia Energy restarted operations at the WK-5 well on the Kruh Block, onshore Sumatra, after work stopped for about 22 days while the drilling contractor repaired a failed mud pump. The repair is complete, and the…",
           "date": "2026-12-21",
@@ -582,22 +678,6 @@
           "date": "2026-12-21",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/eni_awards_10year_gas_supply_contract_to_equinor_for_france-21-dec-2026-185360-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Mubadala reaches FID on Indonesia’s Tangkulo deepwater gas project",
-          "summary": "Mubadala has taken a FID on the Tangkulo gas development offshore northern Sumatra, Indonesia, where first gas is targeted for early 2029.",
-          "date": "2026-12-21",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/mubadala-fid-indonesias-tangkulo-project/",
-          "relevant": false
-        },
-        {
-          "title": "Fincantieri wins $1.2bn contract to build four McClung-class vessels",
-          "summary": "Fincantieri, through its unit Fincantieri Marine Group, has been named as primary shipbuilder for the US Navy’s Landing Ship Medium (LSM) programme and awarded a contract worth about $1.2bn to build four McClung-class…",
-          "date": "2026-12-21",
-          "source_name": "Naval Technology",
-          "source_url": "https://www.naval-technology.com/news/fincantieri-contract-mcclung-class-vessels/",
           "relevant": false
         },
         {
@@ -5097,6 +5177,22 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "Sanctions now cover a fifth of global crude tanker capacity",
+          "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s…",
+          "date": "2026-12-23",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
+          "relevant": false
+        },
+        {
+          "title": "Cuba-bound shipping faces mounting US enforcement risks",
+          "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its…",
+          "date": "2026-12-23",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/",
+          "relevant": false
+        },
+        {
           "title": "Oil Prices Slide as Trump Signals No Immediate Action Against Iran",
           "summary": "Oil fell over $1 on Wednesday after US President Donald Trump said there were no immediate plans regarding military action against Iran, while a stronger dollar…",
           "date": "2026-12-23",
@@ -5113,22 +5209,6 @@
           "relevant": false
         },
         {
-          "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
-          "summary": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on the Persian Gulf.",
-          "date": "2026-12-22",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
-          "relevant": false
-        },
-        {
-          "title": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup",
-          "summary": "Greenland wants to turn a growing Danish and US military presence into a new pillar for its economy, which relies on fishing and grants from Denmark, as local firms find ways to scale up to cope with rising demand.",
-          "date": "2026-12-22",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
-          "relevant": false
-        },
-        {
           "title": "Nigeria to Start Building Refined Oil Stocks as Buffers Thin Out",
           "summary": "Nigeria's state oil company and the Nigerian Midstream and Downstream Petroleum Regulatory Authority signed a memorandum of understanding to build national reserves of refined products, as recent official figures show…",
           "date": "2026-12-22",
@@ -5142,6 +5222,22 @@
           "date": "2026-12-22",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/knop-buyout-bid-knutsen-nyk-offshore-tankers/",
+          "relevant": false
+        },
+        {
+          "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+          "summary": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on the Persian Gulf.",
+          "date": "2026-12-22",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
+          "relevant": false
+        },
+        {
+          "title": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup",
+          "summary": "Greenland wants to turn a growing Danish and US military presence into a new pillar for its economy, which relies on fishing and grants from Denmark, as local firms find ways to scale up to cope with rising demand.",
+          "date": "2026-12-22",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
           "relevant": false
         },
         {
@@ -7825,6 +7921,30 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "Petrobras Regains Full Ownership of Two Brazilian Offshore Oil Fields",
+          "summary": "Brazilian state-owned oil company Petrobras has completed the acquisition of a 50% interest in the Tartaruga Verde field and Module III of the Espadarte field offshore Brazil…",
+          "date": "2026-12-24",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545336-petrobras-regains-full-ownership-of-two-brazilian-offshore-oil-fields",
+          "relevant": false
+        },
+        {
+          "title": "Woodside to Sell Browse Gas Stake to Abu Dhabi's XRG for Up to $400M",
+          "summary": "Woodside has agreed to sell a 10.67% participating interest in the Browse gas joint venture offshore Western Australia to an affiliate of XRG in a deal worth up to $400 million…",
+          "date": "2026-12-24",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545331-woodside-to-sell-browse-gas-stake-to-abu-dhabi-s-xrg-for-up-to-400m",
+          "relevant": true
+        },
+        {
+          "title": "Shell to Exit Silicon Ranch, Completes Sprng Energy Sale",
+          "summary": "Shell said it had completed the divestment of Indian renewables platform Solenergi, which includes the Sprng Energy group of companies, and agreed to sell its minority stake in Silicon Ranch in the U.S.",
+          "date": "2026-12-23",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/shell_to_exit_silicon_ranch_completes_sprng_energy_sale-23-dec-2026-185391-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "Subsea7 Strikes $260M Deal to Sell Seven Borealis Pipelayer to Allseas",
           "summary": "Subsea7 has agreed to sell its Seven Borealis pipelay vessel to Allseas for $260 million as part of efforts to address competition concerns related to its proposed merger with Saipem…",
           "date": "2026-12-23",
@@ -7833,19 +7953,19 @@
           "relevant": false
         },
         {
-          "title": "Allseas lands $260m pipelayer in Saipem merger fallout",
-          "summary": "Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis, striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with…",
-          "date": "2026-12-22",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/allseas-lands-260m-pipelayer-in-saipem-merger-fallout/",
-          "relevant": false
-        },
-        {
           "title": "Searah spuds Redha-1 deepwater exploration well offshore West Papua",
           "summary": "Searah, the 50/50 joint venture between Eni and PETRONAS, began drilling the Redha-1 exploration well in the Bobara block offshore West Papua, Indonesia, on 16 December 2026. The well is in the frontier Aru Basin. The…",
           "date": "2026-12-22",
           "source_name": "Drilling Contractor",
           "source_url": "https://drillingcontractor.org/searah-spuds-redha-1-deepwater-exploration-well-offshore-west-papua-81550",
+          "relevant": false
+        },
+        {
+          "title": "Allseas lands $260m pipelayer in Saipem merger fallout",
+          "summary": "Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis, striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with…",
+          "date": "2026-12-22",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/allseas-lands-260m-pipelayer-in-saipem-merger-fallout/",
           "relevant": false
         },
         {
@@ -9088,6 +9208,42 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Harbour Energy to sell Andaman Sea licences to Posco for $120m",
+          "summary": "UK-based Harbour Energy has agreed to sell its interests in the Andaman Sea licences in Indonesia to Posco International for $120m in cash.",
+          "date": "2026-12-24",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/harbour-energy-to-sell-andaman-licences-posco/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
+          "summary": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an…",
+          "date": "2026-12-23",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/abu-dhabi-investor-swoops-for-control-of-gulf-energy-maritime/",
+          "relevant": true,
+          "region": "UAE"
+        },
+        {
+          "title": "ADNOC, TAQA Achieve First Water at Treatment Plant",
+          "summary": "'The milestone marks significant progress in commissioning the world's largest sulphate removal plant for the oil and gas industry', a statement posted on ADNOC's website said.",
+          "date": "2026-12-23",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/adnoc_taqa_achieve_first_water_at_treatment_plant-23-dec-2026-185392-article/?rss=true",
+          "relevant": true,
+          "region": "UAE"
+        },
+        {
+          "title": "Viridien Embarks on Next Phase of Seismic Reimaging Project off Malaysia",
+          "summary": "French geoscience company Viridien has started the second phase of its 44,000 km2 East Sarawak seismic reimaging program offshore Malaysia, covering 17,800 km2 of existing 3D seismic data…",
+          "date": "2026-12-23",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545319-viridien-embarks-on-next-phase-of-seismic-reimaging-project-off-malaysia",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "Harbour Energy to Exit Southeast Asia in $120M Andaman Deal",
           "summary": "Harbour Energy has agreed to sell its interests in three offshore exploration licenses in Indonesia's Andaman Sea to South Korea's POSCO International for $120 million in cash…",
@@ -10905,15 +11061,6 @@
           "source_url": "https://splash247.com/malaysian-owner-adds-two-boxships-at-local-sapor-shipbuilding/",
           "relevant": false,
           "region": "SEA"
-        },
-        {
-          "title": "UAE Shuts All Beaches As Neighbors Grapple With Oil Spill",
-          "summary": "Oct 24 (Reuters) – Ras Al Khaimah authorities said on Saturday that all beaches in the emirate would be closed until further notice, a day after anoffshore oil leak prompted beach closures in...",
-          "date": "2026-10-24",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/uae-shuts-all-beaches-as-neighbors-grapple-with-oil-spill/",
-          "relevant": true,
-          "region": "UAE"
         }
       ]
     }
