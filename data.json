@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T11:23:22Z",
+  "last_updated": "2026-12-25T11:27:33Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -8,6 +8,14 @@
       "short_title": "Day-Rates",
       "description": "Benchmark day-rate trends for jackups, floaters and offshore support vessels across key regions.",
       "items": [
+        {
+          "title": "Eldorado Drilling strikes deal for SFL semisub",
+          "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries…",
+          "date": "2026-12-24",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
+          "relevant": false
+        },
         {
           "title": "COSL Innovator lined up for Equinor wildcat in block 31/4",
           "summary": "The Norwegian Ocean Industry Authority (Havtil) granted Equinor consent to drill exploration well 31/4-13 S in the North Sea with the semisubmersible COSL Innovator. The well will target the Sjørøver prospect in…",
@@ -385,6 +393,30 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+          "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two…",
+          "date": "2026-12-24",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
+          "relevant": false
+        },
+        {
+          "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+          "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal…",
+          "date": "2026-12-24",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/",
+          "relevant": false
+        },
+        {
+          "title": "Venture Global Secures 40 MMt LNG Sales to Asian Buyers",
+          "summary": "Venture Global announced two 20-year liquefied natural gas contracts with Japan's Marubeni and Thailand's PTT, each deal for one million metric tons per year.",
+          "date": "2026-12-24",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/venture_global_secures_40_mmt_lng_sales_to_asian_buyers-24-dec-2026-185400-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "XRG to Acquire Stake in Browse Gas Project",
           "summary": "XRG will acquire a 10.67 percent interest for $225 million, plus a further $175 million if the venture makes a final investment decision by June 30, 2032, Woodside said.",
           "date": "2026-12-24",
@@ -406,22 +438,6 @@
           "date": "2026-12-23",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair/",
-          "relevant": false
-        },
-        {
-          "title": "Hanwha Ocean denies receiving Samsung FLNG designs after raids",
-          "summary": "South Korean shipbuilder Hanwha Ocean has denied receiving confidential floating LNG designs from rival Samsung Heavy Industries after investigators searched its offices on Tuesday. Investigators from Seoul searched the…",
-          "date": "2026-12-23",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/hanwha-ocean-denies-receiving-samsung-flng-designs-after-raids/",
-          "relevant": false
-        },
-        {
-          "title": "Nigeria gives go-ahead for $2.5bn FLNG project",
-          "summary": "Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State…",
-          "date": "2026-12-23",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/",
           "relevant": false
         },
         {
@@ -465,14 +481,6 @@
           "relevant": false
         },
         {
-          "title": "Nigeria Goes Ahead with $2.5B, 1.5MMtpa Floating LNG Project",
-          "summary": "The country's first floating LNG facility will produce 1.5 million tons of the fuel annually and 300,000 tons of natural gas liquids.",
-          "date": "2026-12-23",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/nigeria_goes_ahead_with_25b_15mmtpa_floating_lng_project-23-dec-2026-185380-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "UTM Offshore reaches FID on $2.5bn Nigeria FLNG project",
           "summary": "UTM Offshore, together with the Nigerian National Petroleum Company (NNPC) and the Delta State Government, has reached a final investment decision (FID) on the UTM floating liquefied natural gas (FLNG) project.",
           "date": "2026-12-23",
@@ -502,6 +510,30 @@
           "date": "2026-12-23",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/545315-petrobras-taps-yinson-for-new-fpso-to-revive-albacora-field",
+          "relevant": false
+        },
+        {
+          "title": "Hanwha Ocean denies receiving Samsung FLNG designs after raids",
+          "summary": "South Korean shipbuilder Hanwha Ocean has denied receiving confidential floating LNG designs from rival Samsung Heavy Industries after investigators searched its offices on Tuesday. Investigators from Seoul searched the…",
+          "date": "2026-12-23",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/hanwha-ocean-denies-receiving-samsung-flng-designs-after-raids/",
+          "relevant": false
+        },
+        {
+          "title": "Nigeria gives go-ahead for $2.5bn FLNG project",
+          "summary": "Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State…",
+          "date": "2026-12-23",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/",
+          "relevant": false
+        },
+        {
+          "title": "Nigeria Goes Ahead with $2.5B, 1.5MMtpa Floating LNG Project",
+          "summary": "The country's first floating LNG facility will produce 1.5 million tons of the fuel annually and 300,000 tons of natural gas liquids.",
+          "date": "2026-12-23",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/nigeria_goes_ahead_with_25b_15mmtpa_floating_lng_project-23-dec-2026-185380-article/?rss=true",
           "relevant": false
         },
         {
@@ -545,19 +577,19 @@
           "relevant": false
         },
         {
-          "title": "Delek US, PBF Energy Refineries Bag $26MM in Defense Production Funding",
-          "summary": "The U.S. DOE drew from the Defense Production Act to award over $26 million in funding to optimize production from seven existing refineries in five states.",
-          "date": "2026-12-22",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/delek_us_pbf_energy_refineries_bag_26mm_in_defense_production_funding-22-dec-2026-185378-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "Desan and East Coast Repair team up for US Navy frigate bid",
           "summary": "Turkish shipbuilder Desan Shipyard and US-based East Coast Repair & Fabrication have signed a memorandum of understanding to pursue a potential US Navy frigate contract. The post Desan and East Coast Repair team up for…",
           "date": "2026-12-22",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/desan-east-coast-repair/",
+          "relevant": false
+        },
+        {
+          "title": "Delek US, PBF Energy Refineries Bag $26MM in Defense Production Funding",
+          "summary": "The U.S. DOE drew from the Defense Production Act to award over $26 million in funding to optimize production from seven existing refineries in five states.",
+          "date": "2026-12-22",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/delek_us_pbf_energy_refineries_bag_26mm_in_defense_production_funding-22-dec-2026-185378-article/?rss=true",
           "relevant": false
         },
         {
@@ -633,19 +665,19 @@
           "relevant": false
         },
         {
-          "title": "Mubadala reaches FID on Indonesia’s Tangkulo deepwater gas project",
-          "summary": "Mubadala has taken a FID on the Tangkulo gas development offshore northern Sumatra, Indonesia, where first gas is targeted for early 2029.",
-          "date": "2026-12-21",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/mubadala-fid-indonesias-tangkulo-project/",
-          "relevant": false
-        },
-        {
           "title": "Fincantieri wins $1.2bn contract to build four McClung-class vessels",
           "summary": "Fincantieri, through its unit Fincantieri Marine Group, has been named as primary shipbuilder for the US Navy’s Landing Ship Medium (LSM) programme and awarded a contract worth about $1.2bn to build four McClung-class…",
           "date": "2026-12-21",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/fincantieri-contract-mcclung-class-vessels/",
+          "relevant": false
+        },
+        {
+          "title": "Mubadala reaches FID on Indonesia’s Tangkulo deepwater gas project",
+          "summary": "Mubadala has taken a FID on the Tangkulo gas development offshore northern Sumatra, Indonesia, where first gas is targeted for early 2029.",
+          "date": "2026-12-21",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/mubadala-fid-indonesias-tangkulo-project/",
           "relevant": false
         },
         {
@@ -5151,22 +5183,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/seatrium-lands-deal-to-complete-keppels-offshore-rig-quartet/",
           "relevant": false
-        },
-        {
-          "title": "Iberdrola Secures New EIB Loan for Brazil Grid Upgrades",
-          "summary": "Iberdrola's Brazilian subsidiary has secured another loan from the European Investment Bank to help modernize the electricity infrastructure in the states of Sao Paulo and Mato Grosso do Sul.",
-          "date": "2026-10-25",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/iberdrola_secures_new_eib_loan_for_brazil_grid_upgrades-25-oct-2026-184924-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Navantia launches seventh Avante corvette for Saudi Arabia",
-          "summary": "On October 25, 2026, Navantia launched the seventh corvette built for the Royal Saudi Naval Forces at its shipyards in the Bay of Cádiz. The ship, to be named Neom, is the second in the batch contracted in 2025…",
-          "date": "2026-10-25",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/navantia-launches-seventh-avante-corvette-for-saudi-arabia/",
-          "relevant": true
         }
       ]
     },
@@ -5176,6 +5192,14 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "Abu Dhabi’s IRHGT commits $1.3bn to Essar energy assets",
+          "summary": "Abu Dhabi-based IRH Global Trading (IRHGT) has agreed to invest $1.25bn in the Essar Energy Platform as part of a new strategic partnership with India-founded conglomerate Essar Group.",
+          "date": "2026-12-24",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/irhgt-investment-essar-energy-assets/",
+          "relevant": true
+        },
         {
           "title": "Sanctions now cover a fifth of global crude tanker capacity",
           "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s…",
@@ -5209,19 +5233,19 @@
           "relevant": false
         },
         {
-          "title": "Nigeria to Start Building Refined Oil Stocks as Buffers Thin Out",
-          "summary": "Nigeria's state oil company and the Nigerian Midstream and Downstream Petroleum Regulatory Authority signed a memorandum of understanding to build national reserves of refined products, as recent official figures show…",
-          "date": "2026-12-22",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/nigeria_to_start_building_refined_oil_stocks_as_buffers_thin_out-22-dec-2026-185373-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "KNOP gets sweetened buyout bid from Knutsen NYK Offshore Tankers",
           "summary": "UK-based KNOT Offshore Partners (KNOP) has received a fresh proposal from Knutsen NYK Offshore Tankers to acquire all of the partnership’s publicly held common units for $12.50 each in cash.",
           "date": "2026-12-22",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/knop-buyout-bid-knutsen-nyk-offshore-tankers/",
+          "relevant": false
+        },
+        {
+          "title": "Nigeria to Start Building Refined Oil Stocks as Buffers Thin Out",
+          "summary": "Nigeria's state oil company and the Nigerian Midstream and Downstream Petroleum Regulatory Authority signed a memorandum of understanding to build national reserves of refined products, as recent official figures show…",
+          "date": "2026-12-22",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/nigeria_to_start_building_refined_oil_stocks_as_buffers_thin_out-22-dec-2026-185373-article/?rss=true",
           "relevant": false
         },
         {
@@ -7921,6 +7945,22 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+          "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem…",
+          "date": "2026-12-24",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
+          "relevant": false
+        },
+        {
+          "title": "Uniper Completes Sale of OPAL Pipeline Stake to Hy24",
+          "summary": "Hy24 completed the acquisition of Uniper's 20 percent stake in the OPAL gas pipeline between Germany and Czechia, among assets Uniper agreed to offload to satisfy EU conditions for the German government's bailout of the…",
+          "date": "2026-12-24",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/uniper_completes_sale_of_opal_pipeline_stake_to_hy24-24-dec-2026-185397-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "Petrobras Regains Full Ownership of Two Brazilian Offshore Oil Fields",
           "summary": "Brazilian state-owned oil company Petrobras has completed the acquisition of a 50% interest in the Tartaruga Verde field and Module III of the Espadarte field offshore Brazil…",
           "date": "2026-12-24",
@@ -9191,14 +9231,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/trader-alkagesta-enters-shipowning-with-turkish-bunker-fleet-takeover/",
           "relevant": false
-        },
-        {
-          "title": "Latvia Emerges As Top-Five Country Used To Ship Russian Grain",
-          "summary": "MOSCOW, Oct 23 (Reuters) – Latvia, a member of the European Union and NATO, has emerged as one of the top five countries used to ship Russian grain this marketing season despite strained political...",
-          "date": "2026-10-25",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/latvia-emerges-as-top-five-country-used-to-ship-russian-grain/",
-          "relevant": false
         }
       ]
     },
@@ -9208,6 +9240,15 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "IRH to Invest $1.25B in Essar Energy Business",
+          "summary": "The trading arm of Abu Dhabi-based International Resources Holding agreed to invest $1.25 billion in Essar Group's energy businesses.",
+          "date": "2026-12-25",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/irh_to_invest_125b_in_essar_energy_business-25-dec-2026-185389-article/?rss=true",
+          "relevant": true,
+          "region": "UAE"
+        },
         {
           "title": "Harbour Energy to sell Andaman Sea licences to Posco for $120m",
           "summary": "UK-based Harbour Energy has agreed to sell its interests in the Andaman Sea licences in Indonesia to Posco International for $120m in cash.",
@@ -9254,20 +9295,20 @@
           "region": "SEA"
         },
         {
-          "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
-          "summary": "Two tankers carrying Venezuelan oil are heading toward Southeast Asia, after previously signaling they would deliver the first cargoes from the country to China since the ouster of Nicolás Maduro.",
-          "date": "2026-12-22",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
           "title": "Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026",
           "summary": "At VIDEX 2026 in Hanoi, Vietnam displayed a 104.8 m ASW corvette, the PT-176 naval gun, the 240 km VSM-02 missile, and its revived BPS-500 class. The post Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026…",
           "date": "2026-12-22",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
+          "summary": "Two tankers carrying Venezuelan oil are heading toward Southeast Asia, after previously signaling they would deliver the first cargoes from the country to China since the ouster of Nicolás Maduro.",
+          "date": "2026-12-22",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/",
           "relevant": false,
           "region": "SEA"
         },
