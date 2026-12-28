@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T11:05:20Z",
+  "last_updated": "2026-12-28T12:57:49Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -393,6 +393,70 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Asian Importers Seek Stronger Oil Contract Safeguards",
+          "summary": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the U.S.-Iran war roiled the market, as talks continue in the final days before yearend.",
+          "date": "2026-12-28",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/asian_importers_seek_stronger_oil_contract_safeguards-28-dec-2026-185407-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "PTTEP, Partners Move Ahead with Five Offshore Developments in Malaysia",
+          "summary": "Thailand's PTT Exploration and Production (PTTEP) and its partners have reached final investment decisions (FID) on five offshore fields in Malaysia, advancing developments…",
+          "date": "2026-12-28",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545369-pttep-partners-move-ahead-with-five-offshore-developments-in-malaysia",
+          "relevant": false
+        },
+        {
+          "title": "Seagems’ Jade MPSV Up for $30M Subsea Campaign Offshore Brazil",
+          "summary": "Paratus Energy's Seagems joint venture with Vantris Energy has received a conditional letter of award for subsea installation work offshore Brazil using its multi…",
+          "date": "2026-12-28",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545364-seagems-jade-mpsv-up-for-30m-subsea-campaign-offshore-brazil",
+          "relevant": false
+        },
+        {
+          "title": "Aker Solutions Secures Equinor Contract for Åsgard B Gas Tie-Back",
+          "summary": "Norwegian engineering company Aker Solutions has secured a front-end engineering and design (FEED) contract from Equinor to prepare the Åsgard B platform for gas…",
+          "date": "2026-12-28",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545363-aker-solutions-secures-equinor-contract-for-sgard-b-gas-tie-back",
+          "relevant": false
+        },
+        {
+          "title": "Dolphin Drilling's Semi-Sub Rig Starts Drilling for Repsol off Spain",
+          "summary": "Norwegian offshore drilling contractor Dolphin Drilling has started operations with its Borgland Dolphin semi-submersible rig under a contract with Repsol offshore Spain…",
+          "date": "2026-12-28",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545362-dolphin-drilling-s-semi-sub-rig-starts-drilling-for-repsol-off-spain",
+          "relevant": false
+        },
+        {
+          "title": "Cadeler Lines Up Two-Vessel Offshore Wind Job Worth Up to $320M",
+          "summary": "Offshore wind installation contractor Cadeler has signed a contract with an undisclosed client for the transport and installation of offshore wind foundations in Europe…",
+          "date": "2026-12-28",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545361-cadeler-lines-up-two-vessel-offshore-wind-job-worth-up-to-320m",
+          "relevant": false
+        },
+        {
+          "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+          "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two…",
+          "date": "2026-12-24",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
+          "relevant": false
+        },
+        {
+          "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+          "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal…",
+          "date": "2026-12-24",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/",
+          "relevant": false
+        },
+        {
           "title": "Venture Global Secures 40 MMt LNG Sales to Asian Buyers",
           "summary": "Venture Global announced two 20-year liquefied natural gas contracts with Japan's Marubeni and Thailand's PTT, each deal for one million metric tons per year.",
           "date": "2026-12-24",
@@ -414,22 +478,6 @@
           "date": "2026-12-24",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/545335-finder-energy-picks-onesubsea-trident-oceanus-for-timor-leste-oil-project",
-          "relevant": false
-        },
-        {
-          "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
-          "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two…",
-          "date": "2026-12-24",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
-          "relevant": false
-        },
-        {
-          "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
-          "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal…",
-          "date": "2026-12-24",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/",
           "relevant": false
         },
         {
@@ -4767,118 +4815,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/baker-hughes-lands-eni-offshore-double-and-golar-flng-order/",
           "relevant": false
-        },
-        {
-          "title": "Shell ups its production ante with first oil from US Gulf project’s third chapter",
-          "summary": "Shell has tied new wells into an existing floating oil facility, boosting deepwater output in the U.S. Gulf of Mexico (Gulf of America).",
-          "date": "2026-10-28",
-          "source_name": "Offshore Energy",
-          "source_url": "https://www.offshore-energy.biz/2026/10/28/shell-ups-its-production-ante-with-first-oil-from-us-gulf-projects-third-chapter",
-          "relevant": false
-        },
-        {
-          "title": "Baker Hughes' subsea systems to help fast-track Cyprus's first commercial gas project",
-          "summary": "Baker Hughes has been awarded a contract by Italy’s energy giant Eni for the supply of subsea production systems and services for Cyprus's...",
-          "date": "2026-10-28",
-          "source_name": "Offshore Energy",
-          "source_url": "https://www.offshore-energy.biz/2026/10/28/baker-hughes-subsea-systems-to-help-fast-track-cypruss-first-commercial-gas-project",
-          "relevant": false
-        },
-        {
-          "title": "Shell ups its production ante with first oil from US Gulf project’s third chapter",
-          "summary": "Shell has tied new wells into an existing floating oil facility, boosting deepwater output in the U.S. Gulf of Mexico (Gulf of America).",
-          "date": "2026-10-28",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/28/shell-ups-its-production-ante-with-first-oil-from-us-gulf-projects-third-chapter",
-          "relevant": false
-        },
-        {
-          "title": "Baker Hughes' subsea systems to help fast-track Cyprus's first commercial gas project",
-          "summary": "Baker Hughes has been awarded a contract by Italy’s energy giant Eni for the supply of subsea production systems and services for Cyprus's...",
-          "date": "2026-10-28",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/28/baker-hughes-subsea-systems-to-help-fast-track-cypruss-first-commercial-gas-project",
-          "relevant": false
-        },
-        {
-          "title": "DeepOcean to employ recently upgraded subsea vessel offshore Ghana",
-          "summary": "DeepOcean has secured a contract with Tullow Ghana Ltd, a subsidiary of the UK-headquartered Tullow Oil, for a riser retermination project in...",
-          "date": "2026-10-28",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/28/deepocean-to-employ-recently-upgraded-subsea-vessel-offshore-ghana",
-          "relevant": false
-        },
-        {
-          "title": "Fairbanks Morse Defense wins $99m US Navy submarine overhaul contract",
-          "summary": "Fairbanks Morse Defence (FMD) has secured a $99.09m contract from the US Naval Sea Systems Command (NAVSEA) to provide overhaul and life extension services for emergency diesel generators on six US Navy nuclear…",
-          "date": "2026-10-28",
-          "source_name": "Naval Technology",
-          "source_url": "https://www.naval-technology.com/news/fmd-us-navy-submarine-overhaul/",
-          "relevant": false
-        },
-        {
-          "title": "Eni awards Saipem drilling contracts for Cyprus and Ghana",
-          "summary": "Saipem won two offshore drilling contracts from Eni subsidiaries, one for the drillship Saipem 10000 offshore Cyprus and one for the semisubmersible Scarabeo 9 offshore Ghana. The awards add visibility on fleet…",
-          "date": "2026-10-28",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/eni-awards-saipem-drilling-contracts-for-cyprus-and-ghana-80644",
-          "relevant": false
-        },
-        {
-          "title": "ADES books Indonesia contract, one-year Angola extension for Shelf Drilling jackups",
-          "summary": "ADES secured new work for two jackups from its Shelf Drilling fleet, signing the Shelf Drilling Perseverance to PT Pertamina Hulu Mahakam (PHM) in Indonesia and receiving notice that a major international oil company…",
-          "date": "2026-10-28",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/ades-books-indonesia-contract-and-one-year-angola-extension-for-shelf-drilling-jackups-80637",
-          "relevant": false
-        },
-        {
-          "title": "Eni Awards Key Contracts for Cronos Gas Project",
-          "summary": "Eni signed the main engineering, procurement, construction and drilling contracts for Cyprus' first natural gas development, designed to supply Europe via Egypt's liquefied natural gas infrastructure.",
-          "date": "2026-10-28",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/eni_awards_key_contracts_for_cronos_gas_project-28-oct-2026-184949-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Baker Hughes to Supply Subsea Production Systems for Cronos Field off Cyprus",
-          "summary": "Baker Hughes has secured a significant contract from Eni to supply subsea production systems and services for the Cronos deepwater gas development offshore Cyprus…",
-          "date": "2026-10-28",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543957-baker-hughes-to-supply-subsea-production-systems-for-cronos-field-off-cyprus",
-          "relevant": false
-        },
-        {
-          "title": "Strohm Nets Ultra-Deepwater Supply Deal for Southeast Asia’s Gas Scheme",
-          "summary": "Thermoplastic composite pipe (TCP) manufacturer Strohm has secured a contract to supply four gas production jumpers for an ultra-deepwater field in Southeast Asia…",
-          "date": "2026-10-28",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543953-strohm-nets-ultra-deepwater-supply-deal-for-southeast-asia-s-gas-scheme",
-          "relevant": false
-        },
-        {
-          "title": "Noble offloads idle drillship for $38m",
-          "summary": "US offshore drilling contractor Noble Corporation has agreed to sell its 2013-built, sixth-generation drillship, Noble Globetrotter II, for $38m as it continues to dispose of underutilised drilling assets. The…",
-          "date": "2026-10-28",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/noble-offloads-idle-drillship-for-38m/",
-          "relevant": false
-        },
-        {
-          "title": "Containership orderbook heads towards 16m teu",
-          "summary": "The containership industry’s extraordinary ordering spree is showing no signs of slowing, with the global orderbook now exceeding 15m teu and another wave of megamax contracts poised to push the total towards 16m teu…",
-          "date": "2026-10-28",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/containership-orderbook-heads-towards-16m-teu/",
-          "relevant": false
-        },
-        {
-          "title": "BOMESC lands fresh FPSO topsides contract from SBM Offshore",
-          "summary": "Chinese offshore engineering contractor BOMESC has secured another FPSO construction contract from Dutch floater specialist SBM Offshore, worth up to RMB3bn ($420m). The contract was awarded to BOMESC’s wholly owned…",
-          "date": "2026-10-28",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/bomesc-lands-fresh-fpso-topsides-contract-from-sbm-offshore/",
-          "relevant": false
         }
       ]
     },
@@ -4888,6 +4824,22 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "Russia Shifts LNG Focus to New Markets as Europe Closes Door",
+          "summary": "Russia will reroute its liquefied natural gas away from Europe as the European Union begins enforcing its embargo on Russian gas imports from January 1, Deputy Prime…",
+          "date": "2026-12-28",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545359-russia-shifts-lng-focus-to-new-markets-as-europe-closes-door",
+          "relevant": false
+        },
+        {
+          "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+          "summary": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
+          "date": "2026-12-27",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+          "relevant": false
+        },
         {
           "title": "US Warship Spotted Off Cuba As Fears Of Military Strike Mount",
           "summary": "By Alejandro Gael Montiel and Leila Miller BUENOS AIRES, Dec 25 (Reuters) – The US navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a...",
@@ -7423,86 +7375,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/russia-targets-year-round-arctic-shipping-from-early-2027/",
           "relevant": false
-        },
-        {
-          "title": "BAE Systems completes first live-fire test of Adaptable Deck Launcher",
-          "summary": "BAE Systems has completed the first live-fire test of its Adaptable Deck Launcher (ADL), a deck-mounted missile launching system developed for the US Navy and allied fleets. The post BAE Systems completes first…",
-          "date": "2026-10-28",
-          "source_name": "Naval Technology",
-          "source_url": "https://www.naval-technology.com/news/bae-systems-adl-test/",
-          "relevant": false
-        },
-        {
-          "title": "Oil Rises with Iran Attack Report, Israeli Election in Focus",
-          "summary": "Oil rose as traders weighed whether the U.S. and Israel would resume military strikes on Iran.",
-          "date": "2026-10-28",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/oil_rises_with_iran_attack_report_israeli_election_in_focus-28-oct-2026-184958-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "US EPA proposes changes to oil and gas emissions regulations",
-          "summary": "The US EPA proposed changes to Clean Air Act oil and gas emissions rules, including provisions for marginal wells and associated gas flaring.",
-          "date": "2026-10-28",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/epa-proposes-changes-oil-gas-regulations/",
-          "relevant": false
-        },
-        {
-          "title": "Woodside Exits Planned Greater Sunrise Project",
-          "summary": "Timor-Leste's national oil and gas company will take full control of the Greater Sunrise fields in the jointly managed maritime area agreed between the Southeast Asian country and Australia.",
-          "date": "2026-10-28",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/woodside_exits_planned_greater_sunrise_project-28-oct-2026-184952-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Energy on Edge Ahead of USA Midterms",
-          "summary": "Energy markets remain on edge ahead of the U.S. midterm elections, Macquarie strategists said.",
-          "date": "2026-10-28",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/energy_on_edge_ahead_of_usa_midterms-28-oct-2026-184950-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "US Tells Ships to Avoid Unnecessary Transits Through Hormuz",
-          "summary": "(Bloomberg) — The US military said vessels that have no need to move between ports in the Gulf of Oman and the Strait of Hormuz should stay away, as tensions...",
-          "date": "2026-10-28",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/us-tells-ships-to-avoid-unnecessary-transits-through-hormuz/",
-          "relevant": false
-        },
-        {
-          "title": "US Targets Faster LNG Expansion with Proposed Regulatory Overhaul",
-          "summary": "A US regulator proposed new rules on Wednesday to hasten liquefied natural gas projects and expand export capacity as part of the Trump administration's larger push…",
-          "date": "2026-10-28",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543954-us-targets-faster-lng-expansion-with-proposed-regulatory-overhaul",
-          "relevant": false
-        },
-        {
-          "title": "Woodside exits delayed Timor-Leste gas project",
-          "summary": "Australian energy major Woodside has agreed to sell its entire 33.44% stake in the long-delayed Greater Sunrise gas development to Timor-Leste’s state-owned energy company TIMOR GAP for up to $200m. The agreement could…",
-          "date": "2026-10-28",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/woodside-exits-delayed-timor-leste-gas-project/",
-          "relevant": false
-        },
-        {
-          "title": "Sanctioned Russian tankers head for US carrying diesel",
-          "summary": "Three tankers carrying Russian diesel are heading towards the United States under the controversial agreement between presidents Donald Trump and Vladimir Putin, with Moscow preparing to dispatch a fourth vessel today…",
-          "date": "2026-10-28",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/sanctioned-russian-tankers-head-for-us-carrying-diesel/",
-          "relevant": false
-        },
-        {
-          "title": "Shipping’s $275m lesson in the limits of sanctions screening",
-          "summary": "A sanctions settlement has exposed a fundamental weakness in shipping’s compliance systems. Wolfgang Lehmacher reports. On paper, Adani Enterprises did what compliance manuals demand. According to OFAC, before each LPG…",
-          "date": "2026-10-28",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/shippings-275m-lesson-in-the-limits-of-sanctions-screening/",
-          "relevant": false
         }
       ]
     },
@@ -7513,11 +7385,35 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "Woodside to sell 10.67% Browse stake to XRG for up to $400m",
+          "summary": "Australian energy company Woodside Energy has agreed to divest a 10.67% participating interest in the Browse Joint Venture (BJV) to an affiliate of Abu Dhabi-based XRG for consideration of up to $400m.",
+          "date": "2026-12-28",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/woodside-to-sell-browse-stake-xrg-400m/",
+          "relevant": true
+        },
+        {
+          "title": "TGS Bags OBN Survey Contract off West Africa",
+          "summary": "Norwegian energy data company TGS has secured an ocean bottom node (OBN) seismic acquisition contract from an independent oil and gas company for a deepwater survey offshore West Africa…",
+          "date": "2026-12-28",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545366-tgs-bags-obn-survey-contract-off-west-africa",
+          "relevant": false
+        },
+        {
           "title": "EIG’s MidOcean Takes Bigger Slice of Australia's Gorgon LNG Project",
           "summary": "EIG-backed MidOcean Energy has completed the acquisition of JERA Gorgon from Japan's JERA, increasing its ownership interest in Australia's Gorgon LNG project to 1…",
           "date": "2026-12-25",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/545353-eig-s-midocean-takes-bigger-slice-of-australia-s-gorgon-lng-project",
+          "relevant": false
+        },
+        {
+          "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+          "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem…",
+          "date": "2026-12-24",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
           "relevant": false
         },
         {
@@ -7543,14 +7439,6 @@
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/545331-woodside-to-sell-browse-gas-stake-to-abu-dhabi-s-xrg-for-up-to-400m",
           "relevant": true
-        },
-        {
-          "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
-          "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem…",
-          "date": "2026-12-24",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
-          "relevant": false
         },
         {
           "title": "Shell to Exit Silicon Ranch, Completes Sprng Energy Sale",
@@ -8647,30 +8535,6 @@
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/totalenergies-acquires-interest-26-us-leases/",
           "relevant": false
-        },
-        {
-          "title": "Baker Hughes Profit Beats Estimates",
-          "summary": "The Houston-based energy technology company credited results to the Chart acquisition and higher volumes and prices.",
-          "date": "2026-10-28",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/baker_hughes_profit_beats_estimates-28-oct-2026-184957-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Trench Group to Be Acquired by GE Vernova",
-          "summary": "GE Vernova Inc. announced that it will acquire Trench Group, a provider of high-voltage grid equipment, from investment firm Triton Partners. The deal will create…",
-          "date": "2026-10-28",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543967-trench-group-to-be-acquired-by-ge-vernova",
-          "relevant": false
-        },
-        {
-          "title": "TotalEnergies Takes 25% Stake in 26 Chevron-Operated US Offshore Blocks",
-          "summary": "TotalEnergies has acquired a 25% working interest in 26 Chevron-operated exploration leases offshore the United States, expanding its offshore exploration portfolio…",
-          "date": "2026-10-28",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543949-totalenergies-takes-25-stake-in-26-chevron-operated-us-offshore-blocks",
-          "relevant": false
         }
       ]
     },
@@ -8680,6 +8544,24 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "ADNOC L&S splashes $525m on VLGC quartet",
+          "summary": "Abu Dhabi-listed ADNOC Logistics & Services has returned to the secondhand market with a $525m deal for four very large gas carriers, extending one of the biggest fleet expansion drives in energy shipping. The company…",
+          "date": "2026-12-28",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/",
+          "relevant": true,
+          "region": "UAE"
+        },
+        {
+          "title": "Petrovietnam Gas Breaks Ground on $1.16B LNG Terminal",
+          "summary": "Petrovietnam Gas has started building a new liquefied natural gas terminal in central Vietnam, the government said on Monday, as the Southeast Asian country ramps up LNG imports…",
+          "date": "2026-12-28",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545358-petrovietnam-gas-breaks-ground-on-1-16b-lng-terminal",
+          "relevant": false,
+          "region": "SEA"
+        },
         {
           "title": "IRH to Invest $1.25B in Essar Energy Business",
           "summary": "The trading arm of Abu Dhabi-based International Resources Holding agreed to invest $1.25 billion in Essar Group's energy businesses.",
@@ -10318,60 +10200,6 @@
           "source_url": "https://gcaptain.com/taiwan-flags-obvious-threat-from-50-chinese-vessels-in-wide-sweep-of-waters/",
           "relevant": false,
           "region": "SEA"
-        },
-        {
-          "title": "McDermott orders Strohm's gas production jumpers for Southeast Asia",
-          "summary": "Dutch thermoplastic composite pipe (TCP) manufacturer Strohm has secured an order from McDermott for four TCP jumpers to be installed at a...",
-          "date": "2026-10-28",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/28/mcdermott-orders-strohms-gas-production-jumpers-for-southeast-asia",
-          "relevant": false,
-          "region": "SEA"
-        },
-        {
-          "title": "SNOC completes Phase 1 of Hedebah gas-condensate field in UAE",
-          "summary": "SNOC completed Phase 1 development at Hedebah gas-condensate field in Sharjah, resulting in more than a twofold increase in gas production.",
-          "date": "2026-10-28",
-          "source_name": "Offshore Technology",
-          "source_url": "https://www.offshore-technology.com/news/snoc-phase-1-hedebah-gas-field-uae/",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "Saudi Oil Exports Booming Despite Attacks",
-          "summary": "Saudi Arabia's oil exports are holding near wartime highs this month despite a wave of attacks on the kingdom's energy infrastructure, according to preliminary data from ship-tracking firms.",
-          "date": "2026-10-28",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/saudi_oil_exports_booming_despite_attacks-28-oct-2026-184954-article/?rss=true",
-          "relevant": true,
-          "region": "KSA"
-        },
-        {
-          "title": "Saudi Tanker Giant Posts 10-Fold Profit Jump as Ship Rates Surge",
-          "summary": "Saudi Arabia’s main shipping firm Bahri reported a 10-fold jump in third-quarter profit as its oil tanker business benefited from surging freight rates amid the Iran war.",
-          "date": "2026-10-28",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/saudi-tanker-giant-posts-10-fold-profit-jump-as-ship-rates-surge/",
-          "relevant": true,
-          "region": "KSA"
-        },
-        {
-          "title": "Damaged Tanker Leaks Oil Across UAE Waters as Spill Widens",
-          "summary": "An oil spill from a damaged tanker off the coast of the United Arab Emirates has widened, satellite images showed, triggering more beach closures and raising environmental concerns…",
-          "date": "2026-10-28",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/543951-damaged-tanker-leaks-oil-across-uae-waters-as-spill-widens",
-          "relevant": true,
-          "region": "UAE"
-        },
-        {
-          "title": "ADES jackup lines up work offshore Indonesia",
-          "summary": "Saudi offshore drilling contractor ADES Holding has secured a new contract from Pertamina for the Shelf Drilling Perseverance jackup offshore Indonesia. The agreement covers a firm period of 406 days, with an option for…",
-          "date": "2026-10-28",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/ades-jackup-lines-up-work-offshore-indonesia/",
-          "relevant": false,
-          "region": "KSA"
         }
       ]
     }
