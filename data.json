@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T12:22:16Z",
+  "last_updated": "2026-12-30T11:46:52Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -409,11 +409,99 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
+          "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The…",
+          "date": "2026-12-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Saipem Scoops $3B Offshore Deal, Gets Go-Ahead for Initial Work",
+          "summary": "Italian energy engineering company Saipem has secured an offshore engineering, procurement, construction and installation (EPCI) contract worth approximately $3 billion in Sub-Saharan Africa…",
+          "date": "2026-12-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545407-saipem-scoops-3b-offshore-deal-gets-go-ahead-for-initial-work",
+          "relevant": false
+        },
+        {
+          "title": "South Korea Approves First 2.5GW of Preliminary Offshore Wind Zones",
+          "summary": "South Korea has approved plans to designate its first 2.5 GW of preliminary offshore wind zones and advance a floating wind demonstration project of up to 100 MW…",
+          "date": "2026-12-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545406-south-korea-approves-first-2-5gw-of-preliminary-offshore-wind-zones",
+          "relevant": false
+        },
+        {
+          "title": "Vestas Bags 600MW Offshore Wind Turbine Order in Asia Pacific",
+          "summary": "Wind turbine manufacturer Vestas has secured a 600 MW supply-only order for an undisclosed offshore wind project in the Asia Pacific region.The contract covers the supply of 40 V236-15…",
+          "date": "2026-12-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545402-vestas-bags-600mw-offshore-wind-turbine-order-in-asia-pacific",
+          "relevant": false
+        },
+        {
+          "title": "Frontera, Excelerate Finalize FSRU Deal for Colombia LNG Project",
+          "summary": "Canada's Frontera Energy has finalized agreements with Excelerate Energy to secure floating storage and regasification unit (FSRU) capacity for its Puerto Bahía LNG project in Cartagena…",
+          "date": "2026-12-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545401-frontera-excelerate-finalize-fsru-deal-for-colombia-lng-project",
+          "relevant": false
+        },
+        {
+          "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
+          "summary": "Seatrium said on Tuesday it had secured a contract worth more than S$3 billion ($2.31 billion) from LNG Alliance for engineering, procurement, construction, installation and commissioning (EPCIC) work on the Amigo LNG…",
+          "date": "2026-12-29",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/",
+          "relevant": false
+        },
+        {
+          "title": "Aker Solutions scores Equinor platform revamp work",
+          "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design…",
+          "date": "2026-12-29",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/",
+          "relevant": false
+        },
+        {
+          "title": "TGS bags fresh West African seismic work",
+          "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed…",
+          "date": "2026-12-29",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/",
+          "relevant": false
+        },
+        {
+          "title": "Nabors names Subodh Saxena to head global operations and engineering",
+          "summary": "Nabors Industries promoted Subodh Saxena to President, Global Operations and Engineering, effective 1 January 2027. He will run the contractor’s Drilling, Drilling Solutions and Rig Technologies businesses worldwide…",
+          "date": "2026-12-29",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/nabors-names-subodh-saxena-to-head-global-operations-and-engineering-81584",
+          "relevant": false
+        },
+        {
           "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
           "summary": "U.S. shipbuilder ReconCraft has been awarded a $38.87 million contract modification to deliver two Combatant Craft Medium (CCM) vessels to Denmark through the Foreign Military Sales (FMS) program. According to the U.S…",
           "date": "2026-12-29",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
+          "relevant": false
+        },
+        {
+          "title": "New Fortress Restarts Mexican LNG Facility after Malfunction",
+          "summary": "The partial restart comes as New York City-based New Fortress Energy faces pressure to fulfill contractual obligations to deliver LNG for power generation in Puerto Rico.",
+          "date": "2026-12-29",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/new_fortress_restarts_mexican_lng_facility_after_malfunction-29-dec-2026-185426-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Aker Solutions secures Åsgard B tie-back FEED contract",
+          "summary": "Aker Solutions has secured a front-end engineering and design (FEED) contract from Equinor to modify the Åsgard B platform for gas production from the Linnorm and Mistral Sør subsea tie-back development offshore Norway.",
+          "date": "2026-12-29",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/aker-solutions-asgard-b-tie-back-feed-contract/",
           "relevant": false
         },
         {
@@ -449,6 +537,14 @@
           "relevant": false
         },
         {
+          "title": "SLB to supply digital drilling platform to Pakistan’s OGDCL",
+          "summary": "Oil and Gas Development Company Limited (OGDCL) awarded SLB a three-year contract to implement an integrated digital platform for its drilling operations in Pakistan. The platform is intended to improve drilling…",
+          "date": "2026-12-28",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/slb-to-supply-digital-drilling-platform-to-pakistans-ogdcl-81577",
+          "relevant": false
+        },
+        {
           "title": "Cadeler lines up two vessels for European foundation job",
           "summary": "BW Group and Scorpio-backed offshore wind vessel heavyweight Cadeler has secured a contract worth between €200m and €300m ($214m and $321m) to transport and install foundations at an undisclosed European wind farm. The…",
           "date": "2026-12-28",
@@ -462,14 +558,6 @@
           "date": "2026-12-28",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/seagems-builds-on-brazilian-contract-haul/",
-          "relevant": false
-        },
-        {
-          "title": "SLB to supply digital drilling platform to Pakistan’s OGDCL",
-          "summary": "Oil and Gas Development Company Limited (OGDCL) awarded SLB a three-year contract to implement an integrated digital platform for its drilling operations in Pakistan. The platform is intended to improve drilling…",
-          "date": "2026-12-28",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/slb-to-supply-digital-drilling-platform-to-pakistans-ogdcl-81577",
           "relevant": false
         },
         {
@@ -569,14 +657,6 @@
           "relevant": true
         },
         {
-          "title": "Australis contracts Patterson-UTI rig for Tuscaloosa Marine Shale well",
-          "summary": "Australis Oil & Gas contracted Patterson-UTI Rig 585 to drill the Willson 1H horizontal well in the Tuscaloosa Marine Shale, which extends across central Louisiana and southwest Mississippi. The APEX PK rig is currently…",
-          "date": "2026-12-23",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/australis-contracts-patterson-uti-rig-for-tuscaloosa-marine-shale-well-81563",
-          "relevant": false
-        },
-        {
           "title": "Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation",
           "summary": "The European Investment Bank (EIB) and Fincantieri announce the signing of a €40 million financing agreement to accelerate digital transformation and technological innovation in the shipbuilding sector through the…",
           "date": "2026-12-23",
@@ -614,6 +694,14 @@
           "date": "2026-12-23",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/lockheed-martin-contracts-f35-aegis/",
+          "relevant": false
+        },
+        {
+          "title": "Australis contracts Patterson-UTI rig for Tuscaloosa Marine Shale well",
+          "summary": "Australis Oil & Gas contracted Patterson-UTI Rig 585 to drill the Willson 1H horizontal well in the Tuscaloosa Marine Shale, which extends across central Louisiana and southwest Mississippi. The APEX PK rig is currently…",
+          "date": "2026-12-23",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/australis-contracts-patterson-uti-rig-for-tuscaloosa-marine-shale-well-81563",
           "relevant": false
         },
         {
@@ -4703,118 +4791,6 @@
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/10/chess-dynamics-wins-3m-contract-for-indonesian-bung-tomo-class-frigates/",
           "relevant": false
-        },
-        {
-          "title": "Solstad vessel nets two subsea contracts in Asia Pacific",
-          "summary": "Solstad Maritime (SOMA) has secured two firm contracts for its 2009-built construction support vessel (CSV) for subsea and ROV support activities...",
-          "date": "2026-10-30",
-          "source_name": "Offshore Energy",
-          "source_url": "https://www.offshore-energy.biz/2026/10/30/solstad-vessel-nets-two-subsea-contracts-in-asia-pacific",
-          "relevant": false
-        },
-        {
-          "title": "India clears $4.2bn plan for eight next-generation Navy corvettes",
-          "summary": "India’s Cabinet Committee on Security has reportedly approved a plan to build eight next-generation corvettes (NGCs) for the Indian Navy, with contracts expected to be signed with two state-owned shipyards in the coming…",
-          "date": "2026-10-30",
-          "source_name": "Naval Technology",
-          "source_url": "https://www.naval-technology.com/news/indian-navy-corvette-approval/",
-          "relevant": false
-        },
-        {
-          "title": "Solstad vessel nets two subsea contracts in Asia Pacific",
-          "summary": "Solstad Maritime (SOMA) has secured two firm contracts for its 2009-built construction support vessel (CSV) for subsea and ROV support activities...",
-          "date": "2026-10-30",
-          "source_name": "Offshore Energy",
-          "source_url": "https://offshore-energy.biz/2026/10/30/solstad-vessel-nets-two-subsea-contracts-in-asia-pacific",
-          "relevant": false
-        },
-        {
-          "title": "Eni/PETRONAS venture Searah starts gas from Maha",
-          "summary": "Searah, the 50-50 joint venture of Eni and PETRONAS, started gas production from the Maha field in the Kutei Basin offshore Indonesia, 21 months after the final investment decision. The field lies in the West Ganal…",
-          "date": "2026-10-30",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/eni-petronas-venture-searah-starts-gas-from-maha-80779",
-          "relevant": false
-        },
-        {
-          "title": "Hanwha Philly Shipyard Wins $269 Million U.S. Navy Landing Ship Contract",
-          "summary": "Hanwha Philly Shipyard has secured a $269 million contract to build a Medium Landing Ship (LSM) for the U.S. Navy and Marine Corps, marking a major milestone in the South...",
-          "date": "2026-10-30",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/hanwha-philly-shipyard-wins-269-million-u-s-navy-landing-ship-contract/",
-          "relevant": false
-        },
-        {
-          "title": "Huisman Gets Crane Supply Order for Siem's Subsea Newbuilds",
-          "summary": "Huisman has secured a contract from Siem Industries to supply four knuckle boom cranes for two offshore subsea construction vessels under construction at Fujian Mawei Shipbuilding in China…",
-          "date": "2026-10-30",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544024-huisman-gets-crane-supply-order-for-siem-s-subsea-newbuilds",
-          "relevant": false
-        },
-        {
-          "title": "SBM Offshore Picks Seatrium for South American FPSO Project",
-          "summary": "Seatrium has secured a floating production, storage and offloading (FPSO) vessel integration contract worth over $155 million (S$200) million from SBM Offshore for…",
-          "date": "2026-10-30",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544023-sbm-offshore-picks-seatrium-for-south-american-fpso-project",
-          "relevant": false
-        },
-        {
-          "title": "Solstad's Normand Australis Wins 250-Day Subsea Campaign",
-          "summary": "Solstad Maritime has secured two contracts for its Normand Australis construction support vessel (CSV) in the Asia Pacific region, with a combined firm duration of 250 days…",
-          "date": "2026-10-30",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544022-solstad-s-normand-australis-wins-250-day-subsea-campaign",
-          "relevant": false
-        },
-        {
-          "title": "KONGSBERG secures US government contract for underwater capabilities",
-          "summary": "Kongsberg Gruppen ASA has been awarded a major contract modification by the Department of War Innovation Unit (DIU) for autonomous underwater capabilities. Kongsberg press release The modification to the Prototype Other…",
-          "date": "2026-10-30",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/kongsberg-secures-us-government-contract-for-underwater-capabilities/",
-          "relevant": false
-        },
-        {
-          "title": "When Contractors Collide: Managing Interfaces to Keep Offshore Oil and Gas Projects on Schedule",
-          "summary": "An offshore project can appear to be progressing on schedule until one contractor is ready to move forward and the next cannot start. What appears to be a relatively…",
-          "date": "2026-10-30",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544021-when-contractors-collide-managing-interfaces-to-keep-offshore-oil-and-gas-projects-on-schedule",
-          "relevant": false
-        },
-        {
-          "title": "Noble Secures $560M in Rig Deals, Backlog Hits $6.7B",
-          "summary": "Offshore drilling contractor Noble Corporation has secured approximately $560 million in new rig contracts across Africa, South America and Norway since its July fleet status report…",
-          "date": "2026-10-30",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544020-noble-secures-560m-in-rig-deals-backlog-hits-6-7b",
-          "relevant": false
-        },
-        {
-          "title": "Norway Pours $424M Into Floating Offshore Wind Development",
-          "summary": "Norwegian government agency Enova has awarded $424.5 million (NOK 3.94 billion) in funding to Fortius Offshore Wind and Fram Wind Solutions for two floating offshore…",
-          "date": "2026-10-30",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544018-norway-pours-424m-into-floating-offshore-wind-development",
-          "relevant": false
-        },
-        {
-          "title": "ST LNG Targets 2027 Investment Decision for $8.2 Texas Offshore LNG Project",
-          "summary": "ST LNG aims to reach a final investment decision on its $8.2 billion LNG export project by mid- to late 2027, the company's president said on Thursday, a day after…",
-          "date": "2026-10-30",
-          "source_name": "Offshore Engineer",
-          "source_url": "https://www.oedigital.com/news/544015-st-lng-targets-2027-investment-decision-for-8-2-texas-offshore-lng-project",
-          "relevant": false
-        },
-        {
-          "title": "Seatrium bags FPSO integration job from SBM Offshore",
-          "summary": "Singapore offshore engineering group Seatrium has secured a contract worth more than S$200m ($156.5m) from Dutch floater specialist SBM Offshore to integrate an FPSO vessel destined for South America. The contract…",
-          "date": "2026-10-30",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/seatrium-bags-fpso-integration-job-from-sbm-offshore/",
-          "relevant": false
         }
       ]
     },
@@ -4824,6 +4800,38 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
+          "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions…",
+          "date": "2026-12-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
+          "relevant": false
+        },
+        {
+          "title": "Nigerian Oil Production Stabilizes",
+          "summary": "Nigeria's upstream regulator said the West African country produced an average of 1.66 million barrels per day of oil and condensate year to date.",
+          "date": "2026-12-30",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/nigerian_oil_production_stabilizes-30-dec-2026-185428-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
+          "summary": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
+          "date": "2026-12-29",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/",
+          "relevant": false
+        },
+        {
+          "title": "Which Greenfield Projects Will be Given the Green Light in 2027?",
+          "summary": "Despite the industry’s continued emphasis on capital discipline, greenfield project sanctions rebounded strongly in 2026. We estimate that around $110 billion of…",
+          "date": "2026-12-29",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545389-which-greenfield-projects-will-be-given-the-green-light-in-2027",
+          "relevant": false
+        },
         {
           "title": "Six Key Trends Set to Shape Global Energy Markets in 2027",
           "summary": "The past year will go down as one of the most tumultuous and consequential in energy market history.The US capture of Venezuelan President Nicolas Maduro in the opening days of 2026…",
@@ -7311,46 +7319,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/general-cargo-ship-in-unresolved-abandonment-case-found-sinking-off-cyprus/",
           "relevant": false
-        },
-        {
-          "title": "Oil Creeps Higher Amid Uncertainty Over USA Strategy in Iran",
-          "summary": "Oil climbed as traders gauged Washington's appetite for renewed military escalation against Iran.",
-          "date": "2026-10-30",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/oil_creeps_higher_amid_uncertainty_over_usa_strategy_in_iran-30-oct-2026-184984-article/?rss=true",
-          "relevant": false
-        },
-        {
-          "title": "Hellenic Navy Receives Its Second FDI Frigate Built by Naval Group",
-          "summary": "The Hellenic Navy has received the second of four Defense and Intervention Frigates (FDI HN) built by Naval Group. The second frigate, Nearchos (F602), differs from the lead ship, Kimon, by featuring enhanced combat…",
-          "date": "2026-10-30",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/hellenic-navy-receives-its-second-fdi-frigate-built-by-naval-group/",
-          "relevant": false
-        },
-        {
-          "title": "China Merchants tanker arm targets Yangtze fleet renewal",
-          "summary": "China Merchants-controlled Nanjing Tanker is planning to invest up to RMB191.72m ($28.7m) in ten 4,000 dwt crude oil barges as it moves to upgrade its fleet serving refineries along the Yangtze River. The…",
-          "date": "2026-10-30",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/china-merchants-tanker-arm-targets-yangtze-fleet-renewal/",
-          "relevant": false
-        },
-        {
-          "title": "Splash Wrap: New networks, old faultlines",
-          "summary": "Two significant European consolidation deals this week illustrated the shipping industry’s appetite for greater control over supply chains. Spanish shipping group Boluda agreed to acquire Dutch multimodal operator…",
-          "date": "2026-10-30",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/splash-wrap-new-networks-old-faultlines/",
-          "relevant": false
-        },
-        {
-          "title": "The morning after: what December’s IMO vote means for a fixture",
-          "summary": "Whatever the IMO decides in December, a broker will price a dry bulk trip the next morning. The vote changes which line of that fixture carries the carbon, and how much. Argyris Zafeiropoulos from Resilience &…",
-          "date": "2026-10-30",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/the-morning-after-what-decembers-imo-vote-means-for-a-fixture/",
-          "relevant": false
         }
       ]
     },
@@ -7360,6 +7328,30 @@
       "short_title": "Competitors",
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
+        {
+          "title": "CDB Leasing puts GasLog LNG carrier up for auction",
+          "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has…",
+          "date": "2026-12-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
+          "relevant": false
+        },
+        {
+          "title": "TGS Lines Up 120-Day OBN Seismic Campaign in Latin America",
+          "summary": "Norwegian energy data company TGS has secured an ocean bottom node (OBN) seismic acquisition and imaging contract from an independent oil company for a high-resolution 3D survey in Latin America…",
+          "date": "2026-12-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545404-tgs-lines-up-120-day-obn-seismic-campaign-in-latin-america",
+          "relevant": false
+        },
+        {
+          "title": "Mercuria Set to Bring 1st Oil Imports to Argentina Since 2018",
+          "summary": "Commodity trader Mercuria Energy Group Ltd. is importing a cargo of Brazilian crude oil for its newly acquired refinery in Argentina.",
+          "date": "2026-12-29",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/mercuria_set_to_bring_1st_oil_imports_to_argentina_since_2018-29-dec-2026-185424-article/?rss=true",
+          "relevant": false
+        },
         {
           "title": "Eni Completes Acquisition of Prax Service Stations in Europe",
           "summary": "Eni completed the acquisition of OIL! Tankstellen from Prax, adding 318 service stations to its European network.",
@@ -8471,22 +8463,6 @@
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/544047-portugal-mulls-bigger-galp-stake-after-moeve-deal-collapse",
           "relevant": false
-        },
-        {
-          "title": "CVC takes majority stake in Spanish ship repair yard Cernaval",
-          "summary": "Infrastructure investor CVC DIF has completed the acquisition of a majority stake in Spanish ship repair specialist Cernaval, giving the private equity group a foothold in one of Europe’s busiest maritime crossroads…",
-          "date": "2026-10-30",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/cvc-takes-majority-stake-in-spanish-ship-repair-yard-cernaval/",
-          "relevant": false
-        },
-        {
-          "title": "Tanker Hit by Limpet Mines in Strait of Hormuz as New Threat to Shipping Emerges",
-          "summary": "A tanker transiting the Strait of Hormuz was attacked by a small boat that attached two explosive devices to its hull, triggering an engine room fire and temporarily disabling the...",
-          "date": "2026-10-30",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/tanker-hit-by-limpet-mines-in-strait-of-hormuz-as-new-threat-to-shipping-emerges/",
-          "relevant": false
         }
       ]
     },
@@ -8496,6 +8472,60 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Houthis demand evacuation of Saudi Red Sea ports",
+          "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a…",
+          "date": "2026-12-30",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+          "relevant": true,
+          "region": "KSA"
+        },
+        {
+          "title": "PIL adds to Hudong-Zhonghua newbuild series",
+          "summary": "Singapore’s Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese…",
+          "date": "2026-12-29",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Samudera extends newbuild push with Japanese boxship deal",
+          "summary": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has…",
+          "date": "2026-12-29",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027",
+          "summary": "The United Arab Emirates expects its hydrocarbon economy to expand by nearly a fifth next year supported by increased crude oil output and natural gas projects, the country's central bank said.",
+          "date": "2026-12-29",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/uae_sees_hydrocarbon_gdp_expanding_by_nearly_a_fifth_in_2027-29-dec-2026-185425-article/?rss=true",
+          "relevant": true,
+          "region": "UAE"
+        },
+        {
+          "title": "Petrovietnam Makes New Oil Discovery in Cuu Long Basin",
+          "summary": "'The successful 15-1-STDo-1X exploration well on Block 15-1 is a clear sign of the further potential of the block, and its ongoing role as a significant producing asset for Vietnam'.",
+          "date": "2026-12-29",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/petrovietnam_makes_new_oil_discovery_in_cuu_long_basin-29-dec-2026-185421-article/?rss=true",
+          "relevant": false,
+          "region": "SEA"
+        },
+        {
+          "title": "Houthi Attack Kills 2, Injures Dozens in Riyadh",
+          "summary": "A Houthi attack on the Saudi capital of Riyadh killed two women and injured two dozen other people on Saturday.",
+          "date": "2026-12-28",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/houthi_attack_kills_2_injures_dozens_in_riyadh-28-dec-2026-185413-article/?rss=true",
+          "relevant": false,
+          "region": "KSA"
+        },
         {
           "title": "Cyan Sentinel takes offshore orderbook to seven",
           "summary": "Aberdeen-based offshore vessel owner Cyan Sentinel has more than doubled its newbuilding programme with an order for four multipurpose support vessels in China. The Singapore-backed company has signed up for a quartet…",
@@ -8513,15 +8543,6 @@
           "source_url": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/",
           "relevant": true,
           "region": "UAE"
-        },
-        {
-          "title": "Houthi Attack Kills 2, Injures Dozens in Riyadh",
-          "summary": "A Houthi attack on the Saudi capital of Riyadh killed two women and injured two dozen other people on Saturday.",
-          "date": "2026-12-28",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/wire/houthi_attack_kills_2_injures_dozens_in_riyadh-28-dec-2026-185413-article/?rss=true",
-          "relevant": false,
-          "region": "KSA"
         },
         {
           "title": "Petrovietnam Gas Breaks Ground on $1.16B LNG Terminal",
@@ -10143,15 +10164,6 @@
           "source_url": "https://gcaptain.com/irans-irgc-navy-says-four-tankers-catch-fire-in-strait-of-hormuz/",
           "relevant": true,
           "region": "UAE"
-        },
-        {
-          "title": "New Details on PT PAL’s Very Light Attack Craft (KSSR)",
-          "summary": "New details have emerged about Very Light Attack Craft (Kapal Serang Sangat Ringan / KSSR), developed by PT PAL Indonesia The post New Details on PT PAL’s Very Light Attack Craft (KSSR) appeared first on Naval News .",
-          "date": "2026-10-30",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/new-details-on-pt-pals-very-light-attack-craft-kssr/",
-          "relevant": false,
-          "region": "SEA"
         }
       ]
     }
