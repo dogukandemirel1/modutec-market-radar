@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T11:46:52Z",
+  "last_updated": "2026-12-31T12:10:53Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -409,11 +409,99 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "COSCO rounds off year with $1bn boxship order",
+          "summary": "China’s COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has…",
+          "date": "2026-12-31",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
+          "relevant": false
+        },
+        {
+          "title": "Saipem lands $3bn offshore deal in Africa",
+          "summary": "Italian offshore engineering and construction giant Saipem has landed a contract worth around $3bn in Sub-Saharan Africa from a company jointly controlled by compatriot energy major Eni. The Milan-listed contractor has…",
+          "date": "2026-12-31",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/saipem-lands-3bn-offshore-deal-in-africa/",
+          "relevant": false
+        },
+        {
+          "title": "U.S. Marine Corps F-35B Loads LRASM in Japan",
+          "summary": "The USMC held the first publicized F-35B LRASM loading drill in the Western Pacific, mounting two AGM-158C anti-ship missiles at MCAS Iwakuni, Japan. The post U.S. Marine Corps F-35B Loads LRASM in Japan appeared first…",
+          "date": "2026-12-31",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/",
+          "relevant": false
+        },
+        {
+          "title": "New Stratus Energy to Acquire Majority Stake in 2 Venezuelan Licenses",
+          "summary": "The Calgary-based company said it has reached an agreement with the Venezuelan operator of two new upstream contracts in the South American country for NSE to hold a majority working interest, about two years after it…",
+          "date": "2026-12-31",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/new_stratus_energy_to_acquire_majority_stake_in_2_venezuelan_licenses-31-dec-2026-185436-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Saipem secures $3bn offshore EPCI contract in Sub-Saharan Africa",
+          "summary": "Saipem has been awarded an Engineering, Procurement, Construction and Installation contract in Sub-Saharan Africa valued at around $3bn.",
+          "date": "2026-12-31",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/saipem-3bn-offshore-epci-contract/",
+          "relevant": false
+        },
+        {
+          "title": "Subsea7 Secures Another Year of Offshore Work at Black Sea Gas Field",
+          "summary": "Subsea7 has secured a one-year extension to its subsea inspection, repair and maintenance (IRM) services contract with Turkish Petroleum Offshore Technology Center (TP-OTC) in the Black Sea…",
+          "date": "2026-12-31",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545426-subsea7-secures-another-year-of-offshore-work-at-black-sea-gas-field",
+          "relevant": false
+        },
+        {
+          "title": "Jadestone Pushes Vietnam Offshore Project FID into 2027",
+          "summary": "Jadestone Energy has pushed back the targeted final investment decision (FID) for its Nam Du/U Minh offshore development project in Vietnam to the first half of 2027…",
+          "date": "2026-12-31",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545424-jadestone-pushes-vietnam-offshore-project-fid-into-2027",
+          "relevant": false
+        },
+        {
+          "title": "Cadeler Lands Major Offshore Wind Contract as Scotland’s Inch Cape Delivers First Power",
+          "summary": "Offshore wind installation giant Cadeler has secured a major foundation transport and installation contract in Europe worth an estimated €200 million to €300 million, further expanding its business beyond its...",
+          "date": "2026-12-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/cadeler-lands-major-offshore-wind-contract-as-scotlands-inch-cape-delivers-first-power/",
+          "relevant": false
+        },
+        {
           "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
           "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The…",
           "date": "2026-12-30",
           "source_name": "Splash247",
           "source_url": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
+          "relevant": false
+        },
+        {
+          "title": "Jaidah Energy lands real-time drilling services award in Qatar",
+          "summary": "Doha-based Jaidah Energy secured a contract to supply real-time drilling optimization services, supported by artificial intelligence (AI), for onshore and offshore operations. Work will begin in January 2027 and run for…",
+          "date": "2026-12-30",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/jaidah-energy-lands-real-time-drilling-services-award-in-qatar-81591",
+          "relevant": false
+        },
+        {
+          "title": "Seatrium secures $2.3bn Amigo LNG EPCIC contract in Mexico",
+          "summary": "Seatrium has secured an engineering, procurement, construction, installation and commissioning (EPCIC) contract valued at more than S$3bn ($2.3bn) for the Amigo LNG project located in Guaymas, Mexico.",
+          "date": "2026-12-30",
+          "source_name": "Offshore Technology",
+          "source_url": "https://www.offshore-technology.com/news/seatrium-2-3bn-amigo-lng-epcic-contract-mexico/",
+          "relevant": false
+        },
+        {
+          "title": "Raytheon receives $137m F/A-18 radar-warning receiver sustainment deal",
+          "summary": "The US Navy has awarded Raytheon a contract worth up to $137.4m to provide performance-based logistics support for the ALR-67(V)3 radar warning receiver installed on F/A-18 aircraft. The post Raytheon receives $137m…",
+          "date": "2026-12-30",
+          "source_name": "Naval Technology",
+          "source_url": "https://www.naval-technology.com/news/raytheon-radar-contracts-us-navy/",
           "relevant": false
         },
         {
@@ -465,14 +553,6 @@
           "relevant": false
         },
         {
-          "title": "TGS bags fresh West African seismic work",
-          "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed…",
-          "date": "2026-12-29",
-          "source_name": "Splash247",
-          "source_url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/",
-          "relevant": false
-        },
-        {
           "title": "Nabors names Subodh Saxena to head global operations and engineering",
           "summary": "Nabors Industries promoted Subodh Saxena to President, Global Operations and Engineering, effective 1 January 2027. He will run the contractor’s Drilling, Drilling Solutions and Rig Technologies businesses worldwide…",
           "date": "2026-12-29",
@@ -502,6 +582,14 @@
           "date": "2026-12-29",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/aker-solutions-asgard-b-tie-back-feed-contract/",
+          "relevant": false
+        },
+        {
+          "title": "TGS bags fresh West African seismic work",
+          "summary": "Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed…",
+          "date": "2026-12-29",
+          "source_name": "Splash247",
+          "source_url": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/",
           "relevant": false
         },
         {
@@ -649,35 +737,11 @@
           "relevant": false
         },
         {
-          "title": "ADNOC Drilling wins first Drill-to-Operate contract",
-          "summary": "ADNOC Drilling secured a four-year award from ADNOC Onshore to connect wells to production facilities at five fields in Abu Dhabi. It is the company’s first tie-in contract under Drill-to-Operate, a strategy that makes…",
-          "date": "2026-12-23",
-          "source_name": "Drilling Contractor",
-          "source_url": "https://drillingcontractor.org/adnoc-drilling-wins-first-drill-to-operate-contract-81570",
-          "relevant": true
-        },
-        {
           "title": "Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation",
           "summary": "The European Investment Bank (EIB) and Fincantieri announce the signing of a €40 million financing agreement to accelerate digital transformation and technological innovation in the shipbuilding sector through the…",
           "date": "2026-12-23",
           "source_name": "Naval News",
           "source_url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing/",
-          "relevant": false
-        },
-        {
-          "title": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
-          "summary": "DESAN and ECR signed an MoU to pursue a US Navy frigate contract, proposing to build the first two ships in Türkiye before moving work to the US. The post Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy…",
-          "date": "2026-12-23",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
-          "relevant": false
-        },
-        {
-          "title": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
-          "summary": "Intermarine and Leonardo signed an addendum for a sixth Italian Navy Next-Generation Coastal Minehunter (CNG-C), leaving two options under the 2024 deal. The post Italy Signs Contract Addendum for Sixth Next-Generation…",
-          "date": "2026-12-23",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
           "relevant": false
         },
         {
@@ -694,6 +758,30 @@
           "date": "2026-12-23",
           "source_name": "Naval Technology",
           "source_url": "https://www.naval-technology.com/news/lockheed-martin-contracts-f35-aegis/",
+          "relevant": false
+        },
+        {
+          "title": "ADNOC Drilling wins first Drill-to-Operate contract",
+          "summary": "ADNOC Drilling secured a four-year award from ADNOC Onshore to connect wells to production facilities at five fields in Abu Dhabi. It is the company’s first tie-in contract under Drill-to-Operate, a strategy that makes…",
+          "date": "2026-12-23",
+          "source_name": "Drilling Contractor",
+          "source_url": "https://drillingcontractor.org/adnoc-drilling-wins-first-drill-to-operate-contract-81570",
+          "relevant": true
+        },
+        {
+          "title": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
+          "summary": "DESAN and ECR signed an MoU to pursue a US Navy frigate contract, proposing to build the first two ships in Türkiye before moving work to the US. The post Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy…",
+          "date": "2026-12-23",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
+          "relevant": false
+        },
+        {
+          "title": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
+          "summary": "Intermarine and Leonardo signed an addendum for a sixth Italian Navy Next-Generation Coastal Minehunter (CNG-C), leaving two options under the 2024 deal. The post Italy Signs Contract Addendum for Sixth Next-Generation…",
+          "date": "2026-12-23",
+          "source_name": "Naval News",
+          "source_url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
           "relevant": false
         },
         {
@@ -4783,14 +4871,6 @@
           "source_name": "gCaptain",
           "source_url": "https://gcaptain.com/venture-global-begins-supplying-plaquemines-customers-under-long-term-lng-contracts/",
           "relevant": false
-        },
-        {
-          "title": "Chess Dynamics Wins £3M Contract for Indonesian Bung Tomo-Class Frigates",
-          "summary": "UK-based Chess Dynamics announced on October 28 that it had secured a contract worth around £ 3 million from Indonesian state-owned defense electronics company PT Len Industri to supply SeaEagle Fire Control…",
-          "date": "2026-10-31",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/10/chess-dynamics-wins-3m-contract-for-indonesian-bung-tomo-class-frigates/",
-          "relevant": false
         }
       ]
     },
@@ -4801,6 +4881,14 @@
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
         {
+          "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+          "summary": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
+          "date": "2026-12-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
+          "relevant": false
+        },
+        {
           "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
           "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions…",
           "date": "2026-12-30",
@@ -4809,11 +4897,27 @@
           "relevant": false
         },
         {
+          "title": "NGL Energy Partners Sells Crude Logistics Business",
+          "summary": "NGL Energy Partners said it had divested substantially all its crude oil logistics assets in four transactions that generated around $500 million in combined proceeds, including its 34.09 percent stake in the Grand Mesa…",
+          "date": "2026-12-30",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/ngl_energy_partners_sells_crude_logistics_business-30-dec-2026-185435-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "Nigerian Oil Production Stabilizes",
           "summary": "Nigeria's upstream regulator said the West African country produced an average of 1.66 million barrels per day of oil and condensate year to date.",
           "date": "2026-12-30",
           "source_name": "Rigzone",
           "source_url": "https://www.rigzone.com/news/nigerian_oil_production_stabilizes-30-dec-2026-185428-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Power Beneath the Surface: The Evolution of Subsea Energy Storage",
+          "summary": "Local energy storage is changing how offshore assets are designed, powered and operated. Modular battery architectures could help reduce surface dependency while…",
+          "date": "2026-12-30",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545409-power-beneath-the-surface-the-evolution-of-subsea-energy-storage",
           "relevant": false
         },
         {
@@ -7329,6 +7433,14 @@
       "description": "M&A, contract wins, product launches and strategic shifts among offshore contractors and modular/accommodation equipment providers.",
       "items": [
         {
+          "title": "Petrobras Expands Jubarte Interest off Brazil as Argonauta Transaction Closes",
+          "summary": "Brazil's Petrobras has completed the acquisition of a portion of the Argonauta field offshore Brazil from Shell, ONGC and Brava Energia, increasing its interest…",
+          "date": "2026-12-31",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545425-petrobras-expands-jubarte-interest-off-brazil-as-argonauta-transaction-closes",
+          "relevant": false
+        },
+        {
           "title": "CDB Leasing puts GasLog LNG carrier up for auction",
           "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has…",
           "date": "2026-12-30",
@@ -8472,6 +8584,23 @@
       "short_title": "Regional",
       "description": "Offshore, energy and defence developments across the UAE, Saudi Arabia and South East Asia.",
       "items": [
+        {
+          "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+          "summary": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
+          "date": "2026-12-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
+          "relevant": false
+        },
+        {
+          "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
+          "summary": "A vehicle carrier has reportedly been struck by an unidentified projectile in the Gulf of Oman, sparking an onboard fire in the latest attack on commercial shipping amid the ongoing...",
+          "date": "2026-12-30",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
+          "relevant": true,
+          "region": "UAE"
+        },
         {
           "title": "Houthis demand evacuation of Saudi Red Sea ports",
           "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a…",
@@ -10155,15 +10284,6 @@
           "source_url": "https://www.navalnews.com/naval-news/2026/11/sarawat-and-tuwaiq-strategic-projects-strengthen-royal-saudi-naval-forces-localize-maritime-defense/",
           "relevant": false,
           "region": "KSA"
-        },
-        {
-          "title": "Iran’s IRGC Navy Says Four Tankers Catch Fire In Strait Of Hormuz",
-          "summary": "DUBAI, Oct 30 (Reuters) – Iran’s Revolutionary Guards Navy said on Friday that four oil tankers had caught fire and exploded in the Strait of Hormuz, while attempting to use what it described as unauthorised routes,...",
-          "date": "2026-10-31",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/irans-irgc-navy-says-four-tankers-catch-fire-in-strait-of-hormuz/",
-          "relevant": true,
-          "region": "UAE"
         }
       ]
     }
