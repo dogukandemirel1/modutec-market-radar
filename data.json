@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T12:10:53Z",
+  "last_updated": "2027-01-01T12:40:37Z",
   "footer_note": "Modutec Market Radar — compiled from public industry sources (press releases, trade press, classification societies, regulators). Verify figures against primary sources before use in decision-making.",
   "sections": [
     {
@@ -409,6 +409,14 @@
       "description": "Recent EPC/EPCI awards, FIDs and charter contracts across oil & gas, offshore wind and defence.",
       "items": [
         {
+          "title": "Stellantis Offloads Stake in USA Battery JV",
+          "summary": "Stellantis NV agreed to sell its 49 percent stake in a U.S. battery joint venture to partner Samsung SDI Co.",
+          "date": "2027-01-01",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/stellantis_offloads_stake_in_usa_battery_jv-01-jan-2027-185453-article/?rss=true",
+          "relevant": false
+        },
+        {
           "title": "COSCO rounds off year with $1bn boxship order",
           "summary": "China’s COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has…",
           "date": "2026-12-31",
@@ -446,6 +454,14 @@
           "date": "2026-12-31",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/saipem-3bn-offshore-epci-contract/",
+          "relevant": false
+        },
+        {
+          "title": "Redeploy or Retire? Inside the Ageing Floating Production Fleet",
+          "summary": "Intelatus Global Partners identifies 460 installed units worldwide, 246 planned or on order, and another five available . Among these 711 units, 584 have a recorded…",
+          "date": "2026-12-31",
+          "source_name": "Offshore Engineer",
+          "source_url": "https://www.oedigital.com/news/545437-redeploy-or-retire-inside-the-ageing-floating-production-fleet",
           "relevant": false
         },
         {
@@ -537,14 +553,6 @@
           "relevant": false
         },
         {
-          "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
-          "summary": "Seatrium said on Tuesday it had secured a contract worth more than S$3 billion ($2.31 billion) from LNG Alliance for engineering, procurement, construction, installation and commissioning (EPCIC) work on the Amigo LNG…",
-          "date": "2026-12-29",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/",
-          "relevant": false
-        },
-        {
           "title": "Aker Solutions scores Equinor platform revamp work",
           "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design…",
           "date": "2026-12-29",
@@ -569,19 +577,27 @@
           "relevant": false
         },
         {
-          "title": "New Fortress Restarts Mexican LNG Facility after Malfunction",
-          "summary": "The partial restart comes as New York City-based New Fortress Energy faces pressure to fulfill contractual obligations to deliver LNG for power generation in Puerto Rico.",
-          "date": "2026-12-29",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/new_fortress_restarts_mexican_lng_facility_after_malfunction-29-dec-2026-185426-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "Aker Solutions secures Åsgard B tie-back FEED contract",
           "summary": "Aker Solutions has secured a front-end engineering and design (FEED) contract from Equinor to modify the Åsgard B platform for gas production from the Linnorm and Mistral Sør subsea tie-back development offshore Norway.",
           "date": "2026-12-29",
           "source_name": "Offshore Technology",
           "source_url": "https://www.offshore-technology.com/news/aker-solutions-asgard-b-tie-back-feed-contract/",
+          "relevant": false
+        },
+        {
+          "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
+          "summary": "Seatrium said on Tuesday it had secured a contract worth more than S$3 billion ($2.31 billion) from LNG Alliance for engineering, procurement, construction, installation and commissioning (EPCIC) work on the Amigo LNG…",
+          "date": "2026-12-29",
+          "source_name": "gCaptain",
+          "source_url": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/",
+          "relevant": false
+        },
+        {
+          "title": "New Fortress Restarts Mexican LNG Facility after Malfunction",
+          "summary": "The partial restart comes as New York City-based New Fortress Energy faces pressure to fulfill contractual obligations to deliver LNG for power generation in Puerto Rico.",
+          "date": "2026-12-29",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/new_fortress_restarts_mexican_lng_facility_after_malfunction-29-dec-2026-185426-article/?rss=true",
           "relevant": false
         },
         {
@@ -4863,14 +4879,6 @@
           "source_name": "Splash247",
           "source_url": "https://splash247.com/south-korea-opens-2-2gw-offshore-wind-auction-with-lower-price-caps/",
           "relevant": false
-        },
-        {
-          "title": "Venture Global Begins Supplying Plaquemines Customers Under Long-Term LNG Contracts",
-          "summary": "By Curtis Williams HOUSTON, Nov 1 (Reuters) – Energy major Shell SHEL.L was the first customer to receive LNG under a long-term sales contract from Venture Global’s VG.N Plaquemines export plant in Louisiana, after it…",
-          "date": "2026-11-01",
-          "source_name": "gCaptain",
-          "source_url": "https://gcaptain.com/venture-global-begins-supplying-plaquemines-customers-under-long-term-lng-contracts/",
-          "relevant": false
         }
       ]
     },
@@ -4880,6 +4888,30 @@
       "short_title": "Regulatory",
       "description": "Rule changes from IMO, EU, classification societies and export-control authorities affecting marine, offshore and defence operators.",
       "items": [
+        {
+          "title": "Mexico Pushes to Revive Cuba Oil Shipments",
+          "summary": "Mexican President Claudia Sheinbaum is pushing to ship oil to Cuba as part of her humanitarian policy.",
+          "date": "2027-01-01",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/mexico_pushes_to_revive_cuba_oil_shipments-01-jan-2027-185446-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "China's Economic Support to Cuba Faces Test",
+          "summary": "Cuba's economy has been crippled by decades of U.S. sanctions and a recent oil embargo, but one country has helped cushion the blow - China.",
+          "date": "2027-01-01",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/chinas_economic_support_to_cuba_faces_test-01-jan-2027-185452-article/?rss=true",
+          "relevant": false
+        },
+        {
+          "title": "Trump Weighs Fresh Round of Iran Strikes, Report Says",
+          "summary": "U.S. President Donald Trump is considering a new round of major military strikes against Iran, the New York Times reported.",
+          "date": "2026-12-31",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/wire/trump_weighs_fresh_round_of_iran_strikes_report_says-31-dec-2026-185445-article/?rss=true",
+          "relevant": false
+        },
         {
           "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
           "summary": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
@@ -4905,19 +4937,19 @@
           "relevant": false
         },
         {
-          "title": "Nigerian Oil Production Stabilizes",
-          "summary": "Nigeria's upstream regulator said the West African country produced an average of 1.66 million barrels per day of oil and condensate year to date.",
-          "date": "2026-12-30",
-          "source_name": "Rigzone",
-          "source_url": "https://www.rigzone.com/news/nigerian_oil_production_stabilizes-30-dec-2026-185428-article/?rss=true",
-          "relevant": false
-        },
-        {
           "title": "Power Beneath the Surface: The Evolution of Subsea Energy Storage",
           "summary": "Local energy storage is changing how offshore assets are designed, powered and operated. Modular battery architectures could help reduce surface dependency while…",
           "date": "2026-12-30",
           "source_name": "Offshore Engineer",
           "source_url": "https://www.oedigital.com/news/545409-power-beneath-the-surface-the-evolution-of-subsea-energy-storage",
+          "relevant": false
+        },
+        {
+          "title": "Nigerian Oil Production Stabilizes",
+          "summary": "Nigeria's upstream regulator said the West African country produced an average of 1.66 million barrels per day of oil and condensate year to date.",
+          "date": "2026-12-30",
+          "source_name": "Rigzone",
+          "source_url": "https://www.rigzone.com/news/nigerian_oil_production_stabilizes-30-dec-2026-185428-article/?rss=true",
           "relevant": false
         },
         {
@@ -10275,15 +10307,6 @@
           "source_url": "https://www.oedigital.com/news/544045-totalenergies-to-take-operatorship-of-two-major-gas-fields-offshore-malaysia",
           "relevant": false,
           "region": "SEA"
-        },
-        {
-          "title": "Sarawat and Tuwaiq Strategic Projects Strengthen Royal Saudi Naval Forces, Localize Maritime Defense",
-          "summary": "The Saudi Ministry of Defense is accelerating the development of a modern naval force equipped with advanced combat systems, high operational efficiency, and qualified national personnel. This drive stems from the…",
-          "date": "2026-11-01",
-          "source_name": "Naval News",
-          "source_url": "https://www.navalnews.com/naval-news/2026/11/sarawat-and-tuwaiq-strategic-projects-strengthen-royal-saudi-naval-forces-localize-maritime-defense/",
-          "relevant": false,
-          "region": "KSA"
         }
       ]
     }
